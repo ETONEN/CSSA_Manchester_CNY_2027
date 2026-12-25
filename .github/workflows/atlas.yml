@@ -1,0 +1,25 @@
+name: Prepare approved atlas v1.32.2 downloads
+on:
+  push:
+    branches: [package/atlas-v1.32.2]
+permissions:
+  contents: write
+jobs:
+  package:
+    if: github.repository == 'ETONEN/CSSA_Manchester_CNY_2027' && github.actor == 'ETONEN'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Rebuild and verify both archives
+        run: python3 build.py
+      - name: Publish verified atlas archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create atlas-v1.32.2 CSSA-Manchester-2027-Atlas-v1.32.2.zip CSSA-Manchester-2027-Badge-V4.zip \
+            --verify-tag --title '2027 曼彻斯特春节元宵晚会 · 视觉设计图集 v1.32.2' \
+            --notes '调整 A13、B13、C13 竖框的列宽，使名称和下载链接与同排纹框对齐。[在线查看纹饰](https://etonen.github.io/CSSA_Manchester_CNY_2027/#art-ornaments)'
