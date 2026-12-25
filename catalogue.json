@@ -5,7 +5,7 @@
   "year": "2027",
   "cycle": "丁未",
   "theme": "吉羊载禧，四海凝春",
-  "version": "1.32",
+  "version": "1.32.1",
   "pages": [
     {
       "name": "poster",
@@ -55,11 +55,11 @@
   ],
   "downloads": {
     "offline": {
-      "name": "CSSA-Manchester-2027-Atlas-v1.32.zip",
-      "sha256": "7ef871db77e58ee4cf5371d2934da26fe7cb53fe4201a6bf67e62bfae5c22de3",
-      "size": 79947105,
-      "tag": "atlas-v1.32",
-      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.32/CSSA-Manchester-2027-Atlas-v1.32.zip"
+      "name": "CSSA-Manchester-2027-Atlas-v1.32.1.zip",
+      "sha256": "047af9d7f8160abd713bd78b536cf46fa65bf169ffb79c28cb8ce5714dd1b7f2",
+      "size": 79947132,
+      "tag": "atlas-v1.32.1",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.32.1/CSSA-Manchester-2027-Atlas-v1.32.1.zip"
     },
     "badges": {
       "name": "CSSA-Manchester-2027-Badge-V4.zip",

@@ -288,7 +288,7 @@ function setTone(scope,tone){
  scope.querySelectorAll('.swatch').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.paper===tone)));
  scope.querySelectorAll('.art,.coverArt,#stage').forEach(box=>box.dataset.paper=tone)
 }
-// 主页上的预览是底色来源。切换大图时，读取当前作品所在分组的选择。
+// 普通作品与主页分组共享底色，徽章只在连续查看大图时沿用选色。
 function toneScope(el){
  return el.closest('.hero,.pattern,.ring,.lantern,.lights,.ornSet,.collection');
 }
@@ -296,13 +296,14 @@ let active=0;
 function show(index,mode='base'){
  active=(index+all.length)%all.length;
  const row=all[active],a=current(row);
- const back=row.kind==='poster'?'ink':row.kind==='overview'?'ivory':$('#art-'+row.id).querySelector('.art,.coverArt').dataset.paper||'red';
+ const isBadge=row.kind==='badge';
+ const back=isBadge ? (viewer.open && viewer.querySelector('.badgeStage')?.dataset.paper)||'ivory'
+   : row.kind==='poster'?'ink':row.kind==='overview'?'ivory':$('#art-'+row.id).querySelector('.art,.coverArt').dataset.paper||'red';
  const composite=mode!=='base';
  const paper=['backdrop','overview','poster'].includes(row.kind);
  const title=mode==='lights'?a.name+' · 福羊卷角纹 · 万家灯火':mode==='paper'?a.name+'与福羊卷角纹':row.kind==='overview'?'小纹饰集 · 总览':row.variants?row.name:displayed(a);
  const header='<div class="viewerTop"><div class="inline">'+button('left','上一件')+button('right','下一件')+'</div><h2 id="viewname" aria-live="polite">'+row.number+'　'+esc(title)+'</h2>'+button('close','关闭大图')+'</div>';
  const controls=control(row,a.id).replace('versionTabs','versionTabs previewTools');
- const isBadge=row.kind==='badge';
  const image=composite?'<div class="sheet">'+layers(mode)+'</div>':isBadge?badgeSurface(a):img(a);
  const stageHtml='<div id="stage" class="'+(composite?'composite':isBadge?'badgeStage':'')+'" data-paper="'+back+'">'+image+'</div>';
  const tools=composite?'<span class="hint">组合预览 · 可在图集内分别下载原件</span><button class="inline" data-cmd="source">查看'+esc(a.name)+'</button>'+overlayLink(mode):(paper?'':palette(back,row.name))+'<span class="meta">'+dims(a)+'　'+a.format+'　/　'+esc(a.revision)+'</span><button class="inline" id="zoom">'+icon('expand')+'原始大小</button>'+links(a);
@@ -336,9 +337,11 @@ document.addEventListener('click',e=>{
  if(b.dataset.view){show(all.indexOf(groupOf(byId.get(b.dataset.view))),b.dataset.scene||'base')}
  if(b.classList.contains('swatch')){
    const inViewer=viewer.contains(b);
-   const scope=toneScope(inViewer?$('#art-'+all[active].id):b);
-   setTone(scope,b.dataset.paper);
-   if(inViewer)setTone(viewer,b.dataset.paper)
+   if(inViewer){
+     setTone(viewer,b.dataset.paper);
+     if(all[active].kind==='badge')return;
+   }
+   setTone(toneScope(inViewer?$('#art-'+all[active].id):b),b.dataset.paper);
  }
  if(b.dataset.cmd==='close')b.closest('dialog').close();
  if(b.dataset.cmd==='right')show(active+1);
