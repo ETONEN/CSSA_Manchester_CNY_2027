@@ -353,10 +353,12 @@ viewer.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefa
 ;(()=>{
 const atlasURL='https://etonen.github.io/CSSA_Manchester_CNY_2027/';
 $('#ornamentZip').href=data.downloads.ornaments.url;
+
+const ticketTitle='纪念门票';
 const groups=[
  ['top','海报','Poster',[['art-poster','主视觉海报']]],
  ['volume-sheep','三羊画卷','The Three Rams',[['art-sanyang','三羊开泰图'],['group-family','三羊小像']]],
- ['volume-items','晚会物料','Event Collection',[['group-badges','纪念徽章'],['tickets','入场门票'],['passes','工作证'],['displays','易拉宝']]],
+ ['volume-items','晚会物料','Event Collection',[['group-badges','纪念徽章'],['tickets',ticketTitle],['passes','工作证'],['displays','易拉宝']]],
  ['volume-design','视觉素材','Visual Identity',[['group-patterns','装饰纹样'],['group-identity','标识与会名'],['group-lettering','主题题字'],['group-years','双弧纪年'],['group-ground',byId.get('backdrop').sectionTitle]]],
  ['volume-work','纹饰工坊','Ornament Studio',[['art-ornaments','小纹饰集'],['series-A','福羊卷角纹'],['series-B','洋洋映日环'],['series-C','三羊彩墨']]]
 ];
@@ -400,13 +402,13 @@ const planned=document.createElement('section');
 planned.id='inProgress';
 planned.innerHTML='<div class="draftLabel">后续物料　·　布局预演</div>';
 const future=[
- ['tickets','入场门票','票证','一套双面',['正面','背面','双面对照'],['座位号批量编辑器','赞助商 Logo 编辑器']],
+ ['tickets',ticketTitle,'票证','一套双面',['正面','背面','双面对照'],['座位号批量编辑器','赞助商 Logo 编辑器']],
  ['passes','工作证','票证','统一版 · 双面',['正面','背面','双面对照'],[]],
  ['displays','易拉宝','现场','两款 · 单面',['签到处','奖品简述'],[]]
 ];
 function diagram(i,j){
  if(j===2)return diagram(i,0)+diagram(i,1);
- if(!i)return '<div class="voucher">'+(j?'赞助区':'入场券')+'<small>'+(j?'背面':'A01')+'</small></div>';
+ if(!i)return '<div class="voucher">'+(j?'赞助区':ticketTitle)+'<small>'+(j?'背面':'A01')+'</small></div>';
  if(i===1)return '<div class="pass">'+(j?'背面':'工作证')+'</div>';
  return '<div class="banner">'+(j?'奖品简述':'签到处')+'</div>';
 }
@@ -450,6 +452,18 @@ groups.forEach(([id,title,en,subs],i)=>{
  menu.append(...groupEls);
  if(i===2||i===4)subs.slice(1).forEach(([dest,text])=>menu.append(addLink(dest,text,i===2?'布局预演':'系列 '+dest.at(-1))));
 });
+const support=document.createElement('section');
+support.id='support';
+support.className='volume support';
+support.setAttribute('aria-labelledby','support-title');
+support.innerHTML=`<div class="volHeading"><h2 id="support-title">支持与维护</h2><em lang="en">Support &amp; Maintenance</em></div>
+<address><span>恩赫</span><a href="mailto:etonenhe@outlook.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>etonenhe@outlook.com</a></address>`;
+$('.foot').before(support);
+const supportLink=document.createElement('li');
+supportLink.className='menuHeading';
+supportLink.innerHTML='<a href="#support">支持与维护</a>';
+menu.append(supportLink);
+anchors.push(support);
 const entryTool=document.createElement('button');
 entryTool.className='menuTool';entryTool.innerHTML=icon('edit')+' 打开小纹饰编辑器';
 entryTool.onclick=()=>{dir.close();$('#openStudio').click()};
@@ -465,6 +479,7 @@ function track(){
  const y=nav.offsetHeight+Math.min(160,innerHeight*.25);
  let currentIndex=0;
  anchors.forEach((el,i)=>{if(el.getBoundingClientRect().top<=y)currentIndex=i});
+ if(Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-1)currentIndex=anchors.length-1;
  chapterLinks.forEach((tab,i)=>{if(i===currentIndex)tab.setAttribute('aria-current','location');else tab.removeAttribute('aria-current')});
  nav.lastChild.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)))+')';
 }
@@ -497,26 +512,30 @@ async function makeTicket(){
  }));
  await document.fonts.ready;
  const qr=["111111101010000100101010001111111", "100000100110111011100110101000001", "101110101111101110101101001011101", "101110100101101010101100101011101", "101110100011001110111001001011101", "100000101001011011101110101000001", "111111101010101010101010101111111", "000000000001101000000000000000000", "101000110001110110011010100100101", "000011001111100010011001101001001", "000010100110011101110011101001101", "000101011001101100101001110111001", "100101101101011111111010001100000", "111011011000011011101110111100011", "100000110100111011101001100110001", "110000000101100110111001111101000", "100011110000100000000000101101010", "110001011011110011011001101001001", "110110111100000100011111011101101", "111011001111000101000001101011010", "110101100110001101001010101000011", "011011001100100001000010110100101", "111010101010011100010001001001101", "000001011010001000111011010001001", "110110100011011100101001111111011", "000000001110001010011000100010001", "111111101010010101111010101011101", "100000100011111100101001100011010", "101110100110000111111011111110000", "101110100010100011110110010111011", "101110101100100010010110100110111", "100000100111010110111010011111000", "111111101111010011010000100110001"];
- const canvas=document.createElement('canvas'),w=1200,h=Math.round(w*art[0].naturalHeight/art[0].naturalWidth),H=h+412;
+ const canvas=document.createElement('canvas'),w=1200,h=Math.round(w*art[0].naturalHeight/art[0].naturalWidth),H=h+450;
  canvas.width=w;canvas.height=H;
  const c=canvas.getContext('2d');
  c.beginPath();c.roundRect(0,0,w,H,40);c.moveTo(42,h);c.arc(0,h,42,0,Math.PI*2);c.moveTo(w+42,h);c.arc(w,h,42,0,Math.PI*2);c.clip('evenodd');
  c.fillStyle='#fff3db';c.fillRect(0,0,w,H);c.drawImage(art[0],0,0,w,h);
  c.translate(0,h);
  c.strokeStyle='#c5944e';c.lineWidth=3;c.setLineDash([13,12]);c.beginPath();c.moveTo(56,22);c.lineTo(1144,22);c.stroke();c.setLineDash([]);
- c.drawImage(art[1],65,79,150,150);
- function text(t,x,y,font,color,space=0){
-  c.fillStyle=color;c.font=font;for(const ch of t){c.fillText(ch,x,y);x+=c.measureText(ch).width+space}
+ const mid=(H-h+22)/2;
+ c.drawImage(art[1],80,mid-121,144,144);
+ function text(t,x,y,font,color,right){
+  c.fillStyle=color;c.font=font;
+  const widths=Array.from(t,ch=>c.measureText(ch).width);
+  const space=(right-x-widths.reduce((a,b)=>a+b,0))/(widths.length-1);
+  Array.from(t).forEach((ch,i)=>{c.fillText(ch,x,y);x+=widths[i]+space});
  }
- text('视觉设计图集',252,157,'700 82px "Songti SC", "STSong", serif','#851416',9);
- text('VISUAL DESIGN ATLAS',255,215,'600 31px Baskerville,serif','#9d4728',7);
- c.lineWidth=2;c.beginPath();c.moveTo(68,264);c.lineTo(805,264);c.stroke();
- text('2027',67,335,'italic 56px Baskerville,serif','#9c3320',3);
- text('曼彻斯特春节元宵晚会',230,333,'600 40px "Songti SC",serif','#7b2117',13);
- const unit=Math.floor(330/(qr.length+8)),size=unit*(qr.length+8),left=993-Math.floor(size/2);
- c.fillStyle='#fffdf4';c.fillRect(left,48,size,size);
+ text('视觉设计图集',260,mid-56,'700 76px "Songti SC", "STSong", serif','#851416',762);
+ text('VISUAL DESIGN ATLAS',263,mid+3,'600 30px Baskerville,serif','#9d4728',759);
+ c.lineWidth=2;c.beginPath();c.moveTo(84,mid+40);c.lineTo(760,mid+40);c.stroke();
+ text('2027',82,mid+112,'italic 52px Baskerville,serif','#9c3320',199);
+ text('曼彻斯特春节元宵晚会',238,mid+110,'600 38px "Songti SC", "STSong", serif','#7b2117',761);
+ // 码外保留票面原色，四周至少留出四个模块的净空。
+ const unit=Math.floor(231/qr.length),size=unit*qr.length,left=w-100-size,top=Math.round(mid-size/2);
  c.fillStyle='#461510';
- qr.forEach((line,y)=>[...line].forEach((m,x)=>{if(m==='1')c.fillRect(left+(x+4)*unit,48+(y+4)*unit,unit,unit)}));
+ qr.forEach((line,y)=>[...line].forEach((m,x)=>{if(m==='1')c.fillRect(left+x*unit,top+y*unit,unit,unit)}));
  return canvas.toDataURL('image/png');
 }
 const panel=document.createElement('dialog');panel.id='shareSheet';
@@ -524,7 +543,7 @@ panel.setAttribute('aria-label','分享图集');
 panel.innerHTML='<div class="ticketTop"><h2>分享图集</h2><button aria-label="关闭分享">'+icon('close')+'</button></div><img id="ticketArt" alt="曼彻斯特春节元宵晚会视觉设计图集分享票，含图集二维码"><div class="ticketHint" role="status">长按图片保存，也可直接下载</div><div class="ticketActions"><button id="copyURL">复制链接</button><a id="saveTicket" download="2027曼城春晚_图集分享票.png">'+icon('down')+'保存图片</a></div>';
 document.body.append(panel);
 const pic=$('#ticketArt'),save=$('#saveTicket'),hint=$('.ticketHint');
-const prerendered='assets/previews/share-ticket-1dd346367d2f0910.png';
+const prerendered='assets/previews/share-ticket-2532241e3de6e217.png';
 let card;
 $('#shareAtlas').onclick=async()=>{
  hint.textContent='长按图片保存，也可直接下载';

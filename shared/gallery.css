@@ -473,6 +473,9 @@ html{scroll-padding-top:calc(var(--navHeight) + 12px)}
 #pins{bottom:calc(14px + env(safe-area-inset-bottom))}.foot{padding-bottom:86px}
 }
 @media(max-width:600px){
+.frontPlate{width:100%}
+.front .mounted{width:100%}
+.front .couplet{transform:none}
 .ribbon .wrap{padding-inline:4vw}
 .ribbon .index span{display:none}.ribbon .index svg{margin-right:5px}
 .insignia{gap:1.8vw}.insignia img:first-child{width:min(8vw,34px)}.insignia img+img{width:min(38vw,153px)}
@@ -620,6 +623,33 @@ html{scroll-padding-top:calc(var(--navHeight) + 12px)}
 .typeNote{font-size:13px;color:#765b48;margin:-8px 0 16px}
 .typeNote summary{cursor:pointer;color:var(--red);width:fit-content;letter-spacing:.06em;padding:3px 0}
 .typeNote p{max-width:40em;line-height:1.85;margin-top:5px}
+
+/* 图集末页联系信息 */
+.support.volume{padding-block:clamp(24px,2.6vw,40px);border-bottom:0}
+.support .volHeading h2{font-size:clamp(23px,2vw,32px)}
+.support .volHeading em{font-size:clamp(16px,1.5vw,23px)}
+.support address,.support address a{display:flex;align-items:center}
+.support address{font-style:normal;gap:20px}
+.support address span{font:600 20px/1 var(--song);letter-spacing:.12em}
+.support address a{position:relative;gap:9px;min-height:44px;color:#8d291b;font-size:16px;letter-spacing:.025em}
+.support address a:before{content:"";height:1.1em;border-left:1px solid var(--line);margin-right:11px}
+.support address a:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:900px){
+ .support.volume{flex-direction:column;align-items:flex-start;gap:10px}
+ .support address{gap:14px}
+ .support address a{font-size:15px;gap:7px}
+ .support address a:before{margin-right:7px}
+ .support address span{font-size:18px}
+ .support+.foot{padding-right:0;flex-wrap:wrap;row-gap:10px}
+ .support+.foot>span{flex-basis:100%}
+}
+@media(max-width:360px){
+ .support address a{font-size:14px;letter-spacing:0}
+ .support address{gap:10px}
+}
+@media(min-width:901px) and (max-width:1150px){
+ .support.volume,.support+.foot{padding-right:calc(82px - var(--gutter))}
+}
 
 #loading{min-height:100vh;min-height:100svh;display:grid;place-content:center;text-align:center;background:#920e13;color:#ffe5bb;font:20px var(--song);letter-spacing:.12em}
 .loading-brand{width:min(84vw,520px,125svh)}
