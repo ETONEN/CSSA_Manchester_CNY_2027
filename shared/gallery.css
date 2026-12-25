@@ -415,4 +415,9 @@ dialog::backdrop{background:#21100fd9}
 }
 @media print{.badgeGrid .download,.badgeHead .action{display:none}.badgeGrid{break-inside:avoid}}
 
-#loading{min-height:100svh;display:grid;place-content:center;text-align:center;background:#920e13;color:#ffe5bb;font:20px var(--song);letter-spacing:.12em}#loading a{color:inherit}.foot .offline{white-space:nowrap}
+#loading{min-height:100vh;min-height:100svh;display:grid;place-content:center;text-align:center;background:#920e13;color:#ffe5bb;font:20px var(--song);letter-spacing:.12em}
+.loading-brand{width:min(84vw,520px,125svh)}
+.loading-brand img{display:block;height:auto;margin-inline:auto}
+.loading-seal{width:17%;margin-bottom:3%}
+.loading-event{width:100%}
+#loading a{color:inherit}.foot .offline{white-space:nowrap}
