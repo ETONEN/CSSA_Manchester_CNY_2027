@@ -2,40 +2,40 @@
   "section": {
     "id": "years",
     "title": "双弧纪年",
-    "note": "「丁未羊年」与「2027」隔着洋洋映日环对角相望。两件各自保留弧度和倾角，可分开排版。",
-    "layout": "years",
+    "note": "金环上，一边写着「丁未羊年」，一边写着「2027」。两种写法，记下同一个春天。",
+    "layout": "lettering",
     "items": [
       {
         "id": "year-dingwei",
         "name": "丁未羊年",
-        "category": "右上弧 · 雪白流金",
-        "kind": "yearmark",
-        "description": "「羊」字沿用主标题的笔形，长竖收成细锋，四字沿金环右上缘向下排开。",
-        "alt": "丁未羊年，右上弧 · 雪白流金纪年题字。",
-        "revision": "45°",
+        "category": "上弧 · 雪白流金",
+        "kind": "calligraphy",
+        "description": "「丁未」记干支，「羊」点生肖。主标题里的「羊」字也落在了金环上，长竖依旧收成一线细锋。",
+        "alt": "丁未羊年，弧形纪年题字",
+        "revision": "正视角",
         "filename": "纪年_丁未羊年",
         "pngScale": 8,
         "number": "14",
-        "width": 236,
-        "height": 236,
+        "width": 324,
+        "height": 60,
         "format": "SVG",
-        "uri": "assets/typography/year-dingwei-4e982ed8b7a93e81.svg"
+        "uri": "assets/typography/year-dingwei-c2b8c78e73c16a20.svg"
       },
       {
         "id": "year-2027",
         "name": "2027",
-        "category": "左下弧 · 雪白流金",
-        "kind": "yearmark",
-        "description": "数字沿金环左下缘舒展，与右上方的「丁未羊年」遥相呼应。",
-        "alt": "2027，左下弧 · 雪白流金纪年题字。",
-        "revision": "45°",
+        "category": "下弧 · 雪白流金",
+        "kind": "calligraphy",
+        "description": "四个数字沿下弧排开，两端的星芒各牵出两道细金线。写下「2027」，也给曼城的这个团圆夜落了款。",
+        "alt": "2027，弧形纪年题字",
+        "revision": "正视角",
         "filename": "纪年_2027",
         "pngScale": 8,
         "number": "15",
-        "width": 223,
-        "height": 223,
+        "width": 305,
+        "height": 53,
         "format": "SVG",
-        "uri": "assets/typography/year-2027-ba89c26d28a4cbc1.svg"
+        "uri": "assets/typography/year-2027-d25cf699533d7983.svg"
       }
     ]
   }
