@@ -1,0 +1,25 @@
+name: Prepare atlas v1.33 downloads
+on:
+  push:
+    branches: [package/atlas-v1.33]
+permissions:
+  contents: write
+jobs:
+  package:
+    if: github.repository == 'ETONEN/CSSA_Manchester_CNY_2027' && github.actor == 'ETONEN'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Rebuild and verify downloads
+        run: python3 build.py
+      - name: Publish verified downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create atlas-v1.33 CSSA-Manchester-2027-Atlas-v1.33.zip CSSA-Manchester-2027-Badge-V4.zip CSSA-Manchester-2027-Badge-Assets.zip CSSA-Manchester-2027-Ornaments.zip \
+            --verify-tag --title '2027 曼彻斯特春节元宵晚会 · 视觉设计图集 v1.33' \
+            --notes '新版[一页式图集](https://etonen.github.io/CSSA_Manchester_CNY_2027/)支持分区导航、保存分享票和正视角双弧纪年下载。附件含完整离线图集、四款纪念徽章设计素材、V4 印刷包及 60 件小纹饰。'
