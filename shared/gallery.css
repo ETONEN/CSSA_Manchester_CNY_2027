@@ -214,7 +214,7 @@ dialog::backdrop{background:#21100fd9}
 .ornGrid{display:grid;grid-template-columns:22fr 39fr 39fr;gap:16px clamp(8px,1vw,18px)}
 .orn{min-width:0;display:flex;flex-direction:column;scroll-margin-top:20px;break-inside:avoid}
 .orn.wide{grid-column:1/-1}
-.orn.tall{grid-row:span 3}
+.orn.tall:not(.solo){grid-row:span 3}
 .orn .art{aspect-ratio:1.1}
 .orn.wide .art{aspect-ratio:4.3}
 .orn.tall .art{aspect-ratio:auto;flex:1}
@@ -223,15 +223,15 @@ dialog::backdrop{background:#21100fd9}
 .orn .art:hover img{transform:scale(1.025)}
 .orn figcaption{font:600 clamp(14px,1.08vw,18px)/1.5 var(--song);letter-spacing:.02em;margin-top:7px;text-align:center}
 .orn figcaption i{font:italic 1.05em var(--roman);color:#a34120;margin-right:6px}
-.orn.tall figcaption i{display:block;margin:0}
+.orn.tall:not(.solo) figcaption i{display:block;margin:0}
 .ornLinks{display:flex;align-items:center;justify-content:center;gap:12px}
 .ornLinks a{color:var(--red);font:600 13px/1.5 var(--roman);padding:5px 2px}
 .ornLinks a:hover{text-decoration:underline}
 .ornLinks a+a:before{content:"";border-left:1px solid var(--line);margin-right:13px}
 .orn.wide figcaption{display:flex;align-items:center;gap:4px}
 .orn.wide .ornLinks{margin-left:auto}
-.orn.tall .ornLinks{flex-wrap:wrap;gap:0 9px}
-.orn.tall .ornLinks a+a:before{display:none}
+.orn.tall:not(.solo) .ornLinks{flex-wrap:wrap;gap:0 9px}
+.orn.tall:not(.solo) .ornLinks a+a:before{display:none}
 .ornNav{display:none}
 @media(max-width:1150px){
  .ornSets{grid-template-columns:1fr;gap:38px}
@@ -247,9 +247,9 @@ dialog::backdrop{background:#21100fd9}
 @media(max-width:560px){
  .ornHead .actions{gap:15px}.ornNav{font-size:12px;gap:12px}
  .orn .art{aspect-ratio:1}.ornGrid{gap:13px 8px}
- .orn.tall .ornLinks{flex-direction:column}
+ .orn.tall:not(.solo) .ornLinks{flex-direction:column}
  .orn .ornLinks{gap:8px}.ornLinks a+a:before{margin-right:9px}
- .orn figcaption{font-size:14px}.orn.tall figcaption{font-size:13px}
+ .orn figcaption{font-size:14px}.orn.tall:not(.solo) figcaption{font-size:13px}
  .orn.wide .art{aspect-ratio:3.7}
 }
 @media print{.ornLinks,.ornNav{display:none}.ornSet{break-inside:avoid}}
@@ -315,16 +315,17 @@ dialog::backdrop{background:#21100fd9}
 .fireGrid{grid-template-columns:repeat(6,minmax(0,1fr))}
 .fireGrid>.orn{grid-column:span 3}
 .fireGrid .orn .art{aspect-ratio:1}.fireGrid .orn .art img{inset:5%;width:90%;height:90%}
-.frameGrid .orn.tall.solo{grid-row:span 1}
+/* 竖框与圆框、方框共用一行，为编号和四字名称留足宽度。 */
+.frameGrid{grid-template-columns:minmax(min(31%,116px),22fr) repeat(2,minmax(0,39fr))}
 .frameGrid .orn.wide.fan .art{aspect-ratio:2.35;max-height:275px}
 .frameGrid .orn.wide.curved .art{max-height:240px}
 .frameGrid .orn.wide.flat .art{aspect-ratio:3.9;max-height:195px}
 .frameGrid .orn:not(.wide,.tall) .art{aspect-ratio:.96}
-.frameGrid .orn.tall .art{min-height:104px}
-.frameGrid .orn.tall figcaption i{display:inline}
-.frameGrid .orn.tall .ornLinks{flex-direction:row;gap:6px}
-.frameGrid .orn.tall .ornLinks a{font-size:12px}
-@media(max-width:560px){.frameGrid .orn.tall figcaption i{display:block}.frameGrid .orn.tall .ornLinks{gap:4px}}
+@media(max-width:360px){
+ .frameGrid .orn:not(.wide) figcaption{font-size:12px}
+ .frameGrid .orn:not(.wide) figcaption i{margin-right:3px}
+ .frameGrid .orn:not(.wide) .ornLinks{gap:4px}
+}
 .yearsList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,58px)}
 .yearmark .art{aspect-ratio:1.7}
 .yearmark .art img{inset:7% 5%;width:90%;height:86%}
