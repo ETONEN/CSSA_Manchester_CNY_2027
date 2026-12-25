@@ -1,0 +1,73 @@
+{
+  "section": {
+    "id": "identity",
+    "title": "学联标识与会名",
+    "note": "朱印居上，中文与英文会名依次居中，三者共用一条中轴。",
+    "layout": "identity",
+    "items": [
+      {
+        "id": "seal",
+        "name": "羊年限定标识",
+        "category": "曼城学联 · CSSAM",
+        "kind": "seal",
+        "description": "学联原标的连笔与伸出印框的 M 保持原样。暖金字下，福羊卷角纹落在朱印的右上角和左下角。",
+        "alt": "曼城学联羊年限定标识，朱印上是暖金色 CSSAM 连笔，右上与左下以福羊卷角纹装饰。",
+        "revision": "27A",
+        "number": "10",
+        "width": 2400,
+        "height": 2400,
+        "format": "SVG",
+        "uri": "assets/typography/seal-23eadd4d8631be5a.svg",
+        "pngUri": "assets/typography/seal-0141819a33fc9122.png"
+      },
+      {
+        "id": "event",
+        "name": "晚会会名",
+        "category": "中英文标准字",
+        "kind": "wordmark",
+        "variant": "双语",
+        "description": "中文用宋体-简（Black 字重），英文用 Baskerville SemiBold 全大写。两行文字左右两端齐平，均已转为轮廓。分行使用时，将两张图设为相同宽度并居中即可。",
+        "alt": "曼彻斯特春节元宵晚会，MANCHESTER SPRING FESTIVAL GALA。",
+        "revision": "55",
+        "variants": [
+          {
+            "id": "event-cn",
+            "variant": "中文",
+            "alt": "曼彻斯特春节元宵晚会",
+            "name": "晚会会名",
+            "category": "中英文标准字",
+            "description": "中文用宋体-简（Black 字重），英文用 Baskerville SemiBold 全大写。两行文字左右两端齐平，均已转为轮廓。分行使用时，将两张图设为相同宽度并居中即可。",
+            "revision": "55",
+            "number": "11",
+            "width": 4000,
+            "height": 408,
+            "format": "SVG",
+            "uri": "assets/typography/event-cn-2339d11818ef6993.svg",
+            "pngUri": "assets/typography/event-cn-8abe74b33071e5f0.png"
+          },
+          {
+            "id": "event-en",
+            "variant": "英文",
+            "alt": "MANCHESTER SPRING FESTIVAL GALA",
+            "name": "晚会会名",
+            "category": "中英文标准字",
+            "description": "中文用宋体-简（Black 字重），英文用 Baskerville SemiBold 全大写。两行文字左右两端齐平，均已转为轮廓。分行使用时，将两张图设为相同宽度并居中即可。",
+            "revision": "55",
+            "number": "11",
+            "width": 4000,
+            "height": 280,
+            "format": "SVG",
+            "uri": "assets/typography/event-en-87883ba06b667ca3.svg",
+            "pngUri": "assets/typography/event-en-f5d949b0baff29ca.png"
+          }
+        ],
+        "number": "11",
+        "width": 4000,
+        "height": 696,
+        "format": "SVG",
+        "uri": "assets/typography/event-ec2f37fe7d0014d1.svg",
+        "pngUri": "assets/typography/event-13f577896a8b4aff.png"
+      }
+    ]
+  }
+}

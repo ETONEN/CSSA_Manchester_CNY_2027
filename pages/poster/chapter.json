@@ -1,0 +1,18 @@
+{
+  "poster": {
+    "id": "poster",
+    "kind": "poster",
+    "name": "主视觉海报",
+    "number": "卷首",
+    "category": "吉羊载禧，四海凝春",
+    "caption": "2027曼彻斯特春节元宵晚会主视觉海报",
+    "alt": "2027曼彻斯特春节元宵晚会主视觉海报。金色烟花下题写「吉羊载禧」，三羊跃于金环之中，孔明灯沿两侧升起，环下题「四海凝春」。",
+    "revision": "V9",
+    "filename": "2027曼彻斯特春节元宵晚会主视觉海报",
+    "width": 1587,
+    "height": 2245,
+    "format": "PNG",
+    "uri": "assets/illustrations/poster-2c26d13d10d8ef39.png",
+    "preview": "assets/previews/poster-519ec1058a3f022d.webp"
+  }
+}

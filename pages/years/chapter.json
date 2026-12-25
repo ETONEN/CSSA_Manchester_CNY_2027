@@ -1,0 +1,42 @@
+{
+  "section": {
+    "id": "years",
+    "title": "双弧纪年",
+    "note": "「丁未羊年」与「2027」隔着洋洋映日环对角相望。两件各自保留弧度和倾角，可分开排版。",
+    "layout": "years",
+    "items": [
+      {
+        "id": "year-dingwei",
+        "name": "丁未羊年",
+        "category": "右上弧 · 雪白流金",
+        "kind": "yearmark",
+        "description": "「羊」字沿用主标题的笔形，长竖收成细锋，四字沿金环右上缘向下排开。",
+        "alt": "丁未羊年，右上弧 · 雪白流金纪年题字。",
+        "revision": "45°",
+        "filename": "纪年_丁未羊年",
+        "pngScale": 8,
+        "number": "14",
+        "width": 236,
+        "height": 236,
+        "format": "SVG",
+        "uri": "assets/typography/year-dingwei-4e982ed8b7a93e81.svg"
+      },
+      {
+        "id": "year-2027",
+        "name": "2027",
+        "category": "左下弧 · 雪白流金",
+        "kind": "yearmark",
+        "description": "数字沿金环左下缘舒展，与右上方的「丁未羊年」遥相呼应。",
+        "alt": "2027，左下弧 · 雪白流金纪年题字。",
+        "revision": "45°",
+        "filename": "纪年_2027",
+        "pngScale": 8,
+        "number": "15",
+        "width": 223,
+        "height": 223,
+        "format": "SVG",
+        "uri": "assets/typography/year-2027-ba89c26d28a4cbc1.svg"
+      }
+    ]
+  }
+}

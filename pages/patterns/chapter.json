@@ -1,0 +1,133 @@
+{
+  "section": {
+    "id": "patterns",
+    "title": "装饰纹样",
+    "note": "一对卷角，化作锦纹，绕成日环，又映在元宵的灯火里。",
+    "layout": "pattern",
+    "items": [
+      {
+        "id": "fuyang",
+        "name": "福羊卷角纹",
+        "category": "通铺暗纹",
+        "description": "双角向内回旋，勾出一张正面羊首。羊首上下错落，六瓣花开在两角之间，与金环上的花纹相呼应。",
+        "alt": "杏白色盘羊卷角纹，成对的螺旋羊角与六瓣花交错相连。",
+        "revision": "26",
+        "color": "杏白",
+        "detailOpacity": 0.75,
+        "number": "05",
+        "width": 4196,
+        "height": 6000,
+        "opacity": 0.05,
+        "format": "SVG",
+        "uri": "assets/ornaments/fuyang-cbadd355dec2b167.svg",
+        "detailUri": "assets/previews/fuyang-detail-56aef1263f1c5df4.svg"
+      },
+      {
+        "id": "yangyang",
+        "name": "洋洋映日环",
+        "category": "双重金环",
+        "kind": "ring",
+        "description": "两道金弧环抱三羊，四段卷角花纹穿插在飞白之间。「洋洋」谐音「羊羊」，既有喜气洋洋的年味，也让人想起远渡重洋、在曼城相聚的游子。",
+        "alt": "不完全闭合的双层金色圆环，间以盘羊卷角纹、如意云头和六瓣花。",
+        "revision": "12B",
+        "number": "06",
+        "width": 3200,
+        "height": 3200,
+        "format": "SVG",
+        "uri": "assets/ornaments/yangyang-5e30e2f6e62706c6.svg",
+        "pngUri": "assets/ornaments/yangyang-7f95b4980076320d.png"
+      },
+      {
+        "id": "lantern",
+        "name": "福羊迎春灯",
+        "category": "孔明灯 · 福羊卷角纹",
+        "kind": "lantern",
+        "description": "双角卷向灯心，一颗星芒落在羊首上方。两侧的金色花蔓沿纸褶舒展，灯口的云纹被火光照亮。",
+        "alt": "朱红孔明灯，正面是金色福羊小印，双角之间悬着一颗星。灯身向右微倾，暖光从灯口漫出，金屑随风升起。",
+        "revision": "48A",
+        "variants": [
+          {
+            "id": "lantern-plain",
+            "variant": "单灯原件",
+            "alt": "朱红孔明灯，正面是金色福羊小印，双角之间悬着一颗星。",
+            "kind": "lantern",
+            "filename": "孔明灯_福羊迎春灯",
+            "name": "福羊迎春灯",
+            "category": "孔明灯 · 福羊卷角纹",
+            "description": "双角卷向灯心，一颗星芒落在羊首上方。两侧的金色花蔓沿纸褶舒展，灯口的云纹被火光照亮。",
+            "revision": "48A",
+            "number": "07",
+            "width": 1079,
+            "height": 1457,
+            "format": "SVG",
+            "uri": "assets/backgrounds/lantern-plain-9b001ae7c579326f.svg",
+            "pngUri": "assets/backgrounds/lantern-plain-086ff1fc02fafc35.png",
+            "preview": "assets/previews/lantern-plain-cd8b986ca97cc2c5.webp"
+          }
+        ],
+        "variant": "流光特写",
+        "filename": "特写_福羊迎春灯",
+        "number": "07",
+        "width": 1260,
+        "height": 1782,
+        "format": "PNG",
+        "uri": "assets/backgrounds/lantern-03796491243ec3e2.png",
+        "preview": "assets/previews/lantern-a470ecf4dd670b77.webp"
+      },
+      {
+        "id": "lantern-logo",
+        "name": "学联同心灯",
+        "category": "孔明灯 · 曼城学联",
+        "kind": "lantern",
+        "description": "学联标识的连笔由金线勾勒，灯纸的红透进字里。六瓣花围拢一颗花心，寓意来自各地的学子在曼城相聚。",
+        "alt": "朱红孔明灯，正面以金线勾勒曼城学联 CSSAM 标识。灯身向右微倾，暖光从灯口漫出，金屑随风升起。",
+        "revision": "48B",
+        "variants": [
+          {
+            "id": "lantern-logo-plain",
+            "variant": "单灯原件",
+            "alt": "朱红孔明灯，正面以金线勾勒曼城学联 CSSAM 标识。",
+            "kind": "lantern",
+            "filename": "孔明灯_学联同心灯",
+            "name": "学联同心灯",
+            "category": "孔明灯 · 曼城学联",
+            "description": "学联标识的连笔由金线勾勒，灯纸的红透进字里。六瓣花围拢一颗花心，寓意来自各地的学子在曼城相聚。",
+            "revision": "48B",
+            "number": "08",
+            "width": 1079,
+            "height": 1457,
+            "format": "SVG",
+            "uri": "assets/backgrounds/lantern-logo-plain-0c088dd623f3354c.svg",
+            "pngUri": "assets/backgrounds/lantern-logo-plain-cae62438cf5d6c2d.png",
+            "preview": "assets/previews/lantern-logo-plain-5ff71f4295fb3507.webp"
+          }
+        ],
+        "variant": "流光特写",
+        "filename": "特写_学联同心灯",
+        "number": "08",
+        "width": 1260,
+        "height": 1782,
+        "format": "PNG",
+        "uri": "assets/backgrounds/lantern-logo-411f3b96a582a09e.png",
+        "preview": "assets/previews/lantern-logo-1103bbf4cfbbfc5b.webp"
+      },
+      {
+        "id": "lights",
+        "name": "万家灯火",
+        "category": "孔明灯 · 透明灯景",
+        "kind": "lights",
+        "description": "右下的学联同心灯清晰可见，四盏福羊迎春灯散落在远近不同的地方。虚化和金色余烬已合入透明图层，在 Canva 中将 PNG 铺满竖版海报即可。",
+        "alt": "四盏福羊迎春灯与右下一盏学联同心灯围绕画面两侧升起，中央留空。",
+        "revision": "48C",
+        "filename": "万家灯火_孔明灯景",
+        "number": "09",
+        "width": 3174,
+        "height": 4490,
+        "format": "SVG",
+        "uri": "assets/backgrounds/lights-a22e322f18d20b82.svg",
+        "pngUri": "assets/backgrounds/lights-55f4f9a2cb332e3e.png",
+        "preview": "assets/previews/lights-1f5ac1bc807f690a.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小纹饰编辑器 · 曼彻斯特春节元宵晚会</title>
+<style>*{box-sizing:border-box}
+:root{--red:#921f18;--ink:#35251f;--muted:#816e62;--edge:#e5dacb;--cream:#fffaf1;--song:"Songti SC","STSong","Noto Serif CJK SC",serif}
+body{margin:0;color:var(--ink);background:#faf6ef;font:14px/1.5 "PingFang SC","Microsoft YaHei",sans-serif}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--song);font-weight:700;letter-spacing:.06em}
+h1{font-size:23px;white-space:nowrap}h2{font-size:19px;display:flex;align-items:center;gap:8px;color:#661813}h3{font-size:16px}
+button,input,select{font:inherit;color:inherit;accent-color:var(--red);min-width:0}
+button,select,input[type=number],input[type=search]{border:1px solid var(--edge);border-radius:6px;background:#fffdf9;padding:7px 10px;font-size:13px}
+input[type=number]{font-variant-numeric:tabular-nums;width:100%;padding:5px 6px}
+button,select,input[type=range],input[type=color],input[type=checkbox]{cursor:pointer}
+button{white-space:nowrap;transition:background .15s}
+button:hover:not(:disabled),button.on{background:#f7e9d5;color:var(--red);border-color:#dab594}
+button:disabled{opacity:.37;cursor:default}button.primary{color:#fff4de;background:var(--red);border-color:var(--red);font-weight:600;padding-inline:20px}button.primary:hover:not(:disabled){background:#ac3220;color:white}
+.text{border:0;background:none;color:var(--muted);padding:4px;font-size:12px}
+header,nav,.brand,.tools,.foot,.row,.pair{display:flex;align-items:center;gap:8px}
+header{background:linear-gradient(110deg,#691411,#931f17 60%,#781511);height:72px;padding:0 23px;color:#ffebc4;justify-content:space-between}
+header button{background:none;color:inherit;border-color:transparent}header button.primary{background:#ffe3ab;color:#6d130e;border:0}header em{height:19px;width:1px;background:#ffebc44d}
+.brand{gap:14px}.brand img{width:48px;height:50px}.brand span{font:14px var(--song);border-left:1px solid #ffebc460;padding-left:16px;letter-spacing:.1em}
+main{height:calc(100dvh - 72px);display:grid;grid-template-columns:clamp(266px,22vw,350px) minmax(0,1fr) clamp(294px,23vw,360px)}
+aside{background:#fffcf7;overflow:auto;scrollbar-width:thin}#library{display:flex;flex-direction:column;border-right:1px solid var(--edge)}
+.pad{padding:17px 17px 12px;border-bottom:1px solid var(--edge)}small{font:italic 15px Georgia;color:#a45f39;letter-spacing:0}
+#search,select{width:100%;background:#fffefa}#search{margin:12px 0 9px;background:#f9f4ec}
+#tags{display:flex;justify-content:space-between;gap:2px;margin-bottom:10px}
+#tags button{padding:5px clamp(2px,.26vw,5px);border:none;background:none;font-size:13px}#tags .on,#formats .on{background:var(--red);color:white}
+#shelf{overflow:auto;padding:0 16px 19px;scrollbar-width:thin}
+#shelf h3{display:flex;align-items:center;gap:9px;margin:17px 0 10px}#shelf h3:after{content:'';height:1px;background:var(--edge);flex:1}
+#shelf h3 i{font:italic 19px Georgia;color:#a24a28}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
+.tile{display:block;background:none;border:none;padding:0;text-align:left;white-space:normal;position:relative}
+.tile.wide{grid-column:1/-1}.tile figure,#layers figure{margin:0;background:radial-gradient(ellipse at 60% 72%,#b3331c,#901513);border-radius:5px;display:grid;place-items:center;overflow:hidden}
+.tile figure{height:94px;position:relative}.tile.wide figure{height:76px}.tile.fan figure{height:105px}
+.tile figure img{position:absolute;width:90%;height:84%;object-fit:contain;transition:transform .2s}.tile:hover img{transform:scale(1.055)}
+.tile span{display:block;font-size:12px;margin-top:5px}.tile i{font:italic 13px Georgia;color:#9d462b;margin-right:6px}
+.tile b{position:absolute;right:4px;top:3px;color:#ffe4b0;font-size:13px;font-weight:400}
+.studio{display:flex;flex-direction:column;min-height:0;background:#eae3d9}
+.tools,.foot{background:#faf6ee;padding:10px 14px;gap:6px;flex-wrap:wrap}
+.tools button,.foot button{font-size:12px;padding:6px 9px}.right{margin-left:auto}
+input[type=color]{display:block;width:32px;height:31px;background:none;border:1px solid var(--edge);border-radius:6px;padding:2px}input::-webkit-color-swatch{border:none;border-radius:3px}input::-webkit-color-swatch-wrapper{padding:1px}
+#stage{flex:1;min-height:0;overflow:auto;display:flex;padding:35px;background:radial-gradient(#a996792b .8px,transparent .9px) 0 0/14px 14px;position:relative}
+#well{position:relative;margin:auto;flex:none}
+#canvas{position:absolute;inset:0;overflow:hidden;box-shadow:0 10px 36px #4d2d1f28,0 2px 5px #4d2d1f18}
+#reference,#items,#guidelines{position:absolute;width:100%;height:100%;inset:0;object-fit:contain;pointer-events:none}#reference:not([src]){display:none}
+#items .item{position:absolute;transform-origin:center;touch-action:none;user-select:none;cursor:grab;pointer-events:auto;-webkit-user-drag:none}
+#guidelines{display:none;background:linear-gradient(#fffa,#fffa) center/1px 100% no-repeat,linear-gradient(#fffa,#fffa) center/100% 1px no-repeat}
+#pick{position:absolute;outline:1px dashed #fff9;box-shadow:0 0 0 1px #5c100c55;pointer-events:none}
+#pick i,#pick b{pointer-events:auto;position:absolute;width:15px;height:15px;border:2px solid #84261b;background:#fff8df;box-shadow:0 0 0 1px #fff8;touch-action:none;cursor:nwse-resize}
+#pick i{left:50%;top:-24px;transform:translateX(-50%);border-radius:50%;cursor:grab}#pick b{right:-7px;bottom:-7px;border-radius:3px}
+.foot{justify-content:space-between;color:var(--muted);font-size:12px}.foot div{display:flex;gap:4px}.foot button{padding:3px 9px}
+#inspector{border-left:1px solid var(--edge)}.stack,#controls{padding:16px 17px}.stack{border-bottom:1px solid var(--edge)}#layers{max-height:185px;overflow:auto;margin-top:8px;scrollbar-width:thin}
+#layers article{display:flex;gap:5px;align-items:center;margin-top:4px;background:#f7f2ea;border:1px solid transparent;padding:6px;border-radius:6px}
+#layers article.active{border-color:#cc9971;background:#f9ead4}#layers button{border:none;background:none;padding:3px}#layers .target{flex:1;display:flex;align-items:center;gap:8px;text-align:left;overflow:hidden;font-size:13px}
+#layers figure{height:32px;width:42px;flex:none}#layers img{width:38px;height:28px;object-fit:contain}
+.row{flex-wrap:wrap;gap:6px;margin:9px 0}.row button{font-size:12px;padding:5px 9px}
+#controls h3{color:var(--red);margin:17px 0 9px;border-top:1px solid var(--edge);padding-top:12px}
+.ctrl{display:grid;align-items:center;gap:7px;grid-template-columns:64px minmax(45px,1fr) 72px;font-size:12px;margin:9px 0}
+input[type=range]{width:100%;margin:0}input[type=number]::-webkit-inner-spin-button{appearance:none}
+.pair{margin:9px 0;gap:10px}.pair label{flex:1;display:flex;align-items:center;gap:8px;font-size:13px;white-space:nowrap}
+#palette{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#palette label{display:flex;align-items:center;gap:4px;font-size:12px}
+.sw{width:23px;height:23px;border-radius:50%;padding:0!important;border:1px solid #b3967a}
+p,#report{font-size:12px;color:var(--muted);line-height:1.8;margin:10px 0}
+dialog{border:1px solid #e6d6bd;background:var(--cream);border-radius:12px;width:min(442px,94vw);padding:24px;color:var(--ink);max-height:90dvh}
+dialog::backdrop{background:#26130d88;backdrop-filter:blur(3px)}
+dialog h2{justify-content:space-between;margin-bottom:16px}dialog h2 button{padding:1px 8px;font-size:20px;background:transparent;border:none}
+dialog label{display:block;margin:9px 0;font-size:13px}dialog select{margin-top:4px}
+#formats{display:flex;gap:6px}#formats button{flex:1}
+button.wide{width:100%}#list{max-height:26vh;overflow:auto}
+#list label{padding:7px;background:#f2e8d8;border-radius:4px;margin:4px 0;display:flex;gap:10px;align-items:center}
+#list small{margin-left:auto;font:12px sans-serif}
+#toast{position:fixed;bottom:60px;left:50%;transform:translateX(-50%);background:#351814eb;color:white;padding:10px 17px;border-radius:8px;pointer-events:none;z-index:10}#toast:empty{display:none}
+@media(max-width:1170px){.brand span{display:none}header{padding-inline:14px}.tools{padding:8px;gap:4px}.tools button{padding:6px}.foot{font-size:11px}#hint{max-width:55%}}
+@media(max-width:960px){header{height:auto;min-height:58px;flex-wrap:wrap;padding-block:7px}.brand img{width:30px;height:34px}h1{font-size:18px}nav{gap:3px;flex-wrap:wrap}header button,header button.primary{font-size:12px;padding:6px}main{height:auto;grid-template-columns:1fr 1.1fr}.studio{grid-area:1/1/2/3;height:52dvh;min-height:350px}aside{max-height:72dvh}.pad{padding:12px}#tags{flex-wrap:wrap}.stack,#controls{padding:12px}}
+@media(max-width:600px){main{display:flex;flex-direction:column}.studio{order:-1;position:sticky;top:0;z-index:2;height:42dvh;min-height:280px}#library{height:350px}#inspector{max-height:none}.pad{padding-block:6px}.pad h2{display:none}#search{margin:0}#tags{margin:4px 0}.foot{padding:3px 9px}#shelf{padding-inline:10px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tile.wide{grid-column:auto}.tile figure,.tile.fan figure,.tile.wide figure{height:75px}.tile span{font-size:11px}.tools button{font-size:11px;padding:5px}#stage{padding:25px}nav{width:100%;justify-content:space-between}.brand{gap:7px}}
+#extent{font-size:11px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}.item[hidden]{display:none!important}
+@media(min-width:601px){.tile.tall{grid-row:span 2}.tile.tall figure{height:223px}}
+#move{position:absolute;display:grid;place-items:center;top:-11px;left:-11px;width:22px;height:22px;pointer-events:auto;touch-action:none;color:#8b1c13;background:#fff3d9;border-radius:50%;border:1px solid #9d1f1e;cursor:move;font:16px/1 serif}
+
+#backToAtlas{border:1px solid #ffe3aa70;border-radius:5px;font-size:14px;background:#6516105e;color:#fff0d6;padding:6px 10px}
+#backToAtlas:hover{background:#ffe3ab;color:#731b11}
+@media(max-width:1310px){.brand span{display:none}}
+@media(max-width:480px){#backToAtlas{font-size:12px;padding:4px 8px}}
+</style>
+<body>
+<header><div class="brand"><button id="backToAtlas" type="button">‹ 返回图集</button><img id="seal"><h1>小纹饰编辑器</h1><span>2027　曼彻斯特春节元宵晚会</span></div>
+<nav><button id="undo" title="撤销　⌘ Z">↶ 撤销</button><button id="redo" title="重做　⌘ ⇧ Z">↷ 重做</button><em></em><button id="load">打开方案</button><button title="保存为包含底图、全部图层和参数的 JSON 文件" id="save">保存方案</button><button class="primary" id="export">导出　↗</button></nav></header>
+<main>
+<aside id="library"><div class="pad"><h2>纹饰库 <small id="count"></small></h2><input id="search" type="search" placeholder="搜索名称或编号" aria-label="搜索纹饰"><div id="tags"></div><select id="series" aria-label="选择系列"><option value="">全部系列</option><option value="A">A　福羊卷角纹</option><option value="B">B　洋洋映日环</option><option value="C">C　三羊彩墨</option></select></div><div id="shelf"></div></aside>
+<section class="studio">
+<div class="tools"><button id="upload">＋ 上传底图</button><label title="画布底色"><input id="paper" aria-label="画布底色" type="color"></label><button id="dimensions"></button><button id="removeBg" hidden>移除底图</button><button id="guides" class="right">辅助线</button><button id="clean">预览</button></div>
+<div id="stage"><div id="well"><div id="canvas"><img id="reference" alt=""><div id="items"></div><div id="guidelines"></div></div><div id="pick" hidden><span id="move" title="移动选中的纹饰">✥</span><i id="rotate" title="旋转"></i><b id="scale" title="缩放"></b></div></div></div>
+<div class="foot"><span id="hint">拖动定位 · 右下角缩放 · 顶部旋转</span><div><button id="minus">−</button><button id="fit">适应</button><button id="plus">＋</button></div></div>
+</section>
+<aside id="inspector">
+<div class="stack"><h2>图层 <small id="total"></small><button id="clear" class="right text">清空纹饰</button></h2><div id="layers"></div></div>
+<div id="controls"></div></aside></main>
+<input id="file" type="file" hidden accept="image/png,image/jpeg,image/webp,image/gif,image/avif"><input id="project" type="file" hidden accept=".json">
+<dialog id="board"><form id="resizeForm"><h2>画布尺寸<button type="button" data-close>×</button></h2><div class="pair"><label>宽度 px<input id="wid" type="number" min="64" max="12000" required></label><label>高度 px<input id="hei" type="number" min="64" max="12000" required></label></div><div class="row"><button type="button" data-size="1587,2245">海报</button><button type="button" data-size="1600,1600">方形</button><button type="button" data-size="1920,1080">横屏</button><button type="button" data-size="1600,1200">横版</button></div><p>上传底图后自动匹配原图尺寸。修改画布时，底图保持比例并居中完整显示。</p><button class="primary wide">应用尺寸</button></form></dialog>
+<dialog id="download"><h2>导出纹饰<button data-close>×</button></h2>
+<div id="formats"><button data-fmt="png">透明 PNG</button><button data-fmt="svg">矢量 SVG</button></div>
+<label>导出方式<select id="scope"><option value="tight">逐件导出 · 紧边裁切</option><option value="full">逐件导出 · 全幅对位</option><option value="merge">合并为一张透明装饰层</option><option value="proof">带底图预览 · PNG</option></select></label>
+<p id="explain"></p><label>输出倍率<select id="ratio"><option value="1">1×　画布原尺寸</option><option value="2">2×　精细</option><option value="3">3×　高清</option><option value="4">4×　超清</option></select></label>
+<div class="row"><strong>选择图层</strong><button id="all">全选</button><button id="only">仅当前</button><button id="visible">所有可见</button></div>
+<div id="list"></div><p id="report" role="status"></p><button id="go" class="primary wide"></button></dialog>
+<dialog id="confirm"><h2>清空画布上的纹饰？</h2><p>保留底图和画布设置。清空后可撤销。</p><div class="row"><button data-close>取消</button><button class="primary" id="confirmed">清空纹饰</button></div></dialog>
+<div id="toast" role="status"></div><div id="loadStatus" role="status" style="position:fixed;inset:0;z-index:9999;display:grid;place-content:center;background:#faf4e7;color:#921f18;text-align:center;gap:20px"><span>正在载入纹饰…</span><button type="button" id="leave">返回图集</button></div><script src="editor.js?v=7bb3ee7baa1d"></script></body></html>

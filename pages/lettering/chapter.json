@@ -1,0 +1,40 @@
+{
+  "section": {
+    "id": "lettering",
+    "title": "主题题字",
+    "note": "「吉羊载禧，四海凝春」分作主、副两题，可分别下载和排版。",
+    "layout": "lettering",
+    "items": [
+      {
+        "id": "theme",
+        "name": "吉羊载禧",
+        "category": "主标题 · 雪白流金",
+        "kind": "calligraphy",
+        "description": "「吉」的长横向左舒展，「羊」的竖笔向下出锋。四字横书，笔画间留有飞白。",
+        "alt": "吉羊载禧，雪白流金主标题完整题字。",
+        "revision": "主标题",
+        "filename": "主Slogan",
+        "number": "12",
+        "width": 3978,
+        "height": 1088,
+        "format": "SVG",
+        "uri": "assets/typography/theme-5def4a5f30117ead.svg"
+      },
+      {
+        "id": "subtheme",
+        "name": "四海凝春",
+        "category": "副标题 · 雪白流金",
+        "kind": "calligraphy",
+        "description": "四字沿「双福衔春」的金线排开，两端各置一枚卷角羊纹。上下两朵六瓣花钿落在「海」与「凝」之间。",
+        "alt": "四海凝春，雪白流金副标题与双福衔春弧框。",
+        "revision": "带框副标题",
+        "filename": "副Slogan_带框",
+        "number": "13",
+        "width": 1527,
+        "height": 426,
+        "format": "SVG",
+        "uri": "assets/typography/subtheme-3c185c4b9c9fb522.svg"
+      }
+    ]
+  }
+}

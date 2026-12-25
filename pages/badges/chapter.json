@@ -1,0 +1,68 @@
+{
+  "section": {
+    "id": "badges",
+    "layout": "badges",
+    "title": "纪念徽章",
+    "note": "顺着三只羊的目光，便能在金环上找到各自的名字。元宵灯下，一家人团圆了，环上的题字也换成了「三羊开泰」。",
+    "revision": "V4",
+    "diameter": 44,
+    "printPackage": {
+      "filename": "2027曼城春晚Badge_印刷包.zip",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.32/CSSA-Manchester-2027-Badge-V4.zip"
+    },
+    "items": [
+      {
+        "id": "badge-haoyue",
+        "name": "昊岳",
+        "alt": "昊岳徽章，白羊昂首望向左上方的题字，右侧金色烟花绽放。",
+        "kind": "badge",
+        "number": "Badge 01",
+        "revision": "V4",
+        "filename": "昊岳_Badge",
+        "width": 520,
+        "height": 520,
+        "format": "PNG",
+        "uri": "assets/badges/badge-haoyue-6fb658406fe84a27.png"
+      },
+      {
+        "id": "badge-chunhui",
+        "name": "春晖",
+        "alt": "春晖徽章，杏色羊回眸，左侧竖排题字旁升起两盏孔明灯。",
+        "kind": "badge",
+        "number": "Badge 02",
+        "revision": "V4",
+        "filename": "春晖_Badge",
+        "width": 520,
+        "height": 520,
+        "format": "PNG",
+        "uri": "assets/badges/badge-chunhui-a27438c02f18212a.png"
+      },
+      {
+        "id": "badge-xuyang",
+        "name": "旭阳",
+        "alt": "旭阳徽章，红羊向右上方跃起，名字沿圆弧排列。",
+        "kind": "badge",
+        "number": "Badge 03",
+        "revision": "V4",
+        "filename": "旭阳_Badge",
+        "width": 520,
+        "height": 520,
+        "format": "PNG",
+        "uri": "assets/badges/badge-xuyang-c0a69c8d6116c97f.png"
+      },
+      {
+        "id": "badge-sanyang",
+        "name": "三羊开泰",
+        "alt": "三羊开泰徽章，白、杏、红三羊在金环内相聚，前景灯火朦胧。",
+        "kind": "badge",
+        "number": "Badge 04",
+        "revision": "V4",
+        "filename": "三羊开泰_Badge",
+        "width": 520,
+        "height": 520,
+        "format": "PNG",
+        "uri": "assets/badges/badge-sanyang-08ffbff96ce6adb2.png"
+      }
+    ]
+  }
+}

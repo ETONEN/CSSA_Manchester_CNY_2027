@@ -1,0 +1,75 @@
+{
+  "title": "视觉设计图集",
+  "event": "曼彻斯特春节元宵晚会",
+  "english": "MANCHESTER SPRING FESTIVAL GALA",
+  "year": "2027",
+  "cycle": "丁未",
+  "theme": "吉羊载禧，四海凝春",
+  "version": "1.32",
+  "pages": [
+    {
+      "name": "poster",
+      "anchor": "art-poster",
+      "src": "pages/poster/chapter.json?v=7164d9874ac4"
+    },
+    {
+      "name": "sheep",
+      "anchor": "art-sanyang",
+      "src": "pages/sheep/chapter.json?v=3afef5d792ff"
+    },
+    {
+      "name": "badges",
+      "anchor": "group-badges",
+      "src": "pages/badges/chapter.json?v=0afded4ae6d5"
+    },
+    {
+      "name": "patterns",
+      "anchor": "group-patterns",
+      "src": "pages/patterns/chapter.json?v=90a34bb2010f"
+    },
+    {
+      "name": "identity",
+      "anchor": "group-identity",
+      "src": "pages/identity/chapter.json?v=7793f6492146"
+    },
+    {
+      "name": "lettering",
+      "anchor": "group-lettering",
+      "src": "pages/lettering/chapter.json?v=f1fa1a995cda"
+    },
+    {
+      "name": "years",
+      "anchor": "group-years",
+      "src": "pages/years/chapter.json?v=74fffe620713"
+    },
+    {
+      "name": "ground",
+      "anchor": "group-ground",
+      "src": "pages/ground/chapter.json?v=b82907550df9"
+    },
+    {
+      "name": "ornaments",
+      "anchor": "art-ornaments",
+      "src": "pages/ornaments/chapter.json?v=1616cc6f0ff5"
+    }
+  ],
+  "downloads": {
+    "offline": {
+      "name": "CSSA-Manchester-2027-Atlas-v1.32.zip",
+      "sha256": "7ef871db77e58ee4cf5371d2934da26fe7cb53fe4201a6bf67e62bfae5c22de3",
+      "size": 79947105,
+      "tag": "atlas-v1.32",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.32/CSSA-Manchester-2027-Atlas-v1.32.zip"
+    },
+    "badges": {
+      "name": "CSSA-Manchester-2027-Badge-V4.zip",
+      "sha256": "ee251f87d1c383eca53a3562160d35c878c8ce62e2cf442af3b3146bbf5dbfba",
+      "size": 7368792,
+      "tag": "atlas-v1.32",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.32/CSSA-Manchester-2027-Badge-V4.zip"
+    }
+  },
+  "editors": {
+    "ornaments": "editors/ornaments/"
+  }
+}

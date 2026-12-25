@@ -1,0 +1,25 @@
+{
+  "section": {
+    "id": "ground",
+    "title": "竖版底图朱红暖阳",
+    "note": "点击画面可放大对照，背景图、暗纹和灯景均可单独下载。",
+    "layout": "ground",
+    "items": [
+      {
+        "id": "backdrop",
+        "name": "朱红暖阳",
+        "category": "竖版底图",
+        "kind": "backdrop",
+        "description": "橙光从左下方渐渐融入朱红，纸面透着细微颗粒。依次叠上福羊卷角纹与孔明灯景，便从「朱红暖阳」过渡到「万家灯火」。",
+        "alt": "朱红暖阳，暖橙色的光从左下方晕开，右上方透出明亮的朱红。",
+        "revision": "30",
+        "number": "16",
+        "width": 1055,
+        "height": 1491,
+        "format": "PNG",
+        "uri": "assets/backgrounds/backdrop-9c53e369f657db54.png",
+        "preview": "assets/previews/backdrop-59650558ffb2ae5c.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "cover": {
+    "id": "sanyang",
+    "name": "三羊开泰图",
+    "category": "三羊合绘",
+    "description": "昊岳昂首，春晖回眸，旭阳迎光跃起。三羊相依，合成一轮春日，寄托着游子对团圆的期盼。",
+    "alt": "白羊居上，杏羊低头回望跃起的红羊，三羊的毛色和金色笔触交织成圆。",
+    "revision": "08",
+    "number": "01",
+    "width": 1254,
+    "height": 1254,
+    "format": "PNG",
+    "uri": "assets/illustrations/sanyang-a59e0f66e6bb8ad6.png",
+    "preview": "assets/previews/sanyang-6c25dfa2e5d32767.webp"
+  },
+  "section": {
+    "id": "family",
+    "title": "三羊小像",
+    "note": "「昊」「晖」「旭」三字皆有「日」，三只羊的名字便藏着「三阳开泰」。",
+    "items": [
+      {
+        "id": "haoyue",
+        "name": "昊岳",
+        "category": "白羊 · 父亲",
+        "slogan": "昂首擎天",
+        "description": "昊为长天，岳为高山。昊岳昂首而立，为一家人撑起一片天。",
+        "alt": "白羊昊岳昂首向左，前蹄腾空，朱赭盘角间露出泥金飞白。",
+        "revision": "10J",
+        "number": "02",
+        "width": 1024,
+        "height": 1536,
+        "format": "PNG",
+        "uri": "assets/illustrations/haoyue-ac1d96e1882b398c.png",
+        "preview": "assets/previews/haoyue-7a72b3442b588299.webp"
+      },
+      {
+        "id": "chunhui",
+        "name": "春晖",
+        "category": "杏羊 · 母亲",
+        "slogan": "回眸凝春",
+        "description": "「谁言寸草心，报得三春晖。」春晖回望孩子，把春日的暖意留在这一眼里。",
+        "alt": "杏羊春晖轻提前蹄，回首望向左下方，浅杏与奶白在颈侧晕开。",
+        "revision": "10J",
+        "number": "03",
+        "width": 1254,
+        "height": 1254,
+        "format": "PNG",
+        "uri": "assets/illustrations/chunhui-c70a7cd2afadb50f.png",
+        "preview": "assets/previews/chunhui-2ee96e026a9a21c9.webp"
+      },
+      {
+        "id": "xuyang",
+        "name": "旭阳",
+        "category": "红羊 · 孩子",
+        "slogan": "奋蹄逐日",
+        "description": "旭阳是初升的太阳。少年奋蹄一跃，带着家人的牵挂，奔向新岁。",
+        "alt": "朱红色的旭阳从左下蹬地跃向右上，羊角向后掠去，双蹄向前舒展。",
+        "revision": "10J",
+        "number": "04",
+        "width": 1536,
+        "height": 1024,
+        "format": "PNG",
+        "uri": "assets/illustrations/xuyang-8e9fc82d4931a240.png",
+        "preview": "assets/previews/xuyang-de1710d3e8a5e431.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "A01",
+    "name": "七福连枝",
+    "kind": "横边",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a01-66b3300ba683b46b.svg"
+  },
+  {
+    "id": "A02",
+    "name": "簪花垂绶",
+    "kind": "侧边",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a02-f1eedb85022920a6.svg"
+  },
+  {
+    "id": "A03",
+    "name": "双角抱花",
+    "kind": "角",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a03-21fc184ccb52bb66.svg"
+  },
+  {
+    "id": "A04",
+    "name": "团扇折枝",
+    "kind": "角",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a04-7932d0525228cc67.svg"
+  },
+  {
+    "id": "A05",
+    "name": "双角衔金",
+    "kind": "长线",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a05-5c94613baacc000d.svg"
+  },
+  {
+    "id": "A06",
+    "name": "枝头六瓣",
+    "kind": "短线",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a06-751c8e56783e9564.svg"
+  },
+  {
+    "id": "A07",
+    "name": "六福团花",
+    "kind": "面",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a07-f460ef6a7b3d2a45.svg"
+  },
+  {
+    "id": "A08",
+    "name": "方胜藏羊",
+    "kind": "面",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a08-b153c9852bd2b52c.svg"
+  },
+  {
+    "id": "A09",
+    "name": "六瓣花钿",
+    "kind": "点",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a09-07e5b8a7f4c08136.svg"
+  },
+  {
+    "id": "A10",
+    "name": "福羊小印",
+    "kind": "点",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a10-ca8a443407f73591.svg"
+  },
+  {
+    "id": "A11",
+    "name": "双福衔春",
+    "kind": "弧框",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a11-d7bbc8ea73d2f59e.svg"
+  },
+  {
+    "id": "A12",
+    "name": "双角横披",
+    "kind": "横框",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a12-9e2224c218e52c75.svg"
+  },
+  {
+    "id": "A13",
+    "name": "簪花云笺",
+    "kind": "竖框",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a13-064d94eb7a7dc7dc.svg"
+  },
+  {
+    "id": "A14",
+    "name": "四方同福",
+    "kind": "圆框",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a14-5d25893c6fe441cf.svg"
+  },
+  {
+    "id": "A15",
+    "name": "方胜回廊",
+    "kind": "方框",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a15-14de9f841febb787.svg"
+  },
+  {
+    "id": "A16",
+    "name": "福满春扇",
+    "kind": "扇框",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a16-9f310c6e4d835a76.svg"
+  },
+  {
+    "id": "A17",
+    "name": "六瓣垂珠",
+    "kind": "烟花",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a17-b72e9fa85e735cff.svg"
+  },
+  {
+    "id": "A18",
+    "name": "卷角花轮",
+    "kind": "烟花",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a18-c5ba3240a9ba8177.svg"
+  },
+  {
+    "id": "A19",
+    "name": "连枝双喜",
+    "kind": "烟花",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a19-41cf944f68fee7cf.svg"
+  },
+  {
+    "id": "A20",
+    "name": "锦扇迎春",
+    "kind": "烟花",
+    "dir": "A_福羊卷角纹",
+    "file": "../../assets/ornaments/orn-a20-18cbcc54da507de2.svg"
+  },
+  {
+    "id": "B01",
+    "name": "花蔓金带",
+    "kind": "横边",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b01-35e3e6fbe19a58af.svg"
+  },
+  {
+    "id": "B02",
+    "name": "星落双弦",
+    "kind": "侧边",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b02-24ad84a03309f93e.svg"
+  },
+  {
+    "id": "B03",
+    "name": "如意回廊",
+    "kind": "角",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b03-762695d995361058.svg"
+  },
+  {
+    "id": "B04",
+    "name": "折月金锋",
+    "kind": "角",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b04-7ecbc583672804da.svg"
+  },
+  {
+    "id": "B05",
+    "name": "如意分金",
+    "kind": "长线",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b05-ea4c145fb475beea.svg"
+  },
+  {
+    "id": "B06",
+    "name": "一笔飞金",
+    "kind": "短线",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b06-fcf57a392f74b496.svg"
+  },
+  {
+    "id": "B07",
+    "name": "六曜团花",
+    "kind": "面",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b07-766fb5a42747e1f6.svg"
+  },
+  {
+    "id": "B08",
+    "name": "满庭星屑",
+    "kind": "面",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b08-cb40db66e3c1c92f.svg"
+  },
+  {
+    "id": "B09",
+    "name": "映日星芒",
+    "kind": "点",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b09-95f2796ee722b9b1.svg"
+  },
+  {
+    "id": "B10",
+    "name": "花间小月",
+    "kind": "点",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b10-1c6fbca46862f855.svg"
+  },
+  {
+    "id": "B11",
+    "name": "金弦映月",
+    "kind": "弧框",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b11-fd7dec743c1dfd21.svg"
+  },
+  {
+    "id": "B12",
+    "name": "如意金匾",
+    "kind": "横框",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b12-c93eca3cf59615f8.svg"
+  },
+  {
+    "id": "B13",
+    "name": "星垂金阙",
+    "kind": "竖框",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b13-4fa36c51a10caece.svg"
+  },
+  {
+    "id": "B14",
+    "name": "玲珑日窗",
+    "kind": "圆框",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b14-8b1a22a6da150b58.svg"
+  },
+  {
+    "id": "B15",
+    "name": "映日方窗",
+    "kind": "方框",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b15-dd0c112ecb9ac88d.svg"
+  },
+  {
+    "id": "B16",
+    "name": "月照金屏",
+    "kind": "扇框",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b16-f64439df556436b9.svg"
+  },
+  {
+    "id": "B17",
+    "name": "金柳垂辉",
+    "kind": "烟花",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b17-5db3ef4ac4e1f6ce.svg"
+  },
+  {
+    "id": "B18",
+    "name": "日晕流星",
+    "kind": "烟花",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b18-649dd6478fca8937.svg"
+  },
+  {
+    "id": "B19",
+    "name": "双星照夜",
+    "kind": "烟花",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b19-617ba0ab199f5cef.svg"
+  },
+  {
+    "id": "B20",
+    "name": "金雨满庭",
+    "kind": "烟花",
+    "dir": "B_洋洋映日环",
+    "file": "../../assets/ornaments/orn-b20-4401df5d7ff81804.svg"
+  },
+  {
+    "id": "C01",
+    "name": "朱霞流绢",
+    "kind": "横边",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c01-83609b54b68563b8.svg"
+  },
+  {
+    "id": "C02",
+    "name": "春晖垂彩",
+    "kind": "侧边",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c02-46bfbb193f48a881.svg"
+  },
+  {
+    "id": "C03",
+    "name": "杏云含春",
+    "kind": "角",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c03-d9ec8947f1e44566.svg"
+  },
+  {
+    "id": "C04",
+    "name": "旭日回锋",
+    "kind": "角",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c04-f31166b9ba1cb3cc.svg"
+  },
+  {
+    "id": "C05",
+    "name": "雪毫牵金",
+    "kind": "长线",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c05-2a822bdae1f4278a.svg"
+  },
+  {
+    "id": "C06",
+    "name": "一抹丹霞",
+    "kind": "短线",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c06-fe0a83710c0d3958.svg"
+  },
+  {
+    "id": "C07",
+    "name": "昊岳舒云",
+    "kind": "面",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c07-d814eaec0275eab0.svg"
+  },
+  {
+    "id": "C08",
+    "name": "旭阳踏风",
+    "kind": "面",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c08-247a45c2a6df5c12.svg"
+  },
+  {
+    "id": "C09",
+    "name": "三色春英",
+    "kind": "点",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c09-c5c5d6104bb2d285.svg"
+  },
+  {
+    "id": "C10",
+    "name": "杏雨洒金",
+    "kind": "点",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c10-5cbca98837530b79.svg"
+  },
+  {
+    "id": "C11",
+    "name": "云霞捧春",
+    "kind": "弧框",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c11-f49b2717ea48edd6.svg"
+  },
+  {
+    "id": "C12",
+    "name": "流霞绫带",
+    "kind": "横框",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c12-a6cb1e76ece10727.svg"
+  },
+  {
+    "id": "C13",
+    "name": "春晖长卷",
+    "kind": "竖框",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c13-2c110da5f8d5e103.svg"
+  },
+  {
+    "id": "C14",
+    "name": "三彩凌云",
+    "kind": "圆框",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c14-7d8c727fe8f1c57e.svg"
+  },
+  {
+    "id": "C15",
+    "name": "锦云四合",
+    "kind": "方框",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c15-0357f34078edc4c5.svg"
+  },
+  {
+    "id": "C16",
+    "name": "霞开折扇",
+    "kind": "扇框",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c16-d55a055da180a802.svg"
+  },
+  {
+    "id": "C17",
+    "name": "杏雪初绽",
+    "kind": "烟花",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c17-6f3ee2d594a3988e.svg"
+  },
+  {
+    "id": "C18",
+    "name": "朱霞锦菊",
+    "kind": "烟花",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c18-27e7f1e517b6ace2.svg"
+  },
+  {
+    "id": "C19",
+    "name": "三彩星河",
+    "kind": "烟花",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c19-6afa6d37c817921b.svg"
+  },
+  {
+    "id": "C20",
+    "name": "春晖飞羽",
+    "kind": "烟花",
+    "dir": "C_三羊彩墨",
+    "file": "../../assets/ornaments/orn-c20-7440c2f5d62fdfc7.svg"
+  }
+]
