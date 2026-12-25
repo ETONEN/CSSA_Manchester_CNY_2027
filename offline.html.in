@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>2027曼彻斯特春节元宵晚会 · 视觉设计图集</title>
+<style>
+:root{--paper:#faf4e7;--ink:#38231f;--red:#a12c1b;--gold:#ffda94;--line:#c9b391;--song:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;--roman:Baskerville,"Times New Roman",serif;--gutter:clamp(28px,7.2vw,130px)}
+*{box-sizing:border-box}
+body,figure,h1,h2,h3,p,ul{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.7 "PingFang SC","Microsoft YaHei",sans-serif}
+body:has(dialog[open]){overflow:hidden}
+button,a{font:inherit;color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}
+button{background:none;border:0;padding:0}
+button:disabled{opacity:.32;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid #ca8d37;outline-offset:5px}
+svg{display:inline-block;width:1.25em;height:1.25em;flex:none;vertical-align:middle;stroke:currentColor;stroke-width:1.55;fill:none;stroke-linejoin:round;stroke-linecap:round}
+h1,h2,h3,.song{font-family:var(--song);font-weight:600}
+.wrap{max-width:1700px;margin:auto;padding-inline:var(--gutter)}
+.cover{color:#fff2d4;background:radial-gradient(ellipse 55% 110% at 70% 56%,#da542a 0%,#b3321d 53%,transparent 95%),linear-gradient(123deg,#771818,#98251a 80%,#741a14);position:relative;isolation:isolate;overflow:hidden}
+.cover:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' width='220' height='220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.4'/%3E%3C/svg%3E");mix-blend-mode:overlay;opacity:.5}
+.mast{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding-block:24px;border-bottom:1px solid #ffdaa24d;gap:18px}
+.brand,.index,.inline,.actions,.label,.sectHead,.tones,.cardTitle,.meta,.viewerTop,.tools,.download,.logoYear,.artLabel{display:flex;align-items:center}
+.brand{gap:16px;letter-spacing:.14em;font-size:15px}
+.year{font:32px/1 var(--roman);letter-spacing:.02em;color:var(--gold)}
+.brand .year{border-right:1px solid #fadc9c75;padding-right:16px}
+.event{justify-self:center;width:clamp(240px,25vw,284px);max-width:100%}
+.event img{display:block;width:100%;height:auto}
+.index{justify-self:end;letter-spacing:.18em;gap:11px;padding:8px 0 8px 12px;font-size:15px}
+.index svg{font-size:18px}
+.hero{display:grid;grid-template-columns:46fr 54fr;align-items:center;min-height:535px;padding-block:clamp(44px,4.8vw,86px);gap:1vw}
+.lead{position:relative;z-index:1}
+.label{font-size:13px;letter-spacing:.22em;color:var(--gold);gap:14px}
+.label:after{content:"";height:1px;width:70px;background:linear-gradient(90deg,#ffdb92,transparent)}
+.label i{font:italic 23px/1 var(--roman);letter-spacing:.04em}
+.title{display:flex;align-items:center;gap:1.4vw;margin:26px 0 13px}
+h1{font-size:clamp(54px,5.38vw,94px);line-height:1.2;letter-spacing:.055em;white-space:nowrap}
+.title>.seal{font:500 clamp(13px,1.22vw,20px)/1.1 var(--song);color:#ffe2a2;writing-mode:vertical-rl;border:1px solid currentColor;padding:.3em .16em .1em;letter-spacing:.18em;border-radius:3px}
+.theme{font:500 clamp(19px,1.75vw,30px)/1.55 var(--song);color:var(--gold);letter-spacing:.23em}
+.description{font-size:clamp(15px,1.09vw,19px);line-height:2.05;max-width:25em;color:#ffe6cf;margin:25px 0 33px;letter-spacing:.055em;text-wrap:balance}
+.actions{flex-wrap:wrap;gap:24px}
+.action,.download,.inline{display:inline-flex;gap:9px;align-items:center;font-size:14px;letter-spacing:.06em}
+.action{padding:12px 23px;background:#ffeac5;color:#7f2216;border-radius:3px;font-weight:600;transition:.2s}
+.action:hover{background:#fff7e6}
+.download{border-bottom:1px solid currentColor;padding:5px 0}
+.download:hover,.index:hover,.inline:hover{opacity:.75}
+.coverPreview{min-width:0}
+.coverPreview .tones{margin-top:18px;justify-content:center;color:#ffe8bf}
+.coverPreview .swatch{border-color:#ffebbd8a}
+.coverArt[data-paper=red]{background:transparent}
+.coverArt{border-radius:4px;position:relative;isolation:isolate;display:block;width:min(100%,clamp(456px,39vw,675px));aspect-ratio:1;margin:auto;cursor:zoom-in}
+.coverArt img{width:97%;height:97%;object-fit:contain;display:block;margin:auto}
+
+.collection{padding-block:66px 72px}
+.collection+.collection{border-top:1px solid var(--line)}
+.sectHead{justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}
+h2{font-size:clamp(32px,3.1vw,54px);line-height:1.25;letter-spacing:.12em;color:#792017}
+.intro{font-size:15px;color:#765b48;margin-top:14px;max-width:46em;letter-spacing:.025em;text-wrap:balance}
+.tones{flex-shrink:0;gap:14px;font-size:13px;letter-spacing:.1em;color:#735441;padding:5px}
+.swatch{width:24px;height:24px;border:1px solid #35180225;border-radius:50%}
+.swatch[aria-pressed=true]{outline:1px solid currentColor;outline-offset:4px}
+[data-paper=red]{background:radial-gradient(ellipse at 45% 45%,#bf492c,#8c2119)}
+[data-paper=ink]{background:#2d2426}
+[data-paper=ivory]{background:#fffdfa}
+[data-paper=grid]{background:repeating-conic-gradient(#e4ded5 0 25%,#fffcf6 0 50%) 50% 50%/24px 24px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:46px clamp(21px,2.1vw,38px)}
+.art{width:100%;display:grid;place-items:center;position:relative;aspect-ratio:1.025;overflow:hidden;cursor:zoom-in;border-radius:3px;color:#fddba6}
+.art[data-paper=ivory],.art[data-paper=grid]{color:#783b25}
+.art img{position:absolute;inset:10% 6%;width:88%;height:80%;object-fit:contain;transition:transform .36s}
+.art:hover img{transform:scale(1.045)}
+.artLabel{justify-content:space-between;position:absolute;left:5.5%;right:5.5%;top:5%;font:italic 22px var(--roman);letter-spacing:.06em}
+.artLabel svg{width:19px;height:19px}
+.meta{justify-content:space-between;gap:10px}
+.card .label{margin:21px 0 11px;justify-content:flex-start;color:var(--red)}
+.card .label:before{display:none}
+.card .label:after{background:linear-gradient(90deg,#ba7a42,transparent)}
+.card .artLabel{left:auto}
+.cardTitle{gap:18px;flex-wrap:wrap}
+h3{font-size:32px;line-height:1.4;letter-spacing:.08em}
+.role,.meta{font-size:13px;color:#795a46;letter-spacing:.04em}
+.verse{font:600 20px/1.6 var(--song);color:var(--red);letter-spacing:.17em;margin-top:6px}
+.story{margin:12px 0 24px;font-size:15px;line-height:1.9;color:#664e42}
+.card{display:flex;flex-direction:column}
+.meta{margin-top:auto;border-top:1px solid #d9cabb;padding-top:12px;line-height:1.4}
+.meta .download{color:#8f271b;font-size:13px;border:0}
+.foot{border-top:1px solid var(--line);padding:24px 0 32px;display:flex;justify-content:space-between;gap:16px;color:#855844;font-size:13px;letter-spacing:.08em}
+dialog{border:0;padding:0;color:var(--ink);background:var(--paper);width:min(1160px,94vw);max-width:none;max-height:94dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#21100fd9}
+.viewerTop{justify-content:space-between;gap:12px;padding:15px 24px}
+.viewerTop h2{font-size:24px;letter-spacing:.06em}
+.icon{display:grid;place-items:center;width:40px;height:40px}
+.icon:hover{background:#a3271512}
+#stage{height:clamp(210px,62dvh,880px);overflow:auto;overscroll-behavior:contain;display:flex;position:relative}
+#stage:not(.composite)>img{margin:auto;width:100%;height:100%;padding:22px;object-fit:contain;cursor:zoom-in}
+#stage.actual:not(.composite)>img{flex:none;width:auto;height:auto;padding:0;cursor:zoom-out}
+.tools{padding:14px 22px;gap:18px;justify-content:space-between;flex-wrap:wrap}
+.tools .action{background:#8f271b;color:#fff3de}
+.tools .meta{margin:0;padding:0;border:0}
+.tools .tones{margin-right:auto}
+#directory{width:min(490px,95vw);margin:0 0 0 auto;height:100dvh;max-height:100dvh;padding:14px 18px}
+#directory .viewerTop{padding:10px 8px 22px}
+.entries{list-style:none;padding:0}
+.entries a{display:grid;grid-template-columns:30px 74px 1fr 20px;gap:14px;align-items:center;padding:16px 6px;border-top:1px solid #d7c6ad}
+.entries a:hover{background:#ecdcc5}
+.entries img{width:74px;height:74px;object-fit:contain;background:#832518;padding:7px}
+.entries small{display:block;color:#83614d;font-size:13px}
+.entries strong{font:600 21px var(--song)}
+.entries i{font:italic 20px var(--roman);color:var(--red)}
+@media(max-width:1050px){:root{--gutter:4.5vw}.hero{min-height:0}.description{max-width:23em}.brand{gap:10px}.brand .year{padding-right:10px}.grid{column-gap:18px}.meta{font-size:12px}.sectHead{align-items:start}.artLabel{font-size:18px}}
+@media(max-width:820px){.mast{grid-template-columns:1fr auto;gap:10px;padding:16px 0}.event{grid-column:1/-1;grid-row:1;width:min(74vw,256px)}.brand,.index{font-size:13px}.year{font-size:24px}.hero{display:flex;flex-direction:column;gap:34px;padding-block:35px}.coverPreview{order:-1;width:min(76vw,420px)}.lead{text-align:center}.label,.title,.actions{justify-content:center}.title{margin:12px 0;gap:12px}h1{font-size:min(10vw,63px)}.label:before{content:"";width:50px;height:1px;background:linear-gradient(90deg,transparent,#ffdb92)}.label:after{width:50px}.theme{font-size:18px}.description{font-size:14px;line-height:1.85;margin:18px auto 22px;max-width:29em}.actions{gap:18px}.action{padding:10px 16px}.collection{padding:40px 0}.sectHead{flex-direction:column;gap:14px;margin-bottom:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tools{gap:10px;padding:12px 15px}.tools .meta{width:100%;order:5}.viewerTop{padding:10px 14px}#stage{height:52dvh}.foot{font-size:12px}}
+@media(max-width:560px){:root{--gutter:6vw}.grid{grid-template-columns:1fr;row-gap:35px}.intro,.story{font-size:14px}.card .label{margin-top:16px}.story{margin-bottom:14px}.verse{margin-top:1px}.art{aspect-ratio:1.13}.foot{flex-wrap:wrap}.tools .tones{width:100%;justify-content:center;order:4}.tools .meta{justify-content:center}.entries a{gap:9px;grid-template-columns:26px 60px 1fr 18px}.entries img{width:60px;height:60px}.entries strong{font-size:18px}.viewerTop h2{font-size:19px}.viewerTop .icon{width:32px}.viewerTop{gap:3px}}
+/* 通铺纹样 */
+.patternList{display:grid;gap:46px}
+.pattern{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:clamp(30px,4vw,82px);scroll-margin-top:20px}
+.pattern .art{aspect-ratio:1.82}
+.pattern .art img{inset:0;width:100%;height:100%;object-fit:cover}
+.pattern .art.detail img{transform:scale(2.65)}
+.pattern .art:hover img{transform:scale(1)}
+.pattern .art.detail:hover img{transform:scale(2.7)}
+.pattern .artLabel{top:14px;left:auto;right:14px;background:#50160eb8;color:var(--gold);padding:8px;border-radius:50%}
+.pattern .tones,.ring .tones{margin:16px 0 0;padding-inline:5px}
+.ring .tones{margin:0 0 20px}
+.pattern .label{color:#a02e1b}
+.pattern .label:after{background:linear-gradient(90deg,#bd8444,transparent)}
+.pattern h3{font-size:clamp(30px,2.65vw,48px);margin:14px 0}
+.pattern .story{max-width:30em;margin-bottom:16px}
+.pattern .meta{margin:18px 0 0;padding-top:16px}
+.pattern .actions{gap:17px}
+.pattern .actions .download{border:0}
+.modes{display:flex;gap:24px;margin-top:14px;color:#88634d;font-size:14px;letter-spacing:.05em}
+.modes button{padding:3px 0;border-bottom:1px solid transparent}
+.modes [aria-pressed=true]{border-color:currentColor;color:#9a2417;font-weight:600}
+.entries img.texture{padding:0;object-fit:cover}
+.pattern .meta,.pattern .actions,.modes{flex-wrap:wrap}
+#stage:not(.composite)>img.texture{padding:0}
+@media(max-width:900px){.pattern{grid-template-columns:1fr;gap:22px}.pattern .art{aspect-ratio:1.95}.pattern h3{margin:9px 0}.modes{margin-top:10px}.pattern .actions{gap:12px}.pattern .meta{margin-top:15px}}
+@media(max-width:560px){.pattern .art{aspect-ratio:1.48}.modes{font-size:13px;gap:18px}.pattern .meta{gap:10px}.pattern .actions{gap:16px}.tools .download{font-size:13px}}
+@media print{.modes,.pattern .actions{display:none}.pattern{break-inside:avoid}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.index,.actions,.tones,.meta a,.foot a,dialog,.artLabel svg{display:none!important}.wrap{padding:0 20px}.hero{min-height:0}.cover,.art{print-color-adjust:exact;-webkit-print-color-adjust:exact}.grid{grid-template-columns:repeat(3,1fr)}.collection{break-before:page}.card{break-inside:avoid}.coverArt{width:100%}}
+
+/* 作品与版本 */
+#directory .viewerTop{position:sticky;top:-14px;background:var(--paper);z-index:2}
+#directory{scrollbar-width:thin}
+.entries a{padding:12px 6px}
+.entries img{height:64px;background:#962a1c}
+.entries img[data-art=seal]{background:#f1dfbf}
+.entries img[data-art=backdrop]{object-fit:cover;padding:0}
+#jump{position:fixed;z-index:5;right:18px;bottom:20px;background:#7f211b;color:#ffeaca;box-shadow:0 3px 15px #3d110e22;border-radius:30px;padding:11px 16px;letter-spacing:.1em;display:flex;align-items:center;gap:7px;font-size:14px}
+#jump[hidden],[hidden]{display:none!important}
+.feature{scroll-margin-top:18px}
+.feature .label{color:var(--red);margin:0 0 11px}
+.feature .label:after{background:linear-gradient(90deg,#ba7a42,transparent)}
+.feature h3{font-size:clamp(26px,2.45vw,42px);color:var(--ink);line-height:1.36;letter-spacing:.05em}
+.feature .story{margin:14px 0 20px;max-width:38em}
+.feature .meta{flex-wrap:wrap;gap:12px}
+.feature .actions{gap:18px}
+.feature .art .artLabel,.composed .artLabel{left:auto;right:14px;top:14px;background:#551713a6;color:#ffe5ab;padding:8px;border-radius:50%}
+.feature .art img{display:block;transition:none}
+.feature .art:hover img{transform:none}
+.feature .modes{margin:0 0 14px;gap:18px}
+.feature .modes button{letter-spacing:.04em}
+.ring,.calligraphy,.backdrop{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:center;gap:clamp(30px,4vw,82px)}
+.ring .art{aspect-ratio:1.54}
+.ring .art img{inset:4% 0;width:100%;height:92%;object-fit:contain}
+.identityList{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.72fr);gap:clamp(25px,3vw,64px)}
+.identityList .feature,.feature .copy{display:flex;flex-direction:column;min-width:0}
+.identityList .copy{flex:1;margin-top:23px}
+.identityList .art{height:clamp(205px,22vw,370px);aspect-ratio:auto}
+.identityList .art img{inset:17% 6%;width:88%;height:66%}
+.wordmark .art img{height:80%;inset:10% 6%}
+.letteringList{display:grid;gap:50px}
+.calligraphy .art{aspect-ratio:2.72}
+.calligraphy .art img{inset:13% 5%;width:90%;height:74%}
+#art-subtheme .art img{inset:13% 9%;width:82%;height:74%}
+
+.sheetSet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.4vw,28px)}
+.sheet{aspect-ratio:var(--sheet-ratio);background:#99190f;overflow:hidden}
+.sheetSet .sheet img{inset:auto;left:50%;top:0;width:100%;height:auto;object-fit:contain;transform:translateX(-50%)}
+.sheetSet .sheet:hover img{transform:translateX(-50%)}
+.sheetSet figcaption{margin-top:10px;color:#835039;font:600 17px/1.6 var(--song);letter-spacing:.06em}
+.sheetSet .artLabel{opacity:0;transition:opacity .15s}
+.sheetSet .art:hover .artLabel,.sheetSet .art:focus-visible .artLabel{opacity:1}
+.backdrop .copy{display:grid;gap:22px}
+.backdrop .meta{margin:0;max-width:100%}
+.viewerTop h2{text-align:center;text-wrap:balance}
+.previewTools{display:flex;justify-content:center;gap:24px;margin:0 0 12px}
+#stage.composite{background:#2d2426;align-items:center;justify-content:center}
+#stage.composite .sheet{position:relative;height:min(100%,130vw);max-width:100%;flex:none;overflow:hidden}
+#stage.composite .sheet img{position:absolute;transform:translateX(-50%);height:auto;margin:0;padding:0;cursor:default}
+#stage.composite .sheet img{width:100%;top:0;left:50%}
+.tools .hint{color:#80553b;font-size:13px}
+.tools .action{white-space:nowrap}
+@media(max-width:1050px){.identityList{grid-template-columns:1fr 1.45fr}.ring .art{aspect-ratio:1.28}.calligraphy .art{aspect-ratio:1.85}.foot{padding-right:80px}}
+@media(max-width:900px){.ring,.calligraphy,.backdrop{grid-template-columns:1fr;gap:22px}.ring .art{aspect-ratio:1.45}.calligraphy .art{aspect-ratio:2.2}.identityList{grid-template-columns:1fr;gap:44px}.identityList .art{height:auto;aspect-ratio:2.2}.identityList .seal .art{aspect-ratio:1.75}.feature h3{font-size:29px}.feature .label,.pattern .label{justify-content:flex-start}.feature .label:before,.pattern .label:before{display:none}.feature .actions{gap:14px}.sheetSet figcaption{font-size:14px}.tools{gap:12px}}
+@media(max-width:560px){.feature h3{font-size:clamp(21px,6.3vw,29px)}.feature .story{margin:10px 0 14px}.sheetSet{grid-template-columns:1fr 1fr;gap:18px}.viewerTop h2{font-size:17px}.viewerTop .inline{gap:0}.identityList .art,.calligraphy .art{aspect-ratio:1.9}.feature .art .artLabel{top:6px;right:6px;padding:5px}.feature .artLabel svg{width:15px;height:15px}.feature .meta{font-size:12px}.feature .meta .download{font-size:12px}.tools .download,.tools .inline{font-size:12px}.previewTools{gap:15px}.tools .hint{font-size:12px}.foot{padding-right:50px}#jump{padding:10px;right:10px;bottom:16px}#jump span{display:none}.entries img{width:60px;height:60px}}
+@media print{#jump,.modes,.previewTools,.feature .actions{display:none!important}.feature{break-inside:avoid}}
+
+/* 小纹饰集 */
+.ornHead{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:30px}
+.ornHead .label{color:var(--red);margin-bottom:11px;justify-content:flex-start}
+.ornHead .label:before{display:none}
+.ornHead .label:after{background:linear-gradient(90deg,#bd8444,transparent)}
+.ornHead .actions{gap:18px;color:var(--red)}
+.ornHead>div:first-child{flex:1 1 390px}
+.ornHead .action{background:var(--red);color:#fff5dd;padding:10px 16px;border:1px solid var(--red)}
+.ornHead .action:hover{background:#821f13}
+.ornHead .overview{background:transparent;color:var(--red);border-color:#c99771}
+.ornHead .overview:hover{background:#f8e5c6}
+#studio{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;overflow:hidden}
+#studio iframe{display:block;border:0;width:100%;height:100%}
+@media(max-width:560px){.ornHead .actions{width:100%;gap:12px!important}.ornHead .action{padding:9px 12px}.ornHead .action,.ornHead .download{font-size:13px;gap:6px}}
+@media(max-width:450px){.ornHead .actions{display:grid;grid-template-columns:1fr 1fr}.ornHead .action{justify-content:center}.ornHead .download{grid-column:span 2;justify-self:start}}
+
+.ornSets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.1vw,38px)}
+.ornSet{min-width:0;scroll-margin-top:24px;border-top:1px solid var(--line);padding-top:15px}
+.ornSet h3{font-size:clamp(23px,2vw,33px);color:#792017}
+.ornSet h3 i{font:italic 1.13em var(--roman);color:#b25929;margin-right:13px}
+.ornSet .tones{margin:11px 0 18px}
+.ornGrid{display:grid;grid-template-columns:22fr 39fr 39fr;gap:16px clamp(8px,1vw,18px)}
+.orn{min-width:0;display:flex;flex-direction:column;scroll-margin-top:20px;break-inside:avoid}
+.orn.wide{grid-column:1/-1}
+.orn.tall{grid-row:span 3}
+.orn .art{aspect-ratio:1.1}
+.orn.wide .art{aspect-ratio:4.3}
+.orn.tall .art{aspect-ratio:auto;flex:1}
+.orn.wide .art img{inset:11% 4%;width:92%;height:78%}
+.orn.tall .art img{inset:4% 8%;width:84%;height:92%}
+.orn .art:hover img{transform:scale(1.025)}
+.orn figcaption{font:600 clamp(14px,1.08vw,18px)/1.5 var(--song);letter-spacing:.02em;margin-top:7px;text-align:center}
+.orn figcaption i{font:italic 1.05em var(--roman);color:#a34120;margin-right:6px}
+.orn.tall figcaption i{display:block;margin:0}
+.ornLinks{display:flex;align-items:center;justify-content:center;gap:12px}
+.ornLinks a{color:var(--red);font:600 13px/1.5 var(--roman);padding:5px 2px}
+.ornLinks a:hover{text-decoration:underline}
+.ornLinks a+a:before{content:"";border-left:1px solid var(--line);margin-right:13px}
+.orn.wide figcaption{display:flex;align-items:center;gap:4px}
+.orn.wide .ornLinks{margin-left:auto}
+.orn.tall .ornLinks{flex-wrap:wrap;gap:0 9px}
+.orn.tall .ornLinks a+a:before{display:none}
+.ornNav{display:none}
+@media(max-width:1150px){
+ .ornSets{grid-template-columns:1fr;gap:38px}
+ .ornSet header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+ .ornSet .tones{margin:0}
+ .ornNav{display:flex;gap:18px;margin-bottom:20px;flex-wrap:wrap;font-size:14px;color:var(--red)}
+ .ornNav a{border-bottom:1px solid var(--line)}
+ .ornGrid{column-gap:16px}
+ .orn .art{max-height:205px}
+ .orn.tall .art{max-height:none}
+ .orn.wide .art{max-height:135px}
+}
+@media(max-width:560px){
+ .ornHead .actions{gap:15px}.ornNav{font-size:12px;gap:12px}
+ .orn .art{aspect-ratio:1}.ornGrid{gap:13px 8px}
+ .orn.tall .ornLinks{flex-direction:column}
+ .orn .ornLinks{gap:8px}.ornLinks a+a:before{margin-right:9px}
+ .orn figcaption{font-size:14px}.orn.tall figcaption{font-size:13px}
+ .orn.wide .art{aspect-ratio:3.7}
+}
+@media print{.ornLinks,.ornNav{display:none}.ornSet{break-inside:avoid}}
+/* 卷首主视觉 */
+.front{
+ --pw:min(49vw,clamp(290px,calc((100svh - 210px) * .7069),795px));
+ position:relative;isolation:isolate;overflow:hidden;color:#ffebc9;
+ background:
+  radial-gradient(ellipse 35% 39% at 36% 77%,#ff9429a1,#ff611447 46%,transparent 100%),
+  radial-gradient(ellipse 46% 58% at 80% 22%,#ff511f63,transparent 85%),
+  radial-gradient(ellipse 54% 71% at 51% 49%,#d92313 0%,#b6090e 55%,#810409 100%)
+}
+.front::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(to bottom,#5b000930,transparent 26%,transparent 77%,#63030d4d)}
+.frontGrain{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:-1;opacity:.36;mask-image:linear-gradient(90deg,#000,transparent 37% 63%,#000)}
+@media screen and (min-width:821px){.front{min-height:100svh;display:grid;grid-template-rows:auto 1fr}.front>.wrap{width:100%}.frontPlate{width:100%}}
+.front .mast{position:relative;z-index:1;padding-block:18px;border-color:#ffdc9763}
+.front .year{color:#ffe5ae}
+.frontPlate{margin:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(26px,4svh,54px) 0 18px}
+.mounted{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;width:min(100%,calc(var(--pw) * 2.6));isolation:isolate;position:relative}
+.mountRing{
+ position:absolute;z-index:-1;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;
+ width:min(calc(var(--pw)*1.86),calc(52vw + var(--pw)*.4));opacity:.34;
+ mask-image:linear-gradient(transparent 2%,#000 19% 82%,transparent 98%)
+}
+.posterArt{display:block;width:var(--pw);cursor:zoom-in;box-shadow:0 0 0 5px #a90b10,0 0 0 6px #ffce79,0 17px 45px -5px #55000b96}
+.posterArt img{display:block;width:100%;height:auto}
+.posterArt:focus-visible{outline-offset:10px}
+.frontPlate figcaption{position:relative;display:flex;align-items:center;justify-content:center;gap:6px 20px;margin-top:22px;font-size:13px;letter-spacing:.06em;text-align:center;color:#ffe5ae}
+.frontPlate .download{font-size:13px;gap:6px;border-bottom:0;padding-block:6px}
+.couplet{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px}
+.couplet b{writing-mode:vertical-rl;font:500 clamp(24px,min(2.5vw,4.15svh),47px)/1 var(--song);letter-spacing:.47em;margin-bottom:-.47em;color:#ffe5ae}
+.couplet img{height:clamp(64px,11svh,150px);opacity:.88}
+.couplet img:last-child{transform:rotate(180deg)}
+.couplet:first-of-type{transform:translateX(-10%)}
+.couplet:last-of-type{transform:translateX(10%)}
+.entries a[href="#art-poster"] i{font:600 13px var(--song);white-space:nowrap}
+.entries img[data-art=poster]{background:transparent;padding:0}
+@media(max-width:1100px){
+ .front{--pw:min(50vw,clamp(290px,calc((100svh - 212px) * .7069),685px))}
+ .couplet{gap:17px}
+}
+@media(max-width:820px){
+ .front .mast{padding-block:15px}
+ .front{--pw:min(61vw,clamp(300px,calc((100svh - 237px) * .7069),570px))}
+ .couplet b{font-size:clamp(20px,3.5vw,27px)}
+ .couplet img{height:min(14vw,104px)}
+}
+@media(max-width:600px){
+ .front{--pw:min(70vw,clamp(240px,calc((100svh - 256px) * .7069),420px))}
+ .frontPlate{padding:30px 0 17px}
+ .couplet{gap:12px}
+ .couplet b{font-size:clamp(14px,4.1vw,20px);letter-spacing:.38em;margin-bottom:-.38em}
+ .couplet img{height:13vw}
+ .frontPlate figcaption{gap:4px 0;flex-direction:column;margin-top:19px;font-size:12px}
+ .posterArt{box-shadow:0 0 0 3px #a90b10,0 0 0 4px #ffce79,0 10px 24px #52000c80}
+}
+@media(max-height:575px) and (min-width:601px){
+ .couplet{gap:10px}.couplet img{height:58px}.couplet b{font-size:20px}
+}
+@media print{.front{break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}.posterArt img{width:auto;max-width:100%;max-height:70vh;margin:auto}.frontPlate .download{display:none}}
+.orn.wide.curved .art{aspect-ratio:2.8}
+.ornGrid+.ornGrid{margin-top:16px}
+.fireGrid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.fireGrid>.orn{grid-column:span 3}
+.fireGrid .orn .art{aspect-ratio:1}.fireGrid .orn .art img{inset:5%;width:90%;height:90%}
+.frameGrid .orn.tall.solo{grid-row:span 1}
+.frameGrid .orn.wide.fan .art{aspect-ratio:2.35;max-height:275px}
+.frameGrid .orn.wide.curved .art{max-height:240px}
+.frameGrid .orn.wide.flat .art{aspect-ratio:3.9;max-height:195px}
+.frameGrid .orn:not(.wide,.tall) .art{aspect-ratio:.96}
+.frameGrid .orn.tall .art{min-height:104px}
+.frameGrid .orn.tall figcaption i{display:inline}
+.frameGrid .orn.tall .ornLinks{flex-direction:row;gap:6px}
+.frameGrid .orn.tall .ornLinks a{font-size:12px}
+@media(max-width:560px){.frameGrid .orn.tall figcaption i{display:block}.frameGrid .orn.tall .ornLinks{gap:4px}}
+.yearsList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,58px)}
+.yearmark .art{aspect-ratio:1.7}
+.yearmark .art img{inset:7% 5%;width:90%;height:86%}
+.yearmark .copy{margin-top:22px}
+.yearmark .story{max-width:none}
+@media(max-width:740px){.yearsList{grid-template-columns:1fr;gap:36px}.yearmark .art{aspect-ratio:1.5}.yearmark .copy{margin-top:16px}}
+/* 孔明灯单体与整版灯景 */
+.patternList{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(22px,2.3vw,44px)}
+.patternList>:not(.lantern,.lights){grid-column:1/-1}
+.lantern,.lights{display:flex;flex-direction:column;gap:22px;min-width:0}
+.patternList :is(.lantern,.lights) .art{aspect-ratio:1587/2245}
+.lantern .art img,.lights .art img{inset:0;width:100%;height:100%}
+.lantern .art img[data-art$="-plain"]{inset:6%;width:88%;height:88%}
+:is(.lantern,.lights) .copy,:is(.lantern,.lights) .copy>div:first-child{flex:1}
+:is(.lantern,.lights) .tones{margin:0 0 15px;flex-wrap:wrap}
+:is(.lantern,.lights) .meta{align-items:start;flex-direction:column;gap:6px}
+:is(.lantern,.lights) .actions{flex-wrap:wrap;justify-content:flex-start}
+:is(.lantern,.lights) .label{justify-content:flex-start}
+.backdrop{display:block}
+.backdrop h2 .label{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-weight:400;justify-content:flex-start}
+.backdrop .copy{margin-top:20px;justify-items:end}
+.sheetSet{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sheetSet figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;justify-content:space-between}
+.sheetSet .download{font-size:13px;font-weight:400;line-height:1.5;border:0;color:var(--red);letter-spacing:.03em}
+.sheetSet .download svg{width:14px;height:14px}
+@media(max-width:900px){.backdrop .copy{grid-template-columns:1fr;gap:20px}}
+@media(max-width:850px){.patternList{grid-template-columns:1fr}.lantern,.lights{gap:16px;width:min(100%,460px);margin:auto}.sheetSet{grid-template-columns:repeat(2,minmax(0,1fr))}.sheetSet figure:last-child{grid-column:1/-1}}
+/* 纪念徽章 */
+.badgeHead{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap;margin-bottom:36px}
+.badgeHead h2 span{font:italic .76em var(--roman);letter-spacing:.035em;color:#9e502b;margin-left:.6em}
+.badgeHead .intro{margin-top:10px}
+.badgeHead .action{background:var(--red);color:#fff5dd;justify-content:center;white-space:nowrap}
+.badgeHead .action:hover{background:#821f13}
+.badgeGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(20px,3vw,50px);text-align:center}
+.badgeGrid .art{aspect-ratio:1;overflow:visible}
+.badgeGrid .art[data-paper=ivory]{background:transparent}
+.badgeGrid .art img,.badgeStage .pin img{position:absolute;inset:0;width:100%;height:100%;display:block;transform:none;transition:none}
+.pinMount{display:block;width:97%;aspect-ratio:1;position:relative;cursor:zoom-in}
+.pin{display:block;position:absolute;inset:0;border-radius:50%;pointer-events:none}
+#stage.badgeStage{container-type:size}
+.badgeStage .pinMount{width:min(84vw,52dvh);width:min(91cqw,88cqh);margin:auto;flex:none}
+.badgeStage.actual .pinMount{width:var(--original);cursor:zoom-out}
+@media screen{
+ /* The rim, reflections and depth are confined to the display surface. */
+ .pinMount{perspective:1100px}
+ .pin{
+  --x:0;--y:0;--lift:0;
+  --lightX:calc(29% + var(--x)*29% + var(--lift)*10%);
+  --lightY:calc(16% + var(--y)*24% + var(--lift)*9%);
+  transform:translate(calc(var(--x)*1.2%),calc(var(--y)*1.2% - var(--lift)*1%))
+    rotateX(calc(var(--y)*-9deg)) rotateY(calc(var(--x)*9deg)) scale(calc(1 + var(--lift)*.026));
+  box-shadow:0 2px 0 -1px #692619,0 4px 3px -2px #551d1280,
+    calc(2px - var(--x)*4px) calc(7px + var(--lift)*5px - var(--y)*4px) calc(11px + var(--lift)*8px) -4px #46170959,
+    0 11px 26px -10px #732b102e;
+ }
+ .pin:before,.pin:after,.pinGloss{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none}
+ .pin:before{background:#852013;inset:.35%}
+ .pinGloss{
+  background:
+   radial-gradient(ellipse 32% 18% at var(--lightX) var(--lightY),#fffbea3b,transparent 100%),
+   radial-gradient(ellipse 80% 55% at var(--lightX) calc(var(--lightY) - 32%),#fffdf205 45%,#fffaf326 85%,#fffdf332 94%,#fffdf303 99%,transparent),
+   radial-gradient(circle closest-side,transparent 81%,#45040508 87%,#3f070718 92%,#25000443 97%,#2a030877 99.6%,#2a030898);
+ }
+ .pin:after{
+  background:conic-gradient(from calc(-45deg + var(--x)*27deg - var(--y)*18deg),
+    #fffffff5,#fff7dc73 23deg,transparent 56deg,#fffce556 82deg,transparent 102deg,
+    transparent 135deg,#ffe2be66 155deg,transparent 196deg,#fff0d348 228deg,
+    transparent 265deg,#fff1da59 303deg,#fff8e549 316deg,#fff9e4d6 347deg,#fffffff5);
+  -webkit-mask-image:radial-gradient(circle closest-side,transparent 85%,#0002 90%,#0005 93%,#000c 95.6%,#0004 97%,transparent 98.8%);
+  mask-image:radial-gradient(circle closest-side,transparent 85%,#0002 90%,#0005 93%,#000c 95.6%,#0004 97%,transparent 98.8%);
+ }
+ .badgeStage.actual .pin{box-shadow:none;transform:none}
+ .badgeStage.actual .pin:before,.badgeStage.actual .pin:after,.badgeStage.actual .pinGloss{display:none}
+}
+.badgeGrid .artLabel{inset:0 0 auto auto}
+.badgeGrid h3{font-size:clamp(20px,1.65vw,28px);color:#722118;letter-spacing:.12em;margin:19px 0 3px}
+.badgeGrid .download{color:var(--red);border:0;font-size:14px;min-height:40px}
+.badgeGrid .download:hover{text-decoration:underline;text-underline-offset:5px}
+.entries a[href="#group-badges"] i{font:600 13px var(--song);white-space:nowrap}
+.entries .badgeThumb{display:grid;grid-template-columns:1fr 1fr;gap:2px;justify-self:center;width:60px}
+.entries .badgeThumb img{padding:0;width:100%;height:auto;background:transparent}
+@media(max-width:820px){
+ .badgeGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .badgeGrid h3{margin-top:12px}
+ .badgeHead{margin-bottom:24px;gap:14px}
+ .badgeHead .intro{text-wrap:pretty}
+ .badgeGrid .artLabel svg{width:15px;height:15px}
+}
+@media print{.badgeGrid .download,.badgeHead .action{display:none}.badgeGrid{break-inside:avoid}}
+</style>
+<body>
+<main id="gallery"></main>
+<dialog id="directory" aria-label="图集目录"></dialog>
+<dialog id="viewer" aria-labelledby="viewname"></dialog>
+<dialog id="studio" aria-label="小纹饰编辑器"><iframe title="小纹饰编辑器" allow="fullscreen"></iframe></dialog>
+<script type="application/json" id="studioSource">"\u003c!doctype html>\u003chtml lang=\"zh-CN\">\u003cmeta charset=\"utf-8\">\u003cmeta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\u003ctitle>小纹饰编辑器 · 曼彻斯特春节元宵晚会\u003c/title>\n\u003cstyle>*{box-sizing:border-box}\n:root{--red:#921f18;--ink:#35251f;--muted:#816e62;--edge:#e5dacb;--cream:#fffaf1;--song:\"Songti SC\",\"STSong\",\"Noto Serif CJK SC\",serif}\nbody{margin:0;color:var(--ink);background:#faf6ef;font:14px/1.5 \"PingFang SC\",\"Microsoft YaHei\",sans-serif}\nh1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--song);font-weight:700;letter-spacing:.06em}\nh1{font-size:23px;white-space:nowrap}h2{font-size:19px;display:flex;align-items:center;gap:8px;color:#661813}h3{font-size:16px}\nbutton,input,select{font:inherit;color:inherit;accent-color:var(--red);min-width:0}\nbutton,select,input[type=number],input[type=search]{border:1px solid var(--edge);border-radius:6px;background:#fffdf9;padding:7px 10px;font-size:13px}\ninput[type=number]{font-variant-numeric:tabular-nums;width:100%;padding:5px 6px}\nbutton,select,input[type=range],input[type=color],input[type=checkbox]{cursor:pointer}\nbutton{white-space:nowrap;transition:background .15s}\nbutton:hover:not(:disabled),button.on{background:#f7e9d5;color:var(--red);border-color:#dab594}\nbutton:disabled{opacity:.37;cursor:default}button.primary{color:#fff4de;background:var(--red);border-color:var(--red);font-weight:600;padding-inline:20px}button.primary:hover:not(:disabled){background:#ac3220;color:white}\n.text{border:0;background:none;color:var(--muted);padding:4px;font-size:12px}\nheader,nav,.brand,.tools,.foot,.row,.pair{display:flex;align-items:center;gap:8px}\nheader{background:linear-gradient(110deg,#691411,#931f17 60%,#781511);height:72px;padding:0 23px;color:#ffebc4;justify-content:space-between}\nheader button{background:none;color:inherit;border-color:transparent}header button.primary{background:#ffe3ab;color:#6d130e;border:0}header em{height:19px;width:1px;background:#ffebc44d}\n.brand{gap:14px}.brand img{width:48px;height:50px}.brand span{font:14px var(--song);border-left:1px solid #ffebc460;padding-left:16px;letter-spacing:.1em}\nmain{height:calc(100dvh - 72px);display:grid;grid-template-columns:clamp(266px,22vw,350px) minmax(0,1fr) clamp(294px,23vw,360px)}\naside{background:#fffcf7;overflow:auto;scrollbar-width:thin}#library{display:flex;flex-direction:column;border-right:1px solid var(--edge)}\n.pad{padding:17px 17px 12px;border-bottom:1px solid var(--edge)}small{font:italic 15px Georgia;color:#a45f39;letter-spacing:0}\n#search,select{width:100%;background:#fffefa}#search{margin:12px 0 9px;background:#f9f4ec}\n#tags{display:flex;justify-content:space-between;gap:2px;margin-bottom:10px}\n#tags button{padding:5px clamp(2px,.26vw,5px);border:none;background:none;font-size:13px}#tags .on,#formats .on{background:var(--red);color:white}\n#shelf{overflow:auto;padding:0 16px 19px;scrollbar-width:thin}\n#shelf h3{display:flex;align-items:center;gap:9px;margin:17px 0 10px}#shelf h3:after{content:'';height:1px;background:var(--edge);flex:1}\n#shelf h3 i{font:italic 19px Georgia;color:#a24a28}\n.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}\n.tile{display:block;background:none;border:none;padding:0;text-align:left;white-space:normal;position:relative}\n.tile.wide{grid-column:1/-1}.tile figure,#layers figure{margin:0;background:radial-gradient(ellipse at 60% 72%,#b3331c,#901513);border-radius:5px;display:grid;place-items:center;overflow:hidden}\n.tile figure{height:94px;position:relative}.tile.wide figure{height:76px}.tile.fan figure{height:105px}\n.tile figure img{position:absolute;width:90%;height:84%;object-fit:contain;transition:transform .2s}.tile:hover img{transform:scale(1.055)}\n.tile span{display:block;font-size:12px;margin-top:5px}.tile i{font:italic 13px Georgia;color:#9d462b;margin-right:6px}\n.tile b{position:absolute;right:4px;top:3px;color:#ffe4b0;font-size:13px;font-weight:400}\n.studio{display:flex;flex-direction:column;min-height:0;background:#eae3d9}\n.tools,.foot{background:#faf6ee;padding:10px 14px;gap:6px;flex-wrap:wrap}\n.tools button,.foot button{font-size:12px;padding:6px 9px}.right{margin-left:auto}\ninput[type=color]{display:block;width:32px;height:31px;background:none;border:1px solid var(--edge);border-radius:6px;padding:2px}input::-webkit-color-swatch{border:none;border-radius:3px}input::-webkit-color-swatch-wrapper{padding:1px}\n#stage{flex:1;min-height:0;overflow:auto;display:flex;padding:35px;background:radial-gradient(#a996792b .8px,transparent .9px) 0 0/14px 14px;position:relative}\n#well{position:relative;margin:auto;flex:none}\n#canvas{position:absolute;inset:0;overflow:hidden;box-shadow:0 10px 36px #4d2d1f28,0 2px 5px #4d2d1f18}\n#reference,#items,#guidelines{position:absolute;width:100%;height:100%;inset:0;object-fit:contain;pointer-events:none}#reference:not([src]){display:none}\n#items .item{position:absolute;transform-origin:center;touch-action:none;user-select:none;cursor:grab;pointer-events:auto;-webkit-user-drag:none}\n#guidelines{display:none;background:linear-gradient(#fffa,#fffa) center/1px 100% no-repeat,linear-gradient(#fffa,#fffa) center/100% 1px no-repeat}\n#pick{position:absolute;outline:1px dashed #fff9;box-shadow:0 0 0 1px #5c100c55;pointer-events:none}\n#pick i,#pick b{pointer-events:auto;position:absolute;width:15px;height:15px;border:2px solid #84261b;background:#fff8df;box-shadow:0 0 0 1px #fff8;touch-action:none;cursor:nwse-resize}\n#pick i{left:50%;top:-24px;transform:translateX(-50%);border-radius:50%;cursor:grab}#pick b{right:-7px;bottom:-7px;border-radius:3px}\n.foot{justify-content:space-between;color:var(--muted);font-size:12px}.foot div{display:flex;gap:4px}.foot button{padding:3px 9px}\n#inspector{border-left:1px solid var(--edge)}.stack,#controls{padding:16px 17px}.stack{border-bottom:1px solid var(--edge)}#layers{max-height:185px;overflow:auto;margin-top:8px;scrollbar-width:thin}\n#layers article{display:flex;gap:5px;align-items:center;margin-top:4px;background:#f7f2ea;border:1px solid transparent;padding:6px;border-radius:6px}\n#layers article.active{border-color:#cc9971;background:#f9ead4}#layers button{border:none;background:none;padding:3px}#layers .target{flex:1;display:flex;align-items:center;gap:8px;text-align:left;overflow:hidden;font-size:13px}\n#layers figure{height:32px;width:42px;flex:none}#layers img{width:38px;height:28px;object-fit:contain}\n.row{flex-wrap:wrap;gap:6px;margin:9px 0}.row button{font-size:12px;padding:5px 9px}\n#controls h3{color:var(--red);margin:17px 0 9px;border-top:1px solid var(--edge);padding-top:12px}\n.ctrl{display:grid;align-items:center;gap:7px;grid-template-columns:64px minmax(45px,1fr) 72px;font-size:12px;margin:9px 0}\ninput[type=range]{width:100%;margin:0}input[type=number]::-webkit-inner-spin-button{appearance:none}\n.pair{margin:9px 0;gap:10px}.pair label{flex:1;display:flex;align-items:center;gap:8px;font-size:13px;white-space:nowrap}\n#palette{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#palette label{display:flex;align-items:center;gap:4px;font-size:12px}\n.sw{width:23px;height:23px;border-radius:50%;padding:0!important;border:1px solid #b3967a}\np,#report{font-size:12px;color:var(--muted);line-height:1.8;margin:10px 0}\ndialog{border:1px solid #e6d6bd;background:var(--cream);border-radius:12px;width:min(442px,94vw);padding:24px;color:var(--ink);max-height:90dvh}\ndialog::backdrop{background:#26130d88;backdrop-filter:blur(3px)}\ndialog h2{justify-content:space-between;margin-bottom:16px}dialog h2 button{padding:1px 8px;font-size:20px;background:transparent;border:none}\ndialog label{display:block;margin:9px 0;font-size:13px}dialog select{margin-top:4px}\n#formats{display:flex;gap:6px}#formats button{flex:1}\nbutton.wide{width:100%}#list{max-height:26vh;overflow:auto}\n#list label{padding:7px;background:#f2e8d8;border-radius:4px;margin:4px 0;display:flex;gap:10px;align-items:center}\n#list small{margin-left:auto;font:12px sans-serif}\n#toast{position:fixed;bottom:60px;left:50%;transform:translateX(-50%);background:#351814eb;color:white;padding:10px 17px;border-radius:8px;pointer-events:none;z-index:10}#toast:empty{display:none}\n@media(max-width:1170px){.brand span{display:none}header{padding-inline:14px}.tools{padding:8px;gap:4px}.tools button{padding:6px}.foot{font-size:11px}#hint{max-width:55%}}\n@media(max-width:960px){header{height:auto;min-height:58px;flex-wrap:wrap;padding-block:7px}.brand img{width:30px;height:34px}h1{font-size:18px}nav{gap:3px;flex-wrap:wrap}header button,header button.primary{font-size:12px;padding:6px}main{height:auto;grid-template-columns:1fr 1.1fr}.studio{grid-area:1/1/2/3;height:52dvh;min-height:350px}aside{max-height:72dvh}.pad{padding:12px}#tags{flex-wrap:wrap}.stack,#controls{padding:12px}}\n@media(max-width:600px){main{display:flex;flex-direction:column}.studio{order:-1;position:sticky;top:0;z-index:2;height:42dvh;min-height:280px}#library{height:350px}#inspector{max-height:none}.pad{padding-block:6px}.pad h2{display:none}#search{margin:0}#tags{margin:4px 0}.foot{padding:3px 9px}#shelf{padding-inline:10px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tile.wide{grid-column:auto}.tile figure,.tile.fan figure,.tile.wide figure{height:75px}.tile span{font-size:11px}.tools button{font-size:11px;padding:5px}#stage{padding:25px}nav{width:100%;justify-content:space-between}.brand{gap:7px}}\n#extent{font-size:11px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}.item[hidden]{display:none!important}\n@media(min-width:601px){.tile.tall{grid-row:span 2}.tile.tall figure{height:223px}}\n#move{position:absolute;display:grid;place-items:center;top:-11px;left:-11px;width:22px;height:22px;pointer-events:auto;touch-action:none;color:#8b1c13;background:#fff3d9;border-radius:50%;border:1px solid #9d1f1e;cursor:move;font:16px/1 serif}\n\n#backToAtlas{border:1px solid #ffe3aa70;border-radius:5px;font-size:14px;background:#6516105e;color:#fff0d6;padding:6px 10px}\n#backToAtlas:hover{background:#ffe3ab;color:#731b11}\n@media(max-width:1310px){.brand span{display:none}}\n@media(max-width:480px){#backToAtlas{font-size:12px;padding:4px 8px}}\n\u003c/style>\n\u003cbody>\n\u003cheader>\u003cdiv class=\"brand\">\u003cbutton id=\"backToAtlas\" type=\"button\">‹ 返回图集\u003c/button>\u003cimg id=\"seal\">\u003ch1>小纹饰编辑器\u003c/h1>\u003cspan>2027　曼彻斯特春节元宵晚会\u003c/span>\u003c/div>\n\u003cnav>\u003cbutton id=\"undo\" title=\"撤销　⌘ Z\">↶ 撤销\u003c/button>\u003cbutton id=\"redo\" title=\"重做　⌘ ⇧ Z\">↷ 重做\u003c/button>\u003cem>\u003c/em>\u003cbutton id=\"load\">打开方案\u003c/button>\u003cbutton title=\"保存为包含底图、全部图层和参数的 JSON 文件\" id=\"save\">保存方案\u003c/button>\u003cbutton class=\"primary\" id=\"export\">导出　↗\u003c/button>\u003c/nav>\u003c/header>\n\u003cmain>\n\u003caside id=\"library\">\u003cdiv class=\"pad\">\u003ch2>纹饰库 \u003csmall id=\"count\">\u003c/small>\u003c/h2>\u003cinput id=\"search\" type=\"search\" placeholder=\"搜索名称或编号\" aria-label=\"搜索纹饰\">\u003cdiv id=\"tags\">\u003c/div>\u003cselect id=\"series\" aria-label=\"选择系列\">\u003coption value=\"\">全部系列\u003c/option>\u003coption value=\"A\">A　福羊卷角纹\u003c/option>\u003coption value=\"B\">B　洋洋映日环\u003c/option>\u003coption value=\"C\">C　三羊彩墨\u003c/option>\u003c/select>\u003c/div>\u003cdiv id=\"shelf\">\u003c/div>\u003c/aside>\n\u003csection class=\"studio\">\n\u003cdiv class=\"tools\">\u003cbutton id=\"upload\">＋ 上传底图\u003c/button>\u003clabel title=\"画布底色\">\u003cinput id=\"paper\" aria-label=\"画布底色\" type=\"color\">\u003c/label>\u003cbutton id=\"dimensions\">\u003c/button>\u003cbutton id=\"removeBg\" hidden>移除底图\u003c/button>\u003cbutton id=\"guides\" class=\"right\">辅助线\u003c/button>\u003cbutton id=\"clean\">预览\u003c/button>\u003c/div>\n\u003cdiv id=\"stage\">\u003cdiv id=\"well\">\u003cdiv id=\"canvas\">\u003cimg id=\"reference\" alt=\"\">\u003cdiv id=\"items\">\u003c/div>\u003cdiv id=\"guidelines\">\u003c/div>\u003c/div>\u003cdiv id=\"pick\" hidden>\u003cspan id=\"move\" title=\"移动选中的纹饰\">✥\u003c/span>\u003ci id=\"rotate\" title=\"旋转\">\u003c/i>\u003cb id=\"scale\" title=\"缩放\">\u003c/b>\u003c/div>\u003c/div>\u003c/div>\n\u003cdiv class=\"foot\">\u003cspan id=\"hint\">拖动定位 · 右下角缩放 · 顶部旋转\u003c/span>\u003cdiv>\u003cbutton id=\"minus\">−\u003c/button>\u003cbutton id=\"fit\">适应\u003c/button>\u003cbutton id=\"plus\">＋\u003c/button>\u003c/div>\u003c/div>\n\u003c/section>\n\u003caside id=\"inspector\">\n\u003cdiv class=\"stack\">\u003ch2>图层 \u003csmall id=\"total\">\u003c/small>\u003cbutton id=\"clear\" class=\"right text\">清空纹饰\u003c/button>\u003c/h2>\u003cdiv id=\"layers\">\u003c/div>\u003c/div>\n\u003cdiv id=\"controls\">\u003c/div>\u003c/aside>\u003c/main>\n\u003cinput id=\"file\" type=\"file\" hidden accept=\"image/png,image/jpeg,image/webp,image/gif,image/avif\">\u003cinput id=\"project\" type=\"file\" hidden accept=\".json\">\n\u003cdialog id=\"board\">\u003cform id=\"resizeForm\">\u003ch2>画布尺寸\u003cbutton type=\"button\" data-close>×\u003c/button>\u003c/h2>\u003cdiv class=\"pair\">\u003clabel>宽度 px\u003cinput id=\"wid\" type=\"number\" min=\"64\" max=\"12000\" required>\u003c/label>\u003clabel>高度 px\u003cinput id=\"hei\" type=\"number\" min=\"64\" max=\"12000\" required>\u003c/label>\u003c/div>\u003cdiv class=\"row\">\u003cbutton type=\"button\" data-size=\"1587,2245\">海报\u003c/button>\u003cbutton type=\"button\" data-size=\"1600,1600\">方形\u003c/button>\u003cbutton type=\"button\" data-size=\"1920,1080\">横屏\u003c/button>\u003cbutton type=\"button\" data-size=\"1600,1200\">横版\u003c/button>\u003c/div>\u003cp>上传底图后自动匹配原图尺寸。修改画布时，底图保持比例并居中完整显示。\u003c/p>\u003cbutton class=\"primary wide\">应用尺寸\u003c/button>\u003c/form>\u003c/dialog>\n\u003cdialog id=\"download\">\u003ch2>导出纹饰\u003cbutton data-close>×\u003c/button>\u003c/h2>\n\u003cdiv id=\"formats\">\u003cbutton data-fmt=\"png\">透明 PNG\u003c/button>\u003cbutton data-fmt=\"svg\">矢量 SVG\u003c/button>\u003c/div>\n\u003clabel>导出方式\u003cselect id=\"scope\">\u003coption value=\"tight\">逐件导出 · 紧边裁切\u003c/option>\u003coption value=\"full\">逐件导出 · 全幅对位\u003c/option>\u003coption value=\"merge\">合并为一张透明装饰层\u003c/option>\u003coption value=\"proof\">带底图预览 · PNG\u003c/option>\u003c/select>\u003c/label>\n\u003cp id=\"explain\">\u003c/p>\u003clabel>输出倍率\u003cselect id=\"ratio\">\u003coption value=\"1\">1×　画布原尺寸\u003c/option>\u003coption value=\"2\">2×　精细\u003c/option>\u003coption value=\"3\">3×　高清\u003c/option>\u003coption value=\"4\">4×　超清\u003c/option>\u003c/select>\u003c/label>\n\u003cdiv class=\"row\">\u003cstrong>选择图层\u003c/strong>\u003cbutton id=\"all\">全选\u003c/button>\u003cbutton id=\"only\">仅当前\u003c/button>\u003cbutton id=\"visible\">所有可见\u003c/button>\u003c/div>\n\u003cdiv id=\"list\">\u003c/div>\u003cp id=\"report\" role=\"status\">\u003c/p>\u003cbutton id=\"go\" class=\"primary wide\">\u003c/button>\u003c/dialog>\n\u003cdialog id=\"confirm\">\u003ch2>清空画布上的纹饰？\u003c/h2>\u003cp>保留底图和画布设置。清空后可撤销。\u003c/p>\u003cdiv class=\"row\">\u003cbutton data-close>取消\u003c/button>\u003cbutton class=\"primary\" id=\"confirmed\">清空纹饰\u003c/button>\u003c/div>\u003c/dialog>\n\u003cdiv id=\"toast\" role=\"status\">\u003c/div>\u003cscript>\"use strict\";\nconst assets=__ORNAMENTS__,ramLines=[[\"M0 -18 C17 -18 21 -54 56 -54 C82 -54 100 -37 100 -11 C100 12 81 28 61 28 C40 28 27 14 27 -4 C27 -21 40 -33 55 -33 C70 -33 80 -24 80 -11 C80 1 71 9 61 9 C51 9 45 3 45 -5 C45 -12 50 -16 56 -16 C60 -16 62 -14 62 -11\",7.13],[\"M5 -11 C25 -13 28 -45 56 -45 C76 -45 91 -32 91 -11 C91 6 77 19 61 19 C47 19 36 10 36 -4 C36 -16 45 -25 56 -25 C65 -25 72 -19 72 -11 C72 -3 66 1 61 1 C57 1 54 -1 54 -4\",3.41],[\"M10 -4 C16 -5 23 -9 26 -14 C22 -7 21 -1 23 7 Q17 -1 10 -4\",0],[\"M0 64 C16 62 9 35 27 21 Q18 6 0 3\",5.42],[\"M20 20 Q8 20 6 11 Q15 13 20 20 M0 52 Q5 49 7 45 Q6 55 0 57\",0],[\"M0 46 C3 37 2 23 13 25\",2.79],[\"M19 47 Q25 30 32 27 Q40 35 53 36 Q33 38 19 47Z\",3.95],[\"M22 52 Q30 42 45 41 Q34 49 22 52\",0],[\"M0 -8 L5 -4 L0 0\",2.63]];\nconst precision=v=>Number(v.toFixed(3))\nclass Pen{\n constructor(){this.svg=true;this.paths=[];this.buf='';this.mem=[];this.state={globalAlpha:1,lineWidth:1,strokeStyle:'#000',fillStyle:'#000',matrix:[]}}\n save(){this.mem.push({...this.state,matrix:this.state.matrix.slice()})}\n restore(){this.state=this.mem.pop()}\n translate(x,y){this.state.matrix.push('translate('+precision(x)+' '+precision(y)+')')}\n rotate(a){this.state.matrix.push('rotate('+precision(a*180/Math.PI)+')')}\n scale(x,y){this.state.matrix.push('scale('+precision(x)+' '+precision(y)+')')}\n beginPath(){this.buf=''}\n closePath(){this.buf+='Z'}\n moveTo(x,y){this.buf+='M'+precision(x)+' '+precision(y)}\n lineTo(x,y){this.buf+='L'+precision(x)+' '+precision(y)}\n bezierCurveTo(...a){this.buf+='C'+a.map(precision).join(' ')}\n quadraticCurveTo(...a){this.buf+='Q'+a.map(precision).join(' ')}\n arc(x,y,r,a,b){this.lineTo(x+r,y);this.buf+=('A'+r+' '+r+' 0 1 0 '+(x-r)+' '+y+'A'+r+' '+r+' 0 1 0 '+(x+r)+' '+y)}\n stroke(d){this.emit(d||this.buf,true)}\n fill(d){this.emit(d||this.buf,false)}\n emit(d,line){\n const at=this.state,meta=line?'fill=\"none\" stroke=\"'+at.strokeStyle+'\" stroke-width=\"'+precision(at.lineWidth)+'\"':'fill=\"'+at.fillStyle+'\"'\n this.paths.push('\u003cpath '+(at.matrix.length?'transform=\"'+at.matrix.join(' ')+'\" ':'')+meta+(at.globalAlpha\u003c1?' opacity=\"'+precision(at.globalAlpha)+'\"':'')+' d=\"'+d+'\"/>')\n }\n result(){return '\u003cg stroke-linecap=\"round\" stroke-linejoin=\"round\">'+this.paths.join('')+'\u003c/g>'}\n}\nfor(const key of ['fillStyle','strokeStyle','lineWidth','globalAlpha'])Object.defineProperty(Pen.prototype,key,{set(v){this.state[key]=v},get(){return this.state[key]}})\n\n// Geometric ornaments, with arc length as the horizontal coordinate.\n// Both Canvas and SVG use the same strokes, scales and projection.\nfunction drawPanel(ctx,state,half,height,unit,point,bend){\n const {style,line:metal,fill,opacity,stroke}=state\n const a=half/unit,b=height/unit,r=Math.min(b/82,a/392.5)\n const P=(u,v)=>point(u*unit,v*unit)\n const paintPath=(pts,w=0,col=metal,alpha=1,closed=false)=>{\n  ctx.save();ctx.globalAlpha=alpha;ctx.beginPath()\n  pts.forEach(([x,y],i)=>{let p=P(x,y);i?ctx.lineTo(...p):ctx.moveTo(...p)})\n  if(closed)ctx.closePath()\n  if(w){ctx.strokeStyle=col;ctx.lineWidth=w*unit;ctx.stroke()}\n  else{ctx.fillStyle=col;ctx.fill()}\n  ctx.restore()\n }\n const pts=(n,f)=>Array.from({length:n+1},(_,j)=>f(j/n))\n const bar=(L,R,y)=>pts(100,t=>[L+(R-L)*t,y])\n const dot=(x,y,z,c=metal,o=1)=>paintPath(pts(14,t=>[x+z*Math.cos(2*Math.PI*t),y+z*Math.sin(2*Math.PI*t)]),0,c,o)\n const star=(x,y,z)=>paintPath(pts(48,t=>[x+z*Math.cos(Math.PI*2*t)**3,y+z*Math.sin(Math.PI*2*t)**3]))\n function local(x,y,k,fn){\n  ctx.save();ctx.translate(...P(x,y));ctx.rotate(-x*unit*bend);ctx.scale(unit*k,unit*k)\n  ctx.fillStyle=ctx.strokeStyle=metal\n  fn();ctx.restore()\n }\n const path=(d,w)=>{const p=ctx.svg?d:new Path2D(d);if(w){ctx.lineWidth=w;ctx.stroke(p)}else ctx.fill(p)}\n const wheel=(x,y,k)=>local(x,y,k,()=>{\n  for(let i=0;i\u003c6;i++){path('M0 -3 Q-6 -8 0 -12 Q6 -8 0 -3');ctx.rotate(Math.PI/3)}\n  path('M0 -2Q4 0 0 2Q-4 0 0 -2')\n })\n const edge=(d,side)=>{\n  const j=b-d,m=a-d,q=style==='C11'?j*.42:j\n  return pts(72,t=>{\n   let v=2*t-1,mix=Math.sqrt(Math.max(0,1-v*v))\n   return [side*(m-q+mix*q),j*v*side]\n  })\n }\n function contour(d){\n  const R=edge(d,1),L=edge(d,-1)\n  return [...bar(-R[0][0],R[0][0],-b+d),...R,...bar(R[0][0],-R[0][0],b-d),...L]\n }\n if(opacity&&style!=='A11')paintPath(contour(0),0,fill,opacity/100,true)\n const lw=stroke\n if(style==='A11'){\n  // Use the original open spirals only. At the nominal stroke their span\n  // is (200 + 7.13) * .60 out of 164 units between the outer rails.\n  const scale=.60*r*(state.ramSize??100)/100,cx=a-48*r\n  const stop=v=>cx-55*r/Math.max(.65,1+v*unit*bend*b)\n  if(opacity)paintPath([...bar(-stop(-1),stop(-1),-b),...bar(stop(1),-stop(1),b)],0,fill,opacity/100,true)\n  for(let v of [-1,1]){\n   const end=stop(v),y=v*(b-4*r)\n   // Leave the tips parallel. Interrupt only the centre for a six-petal flower.\n   const u=r/Math.max(.65,1+y*unit*bend)\n   wheel(0,y,.83*r)\n   for(let j of [-1,1]){\n    paintPath(bar(j*47*u,j*end,v*b),lw*.82)\n    paintPath(bar(j*47*u,j*end,v*(b-8*r)),lw*.4,metal,.88)\n    dot(j*15*u,y,1.65*r)\n    for(let t of [-1,1]){\n     const leaf=pts(24,z=>[j*(19+36*z)*u,y+t*(.6+3.4*(1-(1-z)**3))*r])\n     const inner=pts(24,z=>[j*(55-36*z)*u,y+t*(.6+3.4*(1-z**3)-2.7*Math.sin(Math.PI*z)**1.6)*r])\n     paintPath([...leaf,...inner],0,metal,1,true)\n    }\n   }\n  }\n  for(let sign of [-1,1]){\n   local(sign*cx,0,scale,()=>{\n    ctx.rotate(-sign*Math.PI/2)\n    for(let i=0;i\u003c2;i++){\n     for(let [d,w] of ramLines)path(d,w?+w*Math.sqrt(lw/2.4):0)\n     ctx.scale(-1,1)\n    }\n   })\n  }\n } else if(style==='B11'){\n  for(let j of [-1,1]){\n   for(let v of [-1,1]){\n    let end=a-68*r\n    const curve=pts(88,t=>[j*t*end,v*b])\n    paintPath(curve,lw*.85)\n    paintPath(bar(0,j*(end-57*r),v*(b-10*r)),lw*.48,metal,.88)\n    star(j*(end-40*r),v*(b-10*r),5*r)\n    paintPath(pts(38,t=>[j*(end+56*r*Math.sin(t*1.32)),v*b*(.39+.61*Math.cos(t*1.60))]),lw*.89)\n    paintPath(pts(36,t=>[j*(end-8*r+53*r*Math.sin(t*1.5)),v*(b-12*r)*(1-t*t*.67)]),lw*.39)\n    local(j*(a-65*r),v*24*r,r,()=>{\n     ctx.scale(j,v)\n     path('M-44 -19 C-32 15 11 28 15 6 C18 -11 -4 -11 -3 1 Q-3 7 3 5',lw)\n     path('M-11 10 Q-24 -3 -16 -14 Q-17 -4 -11 0 Q-15 -9 -9 -18 Q-10 -6 -4 -5 Q-9 -4 -11 10')\n     path('M-38 -4 Q-33 18 -4 22 Q-21 15 -38 -4')\n    })\n   }\n   star(j*(a-14*r),0,14*r);dot(j*(a-43*r),0,2.1*r)\n   dot(j*(a-122*r),0,2*r);star(j*(a-134*r),0,5*r)\n  }\n  for(let v of [-1,1]){\n   const x=v*94*r\n   for(let n=0;n\u003c12;n++)paintPath(pts(50,t=>[x+(t-.5)*(184-n*7.8)*r,v*(b+r*(n*.64-3)*Math.sin(Math.PI*t)+r*Math.sin(t*6+n))]),.85*r,metal,.76)\n  }\n }else{\n  // Dry bristles follow the direction of each of the curved ink strokes.\n  let seed=457\n  const rand=()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296)\n  const snow='#fff0dc',almond='#ffb780',ruby='#ec542d'\n  const plume=(f,weight,color)=>{\n   const strand=(u,t)=>{let [x,y,dx,dy]=f(t);const d=Math.hypot(dx,dy)||1\n    const rad=Math.sin(t*Math.PI)**.92*(1+.22*Math.sin(t*7))*weight*r*Math.sqrt(lw/2.4)\n    return [x+dy/d*rad*u,y-dx/d*rad*u]}\n   paintPath([...pts(68,t=>strand(.98,t)),...pts(68,t=>strand(-1,1-t))],0,color,.95)\n   for(let i=0;i\u003c14;i++){\n    const pos=(rand()-.5)*2.35,start=rand()*.35,stop=1-rand()*.23\n    paintPath(pts(31,t=>strand(pos+.055*Math.sin(t*13+i),start+t*(stop-start))),(.3+rand()*1.1)*r,i%3===0?snow:color,.2+rand()*.55)\n   }\n  }\n  for(let v of [-1,1]){\n   paintPath(bar(-a+50*r,a-50*r,v*b),lw*.61,metal,.85)\n   for(let i=0;i\u003c3;i++){\n    const span=(a-(20+i*21)*r)\n    plume(t=>[(t*2-1)*span,v*(b+Math.sin(2*Math.PI*t+i)*r*5+i*3*r),1,0],[4.5,3,1.4][i],[almond,snow,metal][i])\n   }\n  }\n  for(let j of [-1,1]){\n   for(let i=0;i\u003c4;i++){\n    let curve=t=>{\n     let ang=1.38-t*5.67,rad=1-t*.91\n     return [j*(a-r*53+r*(72-i*9)*rad*Math.cos(ang)+t*r*9),b*(rad*Math.sin(ang)*1.11)+r*(i-1.5)*5]\n    }\n    plume(t=>{const [x,y]=curve(t),[u,v]=curve(t+.001);return [x,y,u-x,v-y]},[13,12,7,2][i],[ruby,almond,snow,metal][i])\n   }\n   for(let m=0;m\u003c22;m++)dot(j*(a-(64+58*rand())*r),(rand()-.5)*b*1.63,(.7+rand()**2*2)*r,metal,.5+.5*rand())\n   star(j*(a-107*r),0,6*r)\n  }\n }\n}\n\nconst encoder=new TextEncoder()\nconst table=Array.from({length:256},(_,x)=>{for(let j=0;j\u003c8;j++)x=(x>>>1)^((x&1)?0xedb88320:0);return x>>>0})\nasync function zip(items){\n const body=[],dir=[];let offset=0,bytes=0\n for(let [name,blob] of items){\n const u=new Uint8Array(await blob.arrayBuffer()),n=encoder.encode(name);let crc=-1\n for(let x of u)crc=table[(crc^x)&255]^(crc>>>8)\n const h=new Uint8Array(30),d=new DataView(h.buffer)\n d.setUint32(0,0x04034b50,true);d.setUint16(4,20,true);d.setUint16(6,2048,true);d.setUint16(12,0x5e21,true);d.setUint32(14,~crc,true);d.setUint32(18,u.length,true);d.setUint32(22,u.length,true);d.setUint16(26,n.length,true)\n const c=new Uint8Array(46),v=new DataView(c.buffer);v.setUint32(0,0x02014b50,true);v.setUint16(4,20,true);c.set(h.slice(4),6);v.setUint32(42,offset,true)\n body.push(h,n,blob);dir.push(c,n);offset+=30+n.length+u.length;bytes+=46+n.length\n }\n const b=new Uint8Array(22),end=new DataView(b.buffer);end.setUint32(0,0x06054b50,true);end.setUint16(8,items.length,true);end.setUint16(10,items.length,true);end.setUint32(12,bytes,true);end.setUint32(16,offset,true)\n return new Blob([...body,...dir,b],{type:'application/zip'})\n}\n\nconst $=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)]\nconst lib=Object.fromEntries(assets.map(x=>[x.id,x]))\nconst n=x=>+x.toFixed(3),limit=(x,a,b)=>Math.min(b,Math.max(a,x)),arcKind=a=>a.kind==='弧框'\nconst svg=(body,box,w,h)=>'\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"'+box.map(n).join(' ')+'\" width=\"'+Math.max(1,Math.round(w))+'\" height=\"'+Math.max(1,Math.round(h))+'\">'+body+'\u003c/svg>'\nconst xmlBlob=s=>new Blob([s],{type:'image/svg+xml;charset=utf-8'})\nfunction setImage(el,s){\n const prev=el.src;el.src=URL.createObjectURL(xmlBlob(s));if(prev.startsWith('blob:'))URL.revokeObjectURL(prev)\n}\nconst doms=new Map()\nfunction compile(a){\n if(doms.has(a.id))return doms.get(a.id)\n const [x,y,w,h]=a.box,vert=h>w,long=Math.max(w,h)\n const root=new DOMParser().parseFromString(svg(a.body,a.box,w,h),'image/svg+xml').documentElement\n const tasks=[]\n // Work in the coordinate system of the original drawing. Keep nested\n // transforms, brush colours and stroke widths when bending the paths.\n function scan(parent,mat){\n  for(const el of parent.children){\n   const part=el.transform.baseVal.consolidate()\n   const m=part?mat.multiply(DOMMatrix.fromMatrix(part.matrix)):mat\n   if(el.localName==='g'){scan(el,m);continue}\n   const inv=m.inverse(),scale=Math.max(Math.hypot(m.a,m.b),Math.hypot(m.c,m.d)),step=long/(260*scale)\n   if(el.localName==='circle'&&el.r.baseVal.value*scale\u003c.045*long){\n    const p=new DOMPoint(el.cx.baseVal.value,el.cy.baseVal.value).matrixTransform(m)\n    tasks.push((f)=>{const q=f(p.x,p.y);el.setAttribute('cx',n(q[0]*inv.a+q[1]*inv.c+inv.e));el.setAttribute('cy',n(q[0]*inv.b+q[1]*inv.d+inv.f))})\n    continue\n   }\n   const segments=[]\n   function capture(points,closed){\n    segments.push([points.map(([x,y])=>[x*m.a+y*m.c+m.e,x*m.b+y*m.d+m.f]),closed])\n   }\n   let dest=el\n   if(el.localName==='circle'){\n    const cx=el.cx.baseVal.value,cy=el.cy.baseVal.value,r=el.r.baseVal.value\n    capture(Array.from({length:360},(_,i)=>[cx+r*Math.cos(i*Math.PI/180),cy+r*Math.sin(i*Math.PI/180)]),true)\n    dest=document.createElementNS(root.namespaceURI,'path')\n    for(let attr of el.attributes)if(!['r','cx','cy'].includes(attr.name))dest.setAttribute(attr.name,attr.value)\n    el.replaceWith(dest)\n   }else{\n    const chunks=el.getAttribute('d').match(/M[^M]+/g)||[]\n    for(const d of chunks){\n     const closed=d.includes('Z'),pts=[]\n     if(!/[ACHQTV]/.test(d)){\n      const vals=d.match(/-?(?:\\d*\\.)?\\d+(?:e[-+]?\\d+)?/ig).map(Number)\n      for(let i=0;i+1\u003cvals.length;i+=2){\n       const u=vals[i],v=vals[i+1]\n       if(i){const l=Math.ceil(Math.hypot(u-vals[i-2],v-vals[i-1])/step)\n        for(let j=1;j\u003cl;j++)pts.push([vals[i-2]+(u-vals[i-2])*j/l,vals[i-1]+(v-vals[i-1])*j/l])}\n       pts.push([u,v])\n      }\n     }else{\n      el.setAttribute('d',d)\n      const length=el.getTotalLength(),count=limit(Math.ceil(length/step*1.5),32,1600)\n      for(let j=0;j\u003c=count;j++){const p=el.getPointAtLength(length*j/count);pts.push([p.x,p.y])}\n     }\n     if(pts.length)capture(pts,closed)\n    }\n   }\n   tasks.push(f=>dest.setAttribute('d',segments.map(([line,closed])=>'M'+line.map(([x,y])=>{\n    const [X,Y]=f(x,y)\n    return n(X*inv.a+Y*inv.c+inv.e)+' '+n(X*inv.b+Y*inv.d+inv.f)\n   }).join(' ')+(closed?'Z':'')).join('')))\n  }\n }\n scan(root,new DOMMatrix())\n const fn=amount=>{\n  const f=(u,v)=>{\n   const t=vert?(v-y)/h-.5:(u-x)/w-.5\n   const off=amount*long*(.5-4*t*t)\n   return vert?[u+off,v]:[u,v+off]\n  }\n  tasks.forEach(op=>op(f));return root.innerHTML\n }\n doms.set(a.id,fn);return fn\n}\nconst tintMap=[['f6c59e','ffeedc','fffaf7','fff8ef','e9af82','fff0dc'],['da683d','f9b27c','ffe1b9','fff0ce','b64627','ffb780'],['922012','e34a2a','ff8755','ffcd9c','991515','ec542d']]\nfunction recolor(src,l){\n if(l.mode==='original')return src\n const map={}\n return src.replace(/#[0-9a-f]{6}/ig,key=>{\n  if(l.mode==='mono')return l.ink\n  if(map[key])return map[key]\n  const ix=tintMap.findIndex(g=>g.includes(key.slice(1).toLowerCase())),dest=ix\u003c0?l.ink:[l.snow,l.apricot,l.red][ix]\n  const orig=ix\u003c0?'#fad08a':['#ffeedc','#f9b27c','#e34a2a'][ix]\n  const val=(h,i)=>parseInt(h.slice(i,i+2),16)\n  return map[key]='#'+[1,3,5].map(i=>limit(Math.round(val(dest,i)+.7*(val(key,i)-val(orig,i))),0,255).toString(16).padStart(2,'0')).join('')\n })\n}\nconst rendered=new Map(),bent=new Map()\nfunction shape(l){\n const a=lib[l.id],stamp=[l.id,l.bend,l.mode,l.ink,l.snow,l.apricot,l.red,l.thick,l.ramSize].join('|')\n if(rendered.has(stamp))return rendered.get(stamp)\n const [x,y,w,h]=a.box\n let body=a.body,bw=w,bh=h,tx=-x-w/2,ty=-y-h/2\n if(arcKind(a)){\n  const pen=new Pen(),k=l.bend/100/730.93\n  const proj=(u,v=0)=>k?[(1/k+v)*Math.sin(u*k),(Math.cos(u*k)-1)/k+v*Math.cos(u*k)]:[u,v]\n  drawPanel(pen,{line:'#ffd68e',fill:'#820e16',opacity:0,stroke:2.4*l.thick/100,ramSize:l.ramSize,style:a.id},392.5,82,1,proj,k)\n  body=pen.result();tx=0;ty=-proj(392.5)[1]/2\n  bh=210+Math.abs(proj(392.5)[1])\n }else if(l.bend){\n  const amt=l.bend/500\n  if(bent.get(a.id)?.amount!==amt)bent.set(a.id,{amount:amt,body:compile(a)(amt)})\n  body=bent.get(a.id).body\n  if(w>=h)bh+=Math.abs(amt)*w;else bw+=Math.abs(amt)*h\n }\n body='\u003cg transform=\"translate('+n(tx)+' '+n(ty)+')\">'+recolor(body,l)+'\u003c/g>'\n const result={body,bw,bh,src:svg(body,[-bw/2,-bh/2,bw,bh],bw*2,bh*2)}\n if(rendered.size>=20)rendered.delete(rendered.keys().next().value)\n rendered.set(stamp,result);return result\n}\nfunction geom(l){\n const {bw,bh}=shape(l),b=lib[l.id].box\n const z=l.size/Math.max(b[2],b[3]),rx=z*l.sx/100,ry=z*l.sy/100\n return {w:bw*rx,h:bh*ry,rx,ry}\n}\nfunction markup(l){\n const {rx,ry}=geom(l)\n return '\u003cg id=\"orn-'+l.id+'-'+l.uid+'\" opacity=\"'+l.alpha/100+'\" transform=\"translate('+n(l.x)+' '+n(l.y)+') rotate('+l.angle+') scale('+(l.fx?-rx:rx)+' '+(l.fy?-ry:ry)+')\">'+shape(l).body+'\u003c/g>'\n}\n\nlet doc={w:1600,h:1200,bg:'#991b14',image:'',layers:[],active:null}\nlet undo=[],redo=[],category='全部',serial=0,zoom=1,clean=false,guides=false,gesture=null,toastTimer,queued=0\nconst live=()=>doc.layers.find(l=>l.uid===doc.active)\nconst stamp=()=>({...doc,layers:doc.layers.map(l=>({...l}))})\nfunction remember(){\n undo.push(stamp());if(undo.length>48)undo.shift();redo.length=0;buttons()\n}\nfunction buttons(){\n $('#undo').disabled=!undo.length;$('#redo').disabled=!redo.length\n $('#clear').disabled=!doc.layers.length;$('#export').disabled=!doc.layers.length\n}\nfunction restore(from,to){\n if(!from.length)return\n to.push(stamp());doc=from.pop();refresh()\n}\nfunction message(s){$('#toast').textContent=s;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').textContent='',2800)}\nfunction thumb(el,a){\n setImage(el,svg(a.body,a.box,320*a.box[2]/Math.max(...a.box.slice(2)),320*a.box[3]/Math.max(...a.box.slice(2))))\n}\nfunction library(){\n const find=$('#search').value.trim().toLowerCase(),letter=$('#series').value\n $('#tags').innerHTML=['全部','边','角','线','面','点','框','烟花'].map(t=>'\u003cbutton data-cat=\"'+t+'\" class=\"'+(t===category?'on':'')+'\">'+t+'\u003c/button>').join('')\n const list=assets.filter(a=>(!letter||a.id[0]===letter)&&(category==='全部'||a.kind.endsWith(category))&&[a.id,a.name,a.kind,a.dir,a.id==='B17'?\"37A 金墨烟花\":\"\"].join(' ').toLowerCase().includes(find))\n $('#count').textContent=list.length+' / '+assets.length\n const shelf=$('#shelf')\n qa('#shelf img').forEach(i=>URL.revokeObjectURL(i.src))\n shelf.innerHTML=['A','B','C'].map(k=>{\n  const group=list.filter(a=>a.id[0]===k);if(!group.length)return ''\n  return '\u003ch3>\u003ci>'+k+'\u003c/i>'+group[0].dir.slice(2)+'\u003c/h3>\u003cdiv class=\"grid\">'+group.map(a=>'\u003cbutton class=\"tile '+(a.box[2]/a.box[3]>2?'wide ':'')+(a.kind==='扇框'?'fan':a.kind==='竖框'||a.kind==='侧边'?'tall':'')+'\" data-add=\"'+a.id+'\" title=\"'+(a.id==='B17'?'37A · ':'')+'添加'+a.name+' · '+a.kind+'\">\u003cfigure>\u003cimg alt=\"\">\u003cb>＋\u003c/b>\u003c/figure>\u003cspan>\u003ci>'+a.id+'\u003c/i>'+a.name+'\u003c/span>\u003c/button>').join('')+'\u003c/div>'\n }).join('')||'\u003cp>未找到纹饰，试试其他名称或系列。\u003c/p>'\n qa('[data-add]').forEach(b=>thumb(b.querySelector('img'),lib[b.dataset.add]))\n shelf.scrollTop=0\n}\nfunction fresh(id){\n const a=lib[id],d=+id.slice(1),f=a.kind==='烟花'?.28:d===13||d===2?.68:d===9||d===10?.17:d===3||d===4?.3:d>=14&&d\u003c=15?.63:d===7||d===8?.38:.78\n return {uid:++serial,id,x:Math.round(doc.w/2),y:Math.round(doc.h/2),size:Math.round(f*(a.box[3]>a.box[2]?doc.h:a.box[2]===a.box[3]?Math.min(doc.w,doc.h):doc.w)),\n angle:0,sx:100,sy:100,alpha:100,bend:arcKind(a)?100:0,thick:100,ramSize:100,fx:false,fy:false,visible:true,mode:'original',ink:'#fad08a',snow:'#ffeedc',apricot:'#f9b27c',red:'#e34a2a'}\n}\nfunction add(id,init=false){\n if(!init)remember()\n const l=fresh(id)\n if(doc.layers.some(x=>x.x===l.x&&x.y===l.y&&x.id===id)){l.x+=doc.w*.04;l.y+=doc.h*.04}\n doc.layers.push(l);doc.active=l.uid;clean=false;refresh()\n}\nfunction visibleSide(l){return l.uid===doc.active&&l.visible&&!clean}\nfunction select(uid){\n doc.active=uid;clean=false;refresh()\n}\nfunction drawStack(){\n const root=$('#layers'),old=root.scrollTop\n $('#total').textContent=doc.layers.length\n qa('#layers img').forEach(i=>URL.revokeObjectURL(i.src))\n root.innerHTML=doc.layers.slice().reverse().map(l=>'\u003carticle data-uid=\"'+l.uid+'\" class=\"'+(doc.active===l.uid?'active':'')+'\">\u003cbutton class=\"target\" data-do=\"select\">\u003cfigure>\u003cimg alt=\"\">\u003c/figure>'+l.id+' '+lib[l.id].name+'\u003c/button>\u003cbutton title=\"上移一层\" data-do=\"up\">↑\u003c/button>\u003cbutton title=\"下移一层\" data-do=\"down\">↓\u003c/button>\u003cbutton data-do=\"show\" title=\"显示或隐藏\">'+(l.visible?'隐藏':'显示')+'\u003c/button>\u003c/article>').join('')||'\u003cp>从纹饰库选择一件，添加到画布。\u003c/p>'\n for(let l of doc.layers)setImage(root.querySelector('[data-uid=\"'+l.uid+'\"] img'),shape(l).src)\n root.scrollTop=old\n const current=$('#layers .active')\n if(current){let d=current.getBoundingClientRect(),p=root.getBoundingClientRect();if(d.bottom>p.bottom)root.scrollTop+=d.bottom-p.bottom;if(d.top\u003cp.top)root.scrollTop-=p.top-d.top}\n}\nconst range=(l,k,label,min,max,step=1)=>'\u003clabel class=\"ctrl\">'+label+'\u003cinput type=\"range\" aria-label=\"'+label+'\" data-key=\"'+k+'\" min=\"'+min+'\" max=\"'+max+'\" step=\"'+step+'\" value=\"'+l[k]+'\">\u003cinput type=\"number\" aria-label=\"'+label+'数值\" data-key=\"'+k+'\" min=\"'+min+'\" max=\"'+max+'\" step=\"'+step+'\" value=\"'+n(l[k])+'\">\u003c/label>'\nfunction controls(){\n const l=live(),root=$('#controls')\n if(!l){root.innerHTML='\u003ch2>画布\u003c/h2>\u003cp>选中图层后，可调整颜色、位置、比例和弧度。将图片拖入画布即可更换底图。\u003c/p>';return}\n const a=lib[l.id],r=(...args)=>range(l,...args)\n root.innerHTML='\u003ch2>'+a.name+' \u003csmall>'+a.id+' · '+a.kind+'\u003c/small>\u003cbutton data-act=\"reset\" class=\"text right\">复位\u003c/button>\u003c/h2>'+\n '\u003cdiv class=\"row\">\u003cbutton data-act=\"copy\">复制\u003c/button>\u003cbutton data-act=\"fx\">左右翻转\u003c/button>\u003cbutton data-act=\"fy\">上下翻转\u003c/button>\u003cbutton data-act=\"delete\">删除\u003c/button>\u003c/div>'+\n '\u003cdiv class=\"pair\">\u003clabel>X\u003cinput type=\"number\" min=\"'+(-doc.w*2)+'\" max=\"'+doc.w*3+'\" data-key=\"x\" value=\"'+n(l.x)+'\">\u003c/label>\u003clabel>Y\u003cinput type=\"number\" min=\"'+(-doc.h*2)+'\" max=\"'+doc.h*3+'\" data-key=\"y\" value=\"'+n(l.y)+'\">\u003c/label>\u003c/div>'+\n '\u003cdiv class=\"row\">\u003cbutton data-act=\"cx\">水平居中\u003c/button>\u003cbutton data-act=\"cy\">垂直居中\u003c/button>\u003cspan id=\"extent\">\u003c/span>\u003c/div>'+\n r('size','大小 px',4,Math.max(3200,Math.round(Math.max(doc.w,doc.h)*2)))+r('sx','宽度 %',10,350)+r('sy','高度 %',10,350)+\n r('bend','弧度 %',-180,180)+r('angle','旋转 °',-180,180,.1)+(arcKind(a)?r('thick','线宽 %',20,250):'')+(l.id==='A11'?r('ramSize','羊纹 %',55,125):'')+\n '\u003ch3>设色\u003c/h3>'+r('alpha','不透明度 %',0,100)+\n '\u003cselect id=\"mode\" aria-label=\"设色方式\">\u003coption value=\"original\">原色\u003c/option>\u003coption value=\"mono\">统一单色\u003c/option>\u003coption value=\"tint\">分色调整 · 保留明暗\u003c/option>\u003c/select>\u003cdiv id=\"palette\">\u003c/div>'+\n '\u003cdiv class=\"row\">'+['#fad08a','#fff1d9','#ffac77','#e83f23','#9d1d12','#144849','#25201c'].map(c=>'\u003cbutton data-swatch=\"'+c+'\" class=\"sw\" title=\"统一为 '+c+'\" style=\"background:'+c+'\">\u003c/button>').join('')+'\u003cbutton class=\"text\" data-act=\"orig\">恢复原色\u003c/button>\u003c/div>'+\n '\u003cp>弧度为 0 时展平，正负值控制弯曲方向。方向键微调位置，按住 Shift 每次移动 10 px。\u003c/p>'\n $('#mode').value=l.mode;palette()\n}\nfunction palette(){\n const l=live()\n let colors=l.mode==='tint'&&l.id[0]==='C'?[['ink','金'],['snow','白'],['apricot','杏'],['red','朱']]:[['ink',l.mode==='tint'?'基色':'自选颜色']]\n $('#palette').innerHTML=colors.map(([k,t])=>'\u003clabel>\u003cinput type=\"color\" data-key=\"'+k+'\" value=\"'+l[k]+'\">'+t+'\u003c/label>').join('')\n}\nfunction syncFields(){\n let l=live();if(!l)return\n qa('[data-key]').forEach(el=>{if(el!==document.activeElement)el.value=typeof l[el.dataset.key]==='number'?n(l[el.dataset.key]):l[el.dataset.key]})\n for(let k of ['fx','fy'])$('[data-act=\"'+k+'\"]').classList.toggle('on',l[k])\n const m=geom(l);$('#extent').textContent=Math.round(m.w)+' × '+Math.round(m.h)\n}\nfunction layout(){\n const st=$('#stage'),pad=parseFloat(getComputedStyle(st).padding)*2\n const z=Math.max(.0001,Math.min((st.clientWidth-pad)/doc.w,(st.clientHeight-pad)/doc.h))*zoom\n Object.assign($('#well').style,{width:doc.w*z+'px',height:doc.h*z+'px'})\n $('#fit').textContent=zoom===1?'适应':Math.round(zoom*100)+'%'\n}\nfunction paint(){\n const parent=$('#items'),bg=$('#reference')\n $('#canvas').style.backgroundColor=doc.bg\n if(doc.image){if(bg.getAttribute('src')!==doc.image)bg.src=doc.image}else bg.removeAttribute('src')\n $('#paper').value=doc.bg;$('#removeBg').hidden=!doc.image\n $('#dimensions').textContent=doc.w+' × '+doc.h\n $('#guidelines').style.display=guides&&!clean?'block':'none'\n $('#guides').classList.toggle('on',guides);$('#clean').classList.toggle('on',clean)\n $('#clean').textContent=clean?'返回编辑':'预览'\n $('#pick').hidden=true\n const keep=new Set()\n for(let l of doc.layers){\n  const info=shape(l),{w,h}=geom(l),node=$('#layer-'+l.uid)||document.createElement('img')\n  node.id='layer-'+l.uid;node.className='item';node.alt=lib[l.id].name;node.draggable=false;node.dataset.uid=l.uid\n  if(node.__shape!==info){\n   setImage(node,info.src);node.__shape=info\n   const thumb=$('#layers [data-uid=\"'+l.uid+'\"] img');if(thumb)setImage(thumb,info.src)\n  }\n  const pos={left:l.x/doc.w*100+'%',top:l.y/doc.h*100+'%',width:w/doc.w*100+'%',height:h/doc.h*100+'%',transform:'translate(-50%,-50%) rotate('+l.angle+'deg)'}\n  if(visibleSide(l)){Object.assign($('#pick').style,pos);$('#pick').hidden=false}\n  node.hidden=!l.visible\n  Object.assign(node.style,{...pos,opacity:l.alpha/100,transform:pos.transform+' scale('+(l.fx?-1:1)+','+(l.fy?-1:1)+')'})\n  if(parent.children[keep.size]!==node)parent.insertBefore(node,parent.children[keep.size]||null)\n  keep.add(node)\n }\n for(const node of [...parent.children])if(!keep.has(node)){URL.revokeObjectURL(node.src);node.remove()}\n syncFields()\n}\nfunction queue(){cancelAnimationFrame(queued);queued=requestAnimationFrame(paint)}\nfunction refresh(){drawStack();controls();buttons();layout();paint()}\nfunction op(k,uid=doc.active){\n if(k==='select')return select(uid)\n const arr=doc.layers,i=arr.findIndex(l=>l.uid===uid),l=arr[i]\n if(!l)return\n remember()\n if(k==='up'||k==='down'){arr.splice(i,1);arr.splice(limit(i+(k==='up'?1:-1),0,arr.length),0,l)}\n if(k==='show')l.visible=!l.visible\n if(k==='delete'){arr.splice(i,1);doc.active=arr[Math.min(i,arr.length-1)]?.uid||null}\n if(k==='copy'){const item={...l,uid:++serial,x:l.x+Math.round(doc.w*.035),y:l.y+Math.round(doc.h*.035),visible:true};arr.splice(i+1,0,item);doc.active=item.uid}\n if(k==='reset')arr[i]={...fresh(l.id),uid:l.uid,x:l.x,y:l.y}\n if(k==='cx')l.x=doc.w/2\n if(k==='cy')l.y=doc.h/2\n if(k==='fx'||k==='fy')l[k]=!l[k]\n if(k==='orig')l.mode='original'\n refresh()\n}\n$('#tags').onclick=e=>{if(e.target.dataset.cat){category=e.target.dataset.cat;library()}}\n$('#search').oninput=()=>{if($('#search').value)category='全部';library()}\n$('#series').onchange=library\n$('#shelf').onclick=e=>{const t=e.target.closest('[data-add]');if(t)add(t.dataset.add)}\n$('#layers').onclick=e=>{const t=e.target.closest('[data-do]');if(t)op(t.dataset.do,+t.closest('article').dataset.uid)}\n$('#controls').onclick=e=>{\n const {act,swatch}=e.target.dataset\n if(act)op(act)\n if(swatch){remember();Object.assign(live(),{ink:swatch,mode:'mono'});refresh()}\n}\nlet modifying=null\n$('#controls').oninput=e=>{\n const el=e.target,l=live(),k=el.dataset.key\n if(!l||!k||!el.value)return\n if(modifying!==el){remember();modifying=el}\n if(el.type==='color'){\n  if(l.mode==='original'){l.mode='mono';$('#mode').value='mono'}\n  l[k]=el.value\n }else l[k]=limit(+el.value,+el.min,+el.max)\n queue()\n}\n$('#controls').onchange=e=>{\n modifying=null\n if(e.target.id==='mode'){remember();live().mode=e.target.value;palette();paint()}\n else if(e.target.type==='number')e.target.value=n(live()[e.target.dataset.key])\n}\n$('#paper').oninput=e=>{if(modifying!==e.target)remember();modifying=e.target;doc.bg=e.target.value;paint()}\n$('#paper').onchange=()=>modifying=null\n$('#undo').onclick=()=>restore(undo,redo);$('#redo').onclick=()=>restore(redo,undo)\n$('#clear').onclick=()=>$('#confirm').showModal()\n$('#confirmed').onclick=()=>{remember();doc.layers=[];doc.active=null;$('#confirm').close();refresh()}\n$('#clean').onclick=()=>{clean=!clean;paint()}\n$('#guides').onclick=()=>{guides=!guides;paint()}\n$('#minus').onclick=()=>{zoom=limit(zoom/1.25,.4,6);layout()}\n$('#plus').onclick=()=>{zoom=limit(zoom*1.25,.4,6);layout()}\n$('#fit').onclick=()=>{zoom=1;layout()}\nnew ResizeObserver(layout).observe($('#stage'))\nconst cursor=e=>{const b=$('#canvas').getBoundingClientRect();return [(e.clientX-b.left)*doc.w/b.width,(e.clientY-b.top)*doc.h/b.height]}\n$('#well').onpointerdown=e=>{\n if(clean||e.button!==0||gesture)return\n const handle=['move','scale','rotate'].includes(e.target.id)\n let uid=handle?doc.active:+e.target.dataset.uid\n if(!uid){select(null);return}\n e.preventDefault()\n if(uid!==doc.active)select(uid)\n const [x,y]=cursor(e),l=live()\n gesture={...l,startX:x,startY:y,kind:handle?e.target.id:'drag',pointer:e.pointerId,started:false}\n $('#well').setPointerCapture(e.pointerId)\n}\n$('#well').onpointermove=e=>{\n const d=gesture,l=live()\n if(!d||e.pointerId!==d.pointer||!l)return\n const [x,y]=cursor(e)\n if(!d.started){remember();d.started=true}\n if(d.kind==='scale')l.size=limit(Math.round(d.size*Math.hypot(x-d.x,y-d.y)/Math.max(.1,Math.hypot(d.startX-d.x,d.startY-d.y))),4,+$('[data-key=size]').max)\n else if(d.kind==='rotate'){\n  const delta=Math.atan2(y-d.y,x-d.x)-Math.atan2(d.startY-d.y,d.startX-d.x)\n  l.angle=n((d.angle+delta*180/Math.PI+900)%360-180)\n }else{\n  l.x=limit(Math.round(d.x+x-d.startX),-doc.w*2,doc.w*3);l.y=limit(Math.round(d.y+y-d.startY),-doc.h*2,doc.h*3)\n  if(guides){if(Math.abs(l.x-doc.w/2)\u003cdoc.w*.007)l.x=doc.w/2;if(Math.abs(l.y-doc.h/2)\u003cdoc.h*.007)l.y=doc.h/2}\n }\n queue()\n}\n$('#well').onlostpointercapture=$('#well').onpointercancel=$('#well').onpointerup=()=>gesture=null\nwindow.addEventListener('keydown',e=>{\n if($('dialog[open]')||gesture||['INPUT','SELECT'].includes(e.target.tagName))return\n const ctrl=e.metaKey||e.ctrlKey,key=e.key.toLowerCase()\n if(ctrl&&key==='z'){e.preventDefault();$(e.shiftKey?'#redo':'#undo').click();return}\n if(key==='escape'){clean=false;select(null);return}\n if(!live()||clean)return\n if(ctrl&&key==='d'){e.preventDefault();op('copy')}\n if(['backspace','delete'].includes(key)){e.preventDefault();op('delete')}\n if(key.startsWith('arrow')){\n  e.preventDefault();if(!e.repeat)remember()\n  const sign=key==='arrowleft'||key==='arrowup'?-1:1\n  live()[key==='arrowleft'||key==='arrowright'?'x':'y']+=sign*(e.shiftKey?10:1);paint()\n }\n})\nfunction resize(w,h){\n const z=Math.min(w/doc.w,h/doc.h)\n for(const l of doc.layers){l.x=n(l.x*w/doc.w);l.y=n(l.y*h/doc.h);l.size=Math.max(4,n(l.size*z))}\n doc.w=w;doc.h=h;zoom=1;refresh()\n}\n$('#dimensions').onclick=()=>{$('#wid').value=doc.w;$('#hei').value=doc.h;$('#board').showModal()}\nqa('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close())\nqa('[data-size]').forEach(b=>b.onclick=()=>{const [w,h]=b.dataset.size.split(',');$('#wid').value=w;$('#hei').value=h})\n$('#resizeForm').onsubmit=e=>{e.preventDefault();remember();resize(+$('#wid').value,+$('#hei').value);$('#board').close()}\nconst readFile=file=>new Promise((yes,no)=>{const r=new FileReader;r.onload=()=>yes(r.result);r.onerror=no;r.readAsDataURL(file)})\nasync function decode(url){const im=new Image;im.src=url;await im.decode();return im}\nconst allowed=/^data:image\\/(png|jpeg|webp|gif|avif);base64,/i\nasync function upload(f){\n if(!f)return\n try{\n const url=await readFile(f);if(!allowed.test(url))throw Error()\n const im=await decode(url)\n if(im.naturalWidth>12000||im.naturalHeight>12000) return message('图片长边需在 12000 px 以内')\n remember();doc.image=url;resize(im.naturalWidth,im.naturalHeight)\n message('底图已铺满画布，仅在本机使用')\n }catch{message('请选择可读取的 PNG、JPEG 或 WebP 图片')}\n}\n$('#upload').onclick=()=>$('#file').click()\n$('#file').onchange=e=>{upload(e.target.files[0]);e.target.value=''}\n$('#removeBg').onclick=()=>{remember();doc.image='';refresh()}\n$('#stage').ondragover=e=>e.preventDefault()\n$('#stage').ondrop=e=>{e.preventDefault();upload(e.dataTransfer.files[0])}\nfunction download(blob,name){\n const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();a.remove()\n setTimeout(()=>URL.revokeObjectURL(a.href),40000)\n}\n$('#save').onclick=()=>download(new Blob([JSON.stringify({edition:'35',ornamentRevision:45,doc})],{type:'application/json'}),'小纹饰方案_含底图.json')\n$('#load').onclick=()=>$('#project').click()\n$('#project').onchange=async e=>{\n const f=e.target.files[0];if(!f)return;e.target.value=''\n try{\n const data=JSON.parse(await f.text()),d=data.doc\n function valid(v){if(!v)throw Error()}\n valid(data.edition==='35'&&Number.isInteger(d.w)&&Number.isInteger(d.h)&&d.w>0&&d.h>0&&d.w\u003c=12000&&d.h\u003c=12000&&Array.isArray(d.layers))\n const color=s=>typeof s==='string'&&/^#[0-9a-f]{6}$/i.test(s)\n valid(color(d.bg)&&typeof d.image==='string'&&(!d.image||allowed.test(d.image)))\n if(d.image)await decode(d.image)\n const ids=new Set()\n let replaced=false\n for(const l of d.layers){\n  const legacy=l.id\n  if((data.ornamentRevision??0)\u003c45&&['B17','B21','B22','B23'].includes(legacy)){\n   if(legacy!=='B21')replaced=true\n   l.id='B17'\n  }\n  valid(typeof l.id==='string'&&Object.hasOwn(lib,l.id)&&Number.isSafeInteger(l.uid)&&l.uid>0&&!ids.has(l.uid))\n  ids.add(l.uid)\n  valid(['original','tint','mono'].includes(l.mode)&&[l.ink,l.snow,l.apricot,l.red].every(color))\n  valid([l.fx,l.fy,l.visible].every(x=>typeof x==='boolean'))\n  l.ramSize??=100;valid(Number.isFinite(l.ramSize)&&l.ramSize>=55&&l.ramSize\u003c=125)\n  valid([l.x,l.y,l.size,l.angle,l.sx,l.sy,l.bend,l.thick,l.alpha].every(v=>Number.isFinite(v)&&Math.abs(v)\u003c=100000))\n  valid(l.size>0&&l.sx>0&&l.sy>0&&l.thick>0&&Math.abs(l.bend)\u003c=180)\n  if(l.id==='B07'&&(data.ornamentRevision??0)\u003c44)l.id='B14'\n  // Old B21 projects used the cropped 266 x 326 artwork. Keep the old\n  // visible region at the same scale and position when loading a saved file.\n  if(legacy==='B21'&&data.b21Full!==true){\n   const dx=-68.5*l.size/326*l.sx/100*(l.fx?-1:1),theta=l.angle*Math.PI/180\n   l.x=n(l.x+dx*Math.cos(theta));l.y=n(l.y+dx*Math.sin(theta))\n   l.size=n(l.size*403/326)\n  }\n }\n valid(d.active===null||ids.has(d.active))\n remember();doc=d;serial=Math.max(serial,...ids);zoom=1;clean=false;refresh();message(replaced?'已恢复方案，旧款烟花已换为 B17 金柳垂辉':'已恢复方案')\n }catch{message('方案文件不完整，请选择本编辑器保存的 JSON 文件')}\n}\n\nlet format='png',busy=false\nconst dialog=$('#download'),report=$('#report')\nfunction chosen(){const set=new Set(qa('#list input:checked').map(i=>+i.value));return doc.layers.filter(l=>set.has(l.uid))}\nfunction outputUI(){\n const ls=chosen(),s=$('#scope').value,pack=ls.length>1&&['tight','full'].includes(s)\n if(s==='proof')format='png'\n qa('[data-fmt]').forEach(b=>{b.classList.toggle('on',b.dataset.fmt===format);b.disabled=b.dataset.fmt==='svg'&&s==='proof'})\n $('#explain').textContent={tight:'按每件纹饰的实际轮廓裁切，保留颜色、变形和旋转。',full:'每件各占一张同尺寸透明画布。放进 Canva 铺满页面即可对位。',merge:'将所选纹饰按当前顺序叠放，导出一张透明画布。',proof:'包含底色和上传的底图。仅在本机合成 PNG。'}[s]\n const r=+$('#ratio').value\n report.textContent='已选 '+ls.length+' 件　'+(s==='tight'?'每件单独裁切':doc.w*r+' × '+doc.h*r+' px')+(pack?'　ZIP':'')\n $('#go').textContent=(pack?'打包下载 ':'下载 ')+format.toUpperCase()+(pack?' · ZIP':'')\n $('#go').disabled=busy||!ls.length\n}\n$('#export').onclick=()=>{\n $('#list').innerHTML=doc.layers.slice().reverse().map(l=>'\u003clabel>\u003cinput type=\"checkbox\" value=\"'+l.uid+'\" '+(l.visible?'checked':'')+'>'+l.id+'　'+lib[l.id].name+'\u003csmall>'+(l.visible?'':'隐藏 · ')+'图层 '+l.uid+'\u003c/small>\u003c/label>').join('')\n outputUI();dialog.showModal()\n}\nfor(const id of ['all','only','visible'])$('#'+id).onclick=()=>{\n for(const c of qa('#list input'))c.checked=id==='all'||(id==='only'?+c.value===doc.active:doc.layers.find(l=>l.uid===+c.value).visible)\n outputUI()\n}\nqa('[data-fmt]').forEach(el=>el.onclick=()=>{format=el.dataset.fmt;outputUI()})\ndialog.onchange=outputUI\ndialog.oncancel=e=>{if(busy)e.preventDefault()}\nfunction measure(body,l){\n const host=document.createElementNS('http://www.w3.org/2000/svg','svg')\n host.style.cssText='position:fixed;left:-100000px;top:-100000px;visibility:hidden;width:1px;height:1px'\n host.innerHTML='\u003cg>'+body+'\u003c/g>';document.body.appendChild(host)\n const b=host.firstChild.getBBox();host.remove()\n const margin=Math.max(1,Math.max(b.width,b.height)*.035)\n return [b.x-margin,b.y-margin,b.width+2*margin,b.height+2*margin]\n}\nasync function raster(body,box,w,h,proof=false){\n const c=document.createElement('canvas')\n c.width=w;c.height=h\n const g=c.getContext('2d',{willReadFrequently:true});g.imageSmoothingQuality='high'\n if(proof){\n  g.fillStyle=doc.bg;g.fillRect(0,0,w,h)\n  if(doc.image){const im=await decode(doc.image),scale=Math.min(w/im.width,h/im.height)\n   g.drawImage(im,(w-im.width*scale)/2,(h-im.height*scale)/2,im.width*scale,im.height*scale)}\n }\n const url=URL.createObjectURL(xmlBlob(svg(body,box,w,h)))\n try{const im=await decode(url);g.drawImage(im,0,0,w,h)}finally{URL.revokeObjectURL(url)}\n return c\n}\nasync function tightBox(l,body){\n const bounds=measure(body,l),z=Math.min(5,2048/Math.max(...bounds.slice(2)))\n const w=Math.max(1,Math.ceil(bounds[2]*z)),h=Math.max(1,Math.ceil(bounds[3]*z))\n const c=await raster(body.replace('opacity=\"'+l.alpha/100+'\"','opacity=\"1\"'),bounds,w,h)\n const p=c.getContext('2d').getImageData(0,0,w,h).data\n c.width=1;c.height=1\n let left=w,right=-1,top=h,bottom=-1\n for(let i=3;i\u003cp.length;i+=4)if(p[i]){\n const j=(i-3)/4,x=j%w,y=(j-x)/w\n if(x\u003cleft)left=x;if(x>right)right=x;if(y\u003ctop)top=y;if(y>bottom)bottom=y\n }\n if(right\u003cleft)throw Error('未能测量该纹饰，请尝试全幅对位')\n const px=bounds[2]/w,py=bounds[3]/h\n // Round each edge outwards, with one full output pixel of transparent bleed.\n const x0=Math.floor(bounds[0]+(left-2)*px)-1,y0=Math.floor(bounds[1]+(top-2)*py)-1\n const x1=Math.ceil(bounds[0]+(right+3)*px)+1,y1=Math.ceil(bounds[1]+(bottom+3)*py)+1\n return [x0,y0,x1-x0,y1-y0]\n}\nasync function output(layers,scope,fmt,ratio){\n const body=layers.map(markup).join('')\n const b=scope==='tight'?await tightBox(layers[0],body):[0,0,doc.w,doc.h]\n const w=Math.ceil(b[2]*ratio),h=Math.ceil(b[3]*ratio)\n if(fmt==='svg')return xmlBlob(svg(body,b,w,h))\n if(w*h>59000000||Math.max(w,h)>14500)throw Error('PNG 尺寸过大，请降低倍率或改用 SVG。')\n const c=await raster(body,b,w,h,scope==='proof')\n const blob=await new Promise(done=>c.toBlob(done,'image/png'));c.width=c.height=1\n if(!blob)throw Error('当前浏览器无法导出这个尺寸，请降低倍率。')\n return blob\n}\n$('#go').onclick=async()=>{\n if(busy)return\n const scope=$('#scope').value,r=+$('#ratio').value,fmt=format,ls=chosen()\n const tasks=['tight','full'].includes(scope)?ls.map(l=>[l]):[ls]\n busy=true;dialog.querySelectorAll('input,button,select').forEach(b=>b.disabled=true)\n try{\n const files=[]\n for(let i=0;i\u003ctasks.length;i++){\n const task=tasks[i],l=task[0]\n report.textContent='正在处理 '+(i+1)+' / '+tasks.length+' …'\n const label=scope==='proof'?'试排预览':scope==='merge'?'透明纹饰层':l.id+'_'+lib[l.id].name+'_图层'+l.uid\n files.push([label+'.'+fmt,await output(task,scope,fmt,r)])\n }\n if(files.length===1)download(files[0][1],files[0][0])\n else download(await zip(files),'小纹饰_'+files.length+'件_'+fmt.toUpperCase()+'.zip')\n dialog.close();message('已生成下载文件')\n }catch(err){console.error(err);setTimeout(()=>report.textContent=err.message,30)}\n finally{busy=false;dialog.querySelectorAll('input,button,select').forEach(b=>b.disabled=false);outputUI()}\n}\nthumb($('#seal'),lib.A10)\nlibrary();add('A11',true)\n\u003c/script>\u003cscript>\ndocument.getElementById(\"backToAtlas\").onclick=()=>parent.postMessage(\"ornaments:back\",\"*\")\n\u003c/script>\u003c/body>\u003c/html>\n"</script>
+<script type="application/json" id="catalogue">{"title":"视觉设计图集","event":"曼彻斯特春节元宵晚会","english":"MANCHESTER SPRING FESTIVAL GALA","year":"2027","cycle":"丁未","theme":"吉羊载禧，四海凝春","version":"1.32","poster":{"id":"poster","kind":"poster","name":"主视觉海报","number":"卷首","category":"吉羊载禧，四海凝春","caption":"2027曼彻斯特春节元宵晚会主视觉海报","alt":"2027曼彻斯特春节元宵晚会主视觉海报。金色烟花下题写「吉羊载禧」，三羊跃于金环之中，孔明灯沿两侧升起，环下题「四海凝春」。","revision":"V9","filename":"2027曼彻斯特春节元宵晚会主视觉海报","width":1587,"height":2245,"format":"PNG","uri":"data:image/png;base64,@@file-2c26d13d10d8ef39fa825d8c95ced48f81e2c240dd445f7d4de22a378d49ecb7@@"},"cover":{"id":"sanyang","name":"三羊开泰图","category":"三羊合绘","description":"昊岳昂首，春晖回眸，旭阳迎光跃起。三羊相依，合成一轮春日，寄托着游子对团圆的期盼。","alt":"白羊居上，杏羊低头回望跃起的红羊，三羊的毛色和金色笔触交织成圆。","revision":"08","number":"01","width":1254,"height":1254,"format":"PNG","uri":"data:image/png;base64,@@file-a59e0f66e6bb8ad628d499d9289608bf2e554ee880f06a75234e5fa5a7d8ab77@@"},"sections":[{"id":"family","title":"三羊小像","note":"「昊」「晖」「旭」三字皆有「日」，三只羊的名字便藏着「三阳开泰」。","items":[{"id":"haoyue","name":"昊岳","category":"白羊 · 父亲","slogan":"昂首擎天","description":"昊为长天，岳为高山。昊岳昂首而立，为一家人撑起一片天。","alt":"白羊昊岳昂首向左，前蹄腾空，朱赭盘角间露出泥金飞白。","revision":"10J","number":"02","width":1024,"height":1536,"format":"PNG","uri":"data:image/png;base64,@@file-ac1d96e1882b398c5506ece86b07b5680092384d3684e228130fb9390451302f@@"},{"id":"chunhui","name":"春晖","category":"杏羊 · 母亲","slogan":"回眸凝春","description":"「谁言寸草心，报得三春晖。」春晖回望孩子，把春日的暖意留在这一眼里。","alt":"杏羊春晖轻提前蹄，回首望向左下方，浅杏与奶白在颈侧晕开。","revision":"10J","number":"03","width":1254,"height":1254,"format":"PNG","uri":"data:image/png;base64,@@file-c70a7cd2afadb50fe1bf77368da374520d9143ea6ccb287ce8a2e007b167e665@@"},{"id":"xuyang","name":"旭阳","category":"红羊 · 孩子","slogan":"奋蹄逐日","description":"旭阳是初升的太阳。少年奋蹄一跃，带着家人的牵挂，奔向新岁。","alt":"朱红色的旭阳从左下蹬地跃向右上，羊角向后掠去，双蹄向前舒展。","revision":"10J","number":"04","width":1536,"height":1024,"format":"PNG","uri":"data:image/png;base64,@@file-8e9fc82d4931a24087ec73888bd17268f42f915ad601dfe10eb2a8832d83d063@@"}]},{"id":"badges","layout":"badges","title":"纪念徽章","note":"顺着三只羊的目光，便能在金环上找到各自的名字。元宵灯下，一家人团圆了，环上的题字也换成了「三羊开泰」。","revision":"V4","diameter":44,"printPackage":{"filename":"2027曼城春晚Badge_印刷包.zip","base64":"@@file-ee251f87d1c383eca53a3562160d35c878c8ce62e2cf442af3b3146bbf5dbfba@@"},"items":[{"id":"badge-haoyue","name":"昊岳","alt":"昊岳徽章，白羊昂首望向左上方的题字，右侧金色烟花绽放。","kind":"badge","number":"Badge 01","revision":"V4","filename":"昊岳_Badge","width":520,"height":520,"format":"PNG","uri":"data:image/png;base64,@@file-6fb658406fe84a27612ea123f3a0ee249b9cb18c1cd72e75e14473e6d80c3a99@@"},{"id":"badge-chunhui","name":"春晖","alt":"春晖徽章，杏色羊回眸，左侧竖排题字旁升起两盏孔明灯。","kind":"badge","number":"Badge 02","revision":"V4","filename":"春晖_Badge","width":520,"height":520,"format":"PNG","uri":"data:image/png;base64,@@file-a27438c02f18212af4964dce5645ee4f56e4cdbebb45c3497f245483a7be5152@@"},{"id":"badge-xuyang","name":"旭阳","alt":"旭阳徽章，红羊向右上方跃起，名字沿圆弧排列。","kind":"badge","number":"Badge 03","revision":"V4","filename":"旭阳_Badge","width":520,"height":520,"format":"PNG","uri":"data:image/png;base64,@@file-c0a69c8d6116c97f4883ca8b9add86c44ce90047ebd9cafda31a04b8296814e9@@"},{"id":"badge-sanyang","name":"三羊开泰","alt":"三羊开泰徽章，白、杏、红三羊在金环内相聚，前景灯火朦胧。","kind":"badge","number":"Badge 04","revision":"V4","filename":"三羊开泰_Badge","width":520,"height":520,"format":"PNG","uri":"data:image/png;base64,@@file-08ffbff96ce6adb298e62f9bcc914069d3900b3ab5324171df7ccb3514f232a2@@"}]},{"id":"patterns","title":"装饰纹样","note":"一对卷角，化作锦纹，绕成日环，又映在元宵的灯火里。","layout":"pattern","items":[{"id":"fuyang","name":"福羊卷角纹","category":"通铺暗纹","description":"双角向内回旋，勾出一张正面羊首。羊首上下错落，六瓣花开在两角之间，与金环上的花纹相呼应。","alt":"杏白色盘羊卷角纹，成对的螺旋羊角与六瓣花交错相连。","revision":"26","color":"杏白","detailOpacity":0.75,"number":"05","width":4196,"height":6000,"opacity":0.05,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-cbadd355dec2b1674e3fe2f78cadd9c28f0e54a1722597ab8a633ccbcc70631d@@"},{"id":"yangyang","name":"洋洋映日环","category":"双重金环","kind":"ring","description":"两道金弧环抱三羊，四段卷角花纹穿插在飞白之间。「洋洋」谐音「羊羊」，既有喜气洋洋的年味，也让人想起远渡重洋、在曼城相聚的游子。","alt":"不完全闭合的双层金色圆环，间以盘羊卷角纹、如意云头和六瓣花。","revision":"12B","number":"06","width":3200,"height":3200,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-5e30e2f6e62706c6c446f15dfe9750421c218a43bd424f212e89a4eee0f829dc@@","pngUri":"data:image/png;base64,@@file-7f95b4980076320d7f1c361a98d31b90c928aa0cee241f0586ccc696123fcf86@@"},{"id":"lantern","name":"福羊迎春灯","category":"孔明灯 · 福羊卷角纹","kind":"lantern","description":"双角卷向灯心，一颗星芒落在羊首上方。两侧的金色花蔓沿纸褶舒展，灯口的云纹被火光照亮。","alt":"朱红孔明灯，正面是金色福羊小印，双角之间悬着一颗星。灯身向右微倾，暖光从灯口漫出，金屑随风升起。","revision":"48A","variants":[{"id":"lantern-plain","variant":"单灯原件","alt":"朱红孔明灯，正面是金色福羊小印，双角之间悬着一颗星。","kind":"lantern","filename":"孔明灯_福羊迎春灯","name":"福羊迎春灯","category":"孔明灯 · 福羊卷角纹","description":"双角卷向灯心，一颗星芒落在羊首上方。两侧的金色花蔓沿纸褶舒展，灯口的云纹被火光照亮。","revision":"48A","number":"07","width":1079,"height":1457,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-9b001ae7c579326f8e1a55afd6284a1ed7509cdfb9943932e4326fec39b78fa7@@","pngUri":"data:image/png;base64,@@file-086ff1fc02fafc3545f910ae8f2f83ebad357bba6a4834aa493973f0e1734566@@"}],"variant":"流光特写","filename":"特写_福羊迎春灯","number":"07","width":1260,"height":1782,"format":"PNG","uri":"data:image/png;base64,@@file-03796491243ec3e2cce2b31eb2d0acca8f24559322ef8f03dbbac7c724ad6b16@@"},{"id":"lantern-logo","name":"学联同心灯","category":"孔明灯 · 曼城学联","kind":"lantern","description":"学联标识的连笔由金线勾勒，灯纸的红透进字里。六瓣花围拢一颗花心，寓意来自各地的学子在曼城相聚。","alt":"朱红孔明灯，正面以金线勾勒曼城学联 CSSAM 标识。灯身向右微倾，暖光从灯口漫出，金屑随风升起。","revision":"48B","variants":[{"id":"lantern-logo-plain","variant":"单灯原件","alt":"朱红孔明灯，正面以金线勾勒曼城学联 CSSAM 标识。","kind":"lantern","filename":"孔明灯_学联同心灯","name":"学联同心灯","category":"孔明灯 · 曼城学联","description":"学联标识的连笔由金线勾勒，灯纸的红透进字里。六瓣花围拢一颗花心，寓意来自各地的学子在曼城相聚。","revision":"48B","number":"08","width":1079,"height":1457,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-0c088dd623f3354cd012ac6b4e4d0801ee3d635eee2ac20b8ebcd3c56efd8aca@@","pngUri":"data:image/png;base64,@@file-cae62438cf5d6c2dac97310cfe06f3857cd65c54f4806c2f8b17f07a1da47373@@"}],"variant":"流光特写","filename":"特写_学联同心灯","number":"08","width":1260,"height":1782,"format":"PNG","uri":"data:image/png;base64,@@file-411f3b96a582a09edaeb22c9f37a4de615f0f31ba0a4b32a2b8dd74ca8ca39d7@@"},{"id":"lights","name":"万家灯火","category":"孔明灯 · 透明灯景","kind":"lights","description":"右下的学联同心灯清晰可见，四盏福羊迎春灯散落在远近不同的地方。虚化和金色余烬已合入透明图层，在 Canva 中将 PNG 铺满竖版海报即可。","alt":"四盏福羊迎春灯与右下一盏学联同心灯围绕画面两侧升起，中央留空。","revision":"48C","filename":"万家灯火_孔明灯景","number":"09","width":3174,"height":4490,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-a22e322f18d20b82985a324ccfb03d2cba79fb33f3b7423c059771093add10ff@@","pngUri":"data:image/png;base64,@@file-55f4f9a2cb332e3ed4413584b11727f07659e02a6e723f8caabd8cf5163ef6ca@@"}]},{"id":"identity","title":"学联标识与会名","note":"朱印居上，中文与英文会名依次居中，三者共用一条中轴。","layout":"identity","items":[{"id":"seal","name":"羊年限定标识","category":"曼城学联 · CSSAM","kind":"seal","description":"学联原标的连笔与伸出印框的 M 保持原样。暖金字下，福羊卷角纹落在朱印的右上角和左下角。","alt":"曼城学联羊年限定标识，朱印上是暖金色 CSSAM 连笔，右上与左下以福羊卷角纹装饰。","revision":"27A","number":"10","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-23eadd4d8631be5a7fa5bf4c16b069a614dd250ab04b4487c55055a95ecb4172@@","pngUri":"data:image/png;base64,@@file-0141819a33fc9122a78a8dc0f272ad8d2065c8a538161c756137407cbf4b675e@@"},{"id":"event","name":"晚会会名","category":"中英文标准字","kind":"wordmark","variant":"双语","description":"中文用宋体-简（Black 字重），英文用 Baskerville SemiBold 全大写。两行文字左右两端齐平，均已转为轮廓。分行使用时，将两张图设为相同宽度并居中即可。","alt":"曼彻斯特春节元宵晚会，MANCHESTER SPRING FESTIVAL GALA。","revision":"55","variants":[{"id":"event-cn","variant":"中文","alt":"曼彻斯特春节元宵晚会","name":"晚会会名","category":"中英文标准字","description":"中文用宋体-简（Black 字重），英文用 Baskerville SemiBold 全大写。两行文字左右两端齐平，均已转为轮廓。分行使用时，将两张图设为相同宽度并居中即可。","revision":"55","number":"11","width":4000,"height":408,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-2339d11818ef6993b60f39b82d34728dab39779a0c56daaff32c7221450eefeb@@","pngUri":"data:image/png;base64,@@file-8abe74b33071e5f0d71279aabb01af3b5824cad6ac4fb39afec9ddf00e41d9fe@@"},{"id":"event-en","variant":"英文","alt":"MANCHESTER SPRING FESTIVAL GALA","name":"晚会会名","category":"中英文标准字","description":"中文用宋体-简（Black 字重），英文用 Baskerville SemiBold 全大写。两行文字左右两端齐平，均已转为轮廓。分行使用时，将两张图设为相同宽度并居中即可。","revision":"55","number":"11","width":4000,"height":280,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-87883ba06b667ca3862359dee4e2437128c22e3cf837b8de26f1823e32eb0046@@","pngUri":"data:image/png;base64,@@file-f5d949b0baff29ca83854a913ada0423becc1544a5f39b0e292ab468246bbbd7@@"}],"number":"11","width":4000,"height":696,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-ec2f37fe7d0014d101fdf222c9b5310a07b558f9cdfff4e75706d6ebf256626b@@","pngUri":"data:image/png;base64,@@file-13f577896a8b4aff0a8cbbf870a8bccba8d78c8cefc6894200ce4c463c1d82ae@@"}]},{"id":"lettering","title":"主题题字","note":"「吉羊载禧，四海凝春」分作主、副两题，可分别下载和排版。","layout":"lettering","items":[{"id":"theme","name":"吉羊载禧","category":"主标题 · 雪白流金","kind":"calligraphy","description":"「吉」的长横向左舒展，「羊」的竖笔向下出锋。四字横书，笔画间留有飞白。","alt":"吉羊载禧，雪白流金主标题完整题字。","revision":"主标题","filename":"主Slogan","number":"12","width":3978,"height":1088,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-5def4a5f30117ead342efee03d50c85494c7d21ead73df3b8cbb0854b52ea626@@"},{"id":"subtheme","name":"四海凝春","category":"副标题 · 雪白流金","kind":"calligraphy","description":"四字沿「双福衔春」的金线排开，两端各置一枚卷角羊纹。上下两朵六瓣花钿落在「海」与「凝」之间。","alt":"四海凝春，雪白流金副标题与双福衔春弧框。","revision":"带框副标题","filename":"副Slogan_带框","number":"13","width":1527,"height":426,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-3c185c4b9c9fb522afa63297aff139d48b5c7743bf7acbcb56bb1c210bd29bf7@@"}]},{"id":"years","title":"双弧纪年","note":"「丁未羊年」与「2027」隔着洋洋映日环对角相望。两件各自保留弧度和倾角，可分开排版。","layout":"years","items":[{"id":"year-dingwei","name":"丁未羊年","category":"右上弧 · 雪白流金","kind":"yearmark","description":"「羊」字沿用主标题的笔形，长竖收成细锋，四字沿金环右上缘向下排开。","alt":"丁未羊年，右上弧 · 雪白流金纪年题字。","revision":"45°","filename":"纪年_丁未羊年","pngScale":8,"number":"14","width":236,"height":236,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-4e982ed8b7a93e8114b811f76c6e9d9c820d66e762af9ff9c9fe76258d82a0e7@@"},{"id":"year-2027","name":"2027","category":"左下弧 · 雪白流金","kind":"yearmark","description":"数字沿金环左下缘舒展，与右上方的「丁未羊年」遥相呼应。","alt":"2027，左下弧 · 雪白流金纪年题字。","revision":"45°","filename":"纪年_2027","pngScale":8,"number":"15","width":223,"height":223,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-ba89c26d28a4cbc1f0cebc76033e6886ec81dd72ebbc24f25962103a23609eb5@@"}]},{"id":"ground","title":"竖版底图朱红暖阳","note":"点击画面可放大对照，背景图、暗纹和灯景均可单独下载。","layout":"ground","items":[{"id":"backdrop","name":"朱红暖阳","category":"竖版底图","kind":"backdrop","description":"橙光从左下方渐渐融入朱红，纸面透着细微颗粒。依次叠上福羊卷角纹与孔明灯景，便从「朱红暖阳」过渡到「万家灯火」。","alt":"朱红暖阳，暖橙色的光从左下方晕开，右上方透出明亮的朱红。","revision":"30","number":"16","width":1055,"height":1491,"format":"PNG","uri":"data:image/png;base64,@@file-9c53e369f657db54eeb2b57182667568d89b7608a764b939c881ca847b1b44a6@@"}]},{"id":"details","title":"小纹饰集","layout":"ornaments","note":"点击纹饰查看大图，或单独下载 SVG 和透明 PNG。","items":[{"id":"ornaments","name":"小纹饰集","category":"三组纹饰 · 60 件","kind":"overview","filename":"小纹饰集_总览","description":"福羊卷角纹、洋洋映日环、三羊彩墨。","alt":"福羊卷角纹、洋洋映日环与三羊彩墨各 20 件纹饰。","revision":"45","series":[{"code":"A","name":"福羊卷角纹","items":[{"id":"orn-a01","number":"A01","name":"七福连枝","category":"横边","filename":"A01_横边_七福连枝","revision":"28","alt":"A01 七福连枝，福羊卷角纹·横边","width":2400,"height":220,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-66b3300ba683b46bd97fe5c202ccd35d9f3635d059e3a72ce00e66aeccd48269@@","pngUri":"data:image/png;base64,@@file-12e5785e420e5bade2cc26e6999813ff5bff09e7f795118353e0b44a574b73ec@@"},{"id":"orn-a02","number":"A02","name":"簪花垂绶","category":"侧边","filename":"A02_侧边_簪花垂绶","revision":"28","alt":"A02 簪花垂绶，福羊卷角纹·侧边","width":346,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-f1eedb85022920a687ba4ba9fa460b5b360b6dda00ac5e1763e6b803bf9d0521@@","pngUri":"data:image/png;base64,@@file-1bea5e5a2d4facaa76cb56b26e17e108527eea8bdc2df23476377fe7684e2bab@@"},{"id":"orn-a03","number":"A03","name":"双角抱花","category":"角","filename":"A03_角_双角抱花","revision":"28","alt":"A03 双角抱花，福羊卷角纹·角","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-21fc184ccb52bb66f6dd13ed32fa2dc44dd17c97981ba76e3e3815a62ddfa6d2@@","pngUri":"data:image/png;base64,@@file-2014c387d4e896f7bccc09342d1f11673cf22771705bcfd024683d0470c6ab56@@"},{"id":"orn-a04","number":"A04","name":"团扇折枝","category":"角","filename":"A04_角_团扇折枝","revision":"28","alt":"A04 团扇折枝，福羊卷角纹·角","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-7932d0525228cc67a5fa243ef896190eed54523b0c806fae81896cf9dbd70084@@","pngUri":"data:image/png;base64,@@file-f5feaa82a1d60b266d9dd3b8a80fdc8c3066206288fc26c248f45cc5bc0c7311@@"},{"id":"orn-a05","number":"A05","name":"双角衔金","category":"长线","filename":"A05_长线_双角衔金","revision":"28","alt":"A05 双角衔金，福羊卷角纹·长线","width":2400,"height":263,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-5c94613baacc000d8343ac74b16f6e0c830c9a1b6acacfbf251581d0ad768267@@","pngUri":"data:image/png;base64,@@file-73446f770df59dd560bc21a934c068d09cad755e6cf136153d553403bcc0f5f4@@"},{"id":"orn-a06","number":"A06","name":"枝头六瓣","category":"短线","filename":"A06_短线_枝头六瓣","revision":"28","alt":"A06 枝头六瓣，福羊卷角纹·短线","width":2400,"height":396,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-751c8e56783e9564c3700ac1284b6b44466b15a207921f97576d5fcd96cca2e5@@","pngUri":"data:image/png;base64,@@file-13966131f23b72d134be34f2919f898a79671e398ee5134e89c7240159519490@@"},{"id":"orn-a07","number":"A07","name":"六福团花","category":"面","filename":"A07_面_六福团花","revision":"28","alt":"A07 六福团花，福羊卷角纹·面","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-f460ef6a7b3d2a45ae97574b4cc42624f71057fb7c0ab0f6eb1414aa8ad27fd0@@","pngUri":"data:image/png;base64,@@file-64acdb42c0a87a24a820629bdd6036549cad3980492fd5255d8433af0bf08ed7@@"},{"id":"orn-a08","number":"A08","name":"方胜藏羊","category":"面","filename":"A08_面_方胜藏羊","revision":"28","alt":"A08 方胜藏羊，福羊卷角纹·面","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-b153c9852bd2b52cd78e5e763d577b2eb3fef2bc78a675e026768e1ef6069674@@","pngUri":"data:image/png;base64,@@file-00666dab32a65481405f803063aab6556be6cc43f9fbf19574f4d8926e62f840@@"},{"id":"orn-a09","number":"A09","name":"六瓣花钿","category":"点","filename":"A09_点_六瓣花钿","revision":"28","alt":"A09 六瓣花钿，福羊卷角纹·点","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-07e5b8a7f4c08136d9e5b35dc677946eaf818083ec607bd1a8750d0448173031@@","pngUri":"data:image/png;base64,@@file-0b7ac3c0d447e0fb17703618cb99d35d577365a9d0dc497bb50ac97d5f6c7054@@"},{"id":"orn-a10","number":"A10","name":"福羊小印","category":"点","filename":"A10_点_福羊小印","revision":"28","alt":"A10 福羊小印，福羊卷角纹·点","width":2400,"height":1733,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-ca8a443407f7359135a2f5e08030941af91a098768e22af4fd17723706295652@@","pngUri":"data:image/png;base64,@@file-f4955f34176e19d439ac8d3a88ec959fb0227434e6c55ddf79c1238e79a4a913@@"},{"id":"orn-a11","number":"A11","name":"双福衔春","category":"弧框","filename":"A11_弧框_双福衔春","revision":"34","alt":"A11 双福衔春，福羊卷角纹·弧框","width":3200,"height":1120,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-d7bbc8ea73d2f59e0ff2fae7cd7ed122c5eef6247d5d5c665ea9277ab7c1fb72@@","pngUri":"data:image/png;base64,@@file-f153b03e362c4246288ef9d34dddc280a322e6b9201777b716e62385d1c0f6b4@@"},{"id":"orn-a12","number":"A12","name":"双角横披","category":"横框","filename":"A12_横框_双角横披","revision":"35","alt":"A12 双角横披，福羊卷角纹·横框","width":2600,"height":650,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-9e2224c218e52c75275b1b6b745d475f338edf1ff9610840315555ac4219b964@@","pngUri":"data:image/png;base64,@@file-fda823260ec9a83af62838935ff268ed59f86b392b3881b930bc13561c688282@@"},{"id":"orn-a13","number":"A13","name":"簪花云笺","category":"竖框","filename":"A13_竖框_簪花云笺","revision":"35","alt":"A13 簪花云笺，福羊卷角纹·竖框","width":867,"height":2600,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-064d94eb7a7dc7dcf9c331de5a4b51d4c0244507648497ad7c392dc6bee1d29d@@","pngUri":"data:image/png;base64,@@file-61dd8c6b40e41fb2371a1e0dfd40a9423b4f85c7d4bb3d0b7966ae257113ec84@@"},{"id":"orn-a14","number":"A14","name":"四方同福","category":"圆框","filename":"A14_圆框_四方同福","revision":"35","alt":"A14 四方同福，福羊卷角纹·圆框","width":2600,"height":2600,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-5d25893c6fe441cfe69869cec6529654759cb514acdcbc0bbf59d2495b4401ab@@","pngUri":"data:image/png;base64,@@file-98a429ca88afb7fa5aecfe8ba4392eccd92880537424f5d52d8c9b97981f4761@@"},{"id":"orn-a15","number":"A15","name":"方胜回廊","category":"方框","filename":"A15_方框_方胜回廊","revision":"35","alt":"A15 方胜回廊，福羊卷角纹·方框","width":2600,"height":2600,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-14de9f841febb7878b7e06014255f080f2ed0f64299a6415915ce3bcb15a1bcb@@","pngUri":"data:image/png;base64,@@file-55202cb13b97c47d320e5ec4b717eec922e2c6745b8857288c68a645263f6cd6@@"},{"id":"orn-a16","number":"A16","name":"福满春扇","category":"扇框","filename":"A16_扇框_福满春扇","revision":"35","alt":"A16 福满春扇，福羊卷角纹·扇框","width":2600,"height":1150,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-9f310c6e4d835a764d851f651811ace56756d15ddde1a13ac760adac25363f21@@","pngUri":"data:image/png;base64,@@file-a90877e1c4f2a28d9f6cb7f986c5d067915bfceb6e87c4f1feebd19e700c1179@@"},{"id":"orn-a17","number":"A17","name":"六瓣垂珠","category":"烟花","filename":"A17_烟花_六瓣垂珠","revision":"44","alt":"A17 六瓣垂珠，福羊卷角纹·烟花","width":2400,"height":1992,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-b72e9fa85e735cffe09837153ec165e9fbcf58fcda4730e1cb5eadafb3e82daf@@","pngUri":"data:image/png;base64,@@file-fed988d4498daa59c7ec132002a241a7ae81225ddd5403c13e6c5a65704f0581@@"},{"id":"orn-a18","number":"A18","name":"卷角花轮","category":"烟花","filename":"A18_烟花_卷角花轮","revision":"44","alt":"A18 卷角花轮，福羊卷角纹·烟花","width":2400,"height":2222,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-c5ba3240a9ba8177c6c2c2556c70e8581392b824fef9b477a6c4205827e10727@@","pngUri":"data:image/png;base64,@@file-a03c3b4c34820a2902c37ea0c473848b132d49382888a785eb87b122274e9dec@@"},{"id":"orn-a19","number":"A19","name":"连枝双喜","category":"烟花","filename":"A19_烟花_连枝双喜","revision":"44","alt":"A19 连枝双喜，福羊卷角纹·烟花","width":2400,"height":2180,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-41cf944f68fee7cfe20cad08783705bad390d91cf9b24a2d46b3a7c0da1fb978@@","pngUri":"data:image/png;base64,@@file-46e021b7155e49fc82130018b09367522bf39f942b26551259b69626dc5ea6fe@@"},{"id":"orn-a20","number":"A20","name":"锦扇迎春","category":"烟花","filename":"A20_烟花_锦扇迎春","revision":"44","alt":"A20 锦扇迎春，福羊卷角纹·烟花","width":2400,"height":1910,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-18cbcc54da507de28d68d6669eb817d81de1fa9d8552ffdd0f3e6dd1ba8afbbc@@","pngUri":"data:image/png;base64,@@file-6816342b523275f6c533bbbc77cdc2bb1251ed5995267b3787cce7805de6e345@@"}]},{"code":"B","name":"洋洋映日环","items":[{"id":"orn-b01","number":"B01","name":"花蔓金带","category":"横边","filename":"B01_横边_花蔓金带","revision":"28","alt":"B01 花蔓金带，洋洋映日环·横边","width":2400,"height":160,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-35e3e6fbe19a58af3765b4ceb7bb0cd6d7479b16debec4b1bc5a51a5bf2e6a8a@@","pngUri":"data:image/png;base64,@@file-0d605172ba46b8206dbedd6741e9f8a844c333affa39aacfb0b3dacca5aef1f8@@"},{"id":"orn-b02","number":"B02","name":"星落双弦","category":"侧边","filename":"B02_侧边_星落双弦","revision":"28","alt":"B02 星落双弦，洋洋映日环·侧边","width":168,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-24ad84a03309f93eca660e9dfa4595d585fcdacfa60a0439859ad158be2dcee6@@","pngUri":"data:image/png;base64,@@file-0c6c4af9320f39c2f7f52e8db24fabfa853ad2fcc32dfe3204f12571700358f1@@"},{"id":"orn-b03","number":"B03","name":"如意回廊","category":"角","filename":"B03_角_如意回廊","revision":"28","alt":"B03 如意回廊，洋洋映日环·角","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-762695d99536105891ff2bfdb117cbabe5f23c96c572febf7095140ed377d0ad@@","pngUri":"data:image/png;base64,@@file-653cdc487d0872d2a632ef4c27a2159bcb4194d8a34d126f979b7f30cad6301d@@"},{"id":"orn-b04","number":"B04","name":"折月金锋","category":"角","filename":"B04_角_折月金锋","revision":"28","alt":"B04 折月金锋，洋洋映日环·角","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-7ecbc583672804dad3fda8fb0b65ef2383bf68f0276cd3ad09609993e3cd95e4@@","pngUri":"data:image/png;base64,@@file-4f9a1764e0f8052f6f61abe23b808d44a2a6cb0e374087b761e46774fec9aa59@@"},{"id":"orn-b05","number":"B05","name":"如意分金","category":"长线","filename":"B05_长线_如意分金","revision":"28","alt":"B05 如意分金，洋洋映日环·长线","width":2400,"height":155,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-ea4c145fb475beea05562c1872aa1f310815bf2fe232581b68651fb4ee6abbba@@","pngUri":"data:image/png;base64,@@file-afab1dfab7d11cf910124949b7bd7d2cd081de0bfc793f9242bfa0b04f8372b3@@"},{"id":"orn-b06","number":"B06","name":"一笔飞金","category":"短线","filename":"B06_短线_一笔飞金","revision":"28","alt":"B06 一笔飞金，洋洋映日环·短线","width":2400,"height":229,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-fcf57a392f74b4961709d7841f121dedb0369359705a2fecd3ea5636c3a6e564@@","pngUri":"data:image/png;base64,@@file-d9ce81c4893bf708afbe63624fba9ae6050e3a390944fba78e02f7ca4e815b6b@@"},{"id":"orn-b07","number":"B07","name":"六曜团花","category":"面","filename":"B07_面_六曜团花","revision":"44","alt":"B07 六曜团花，洋洋映日环·面","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-766fb5a42747e1f6ea44c5e058adbca9479c27e1393e7142409e83b2ec9f6cef@@","pngUri":"data:image/png;base64,@@file-f76e6ada3bfd1b0e05f71197b490e50c1a46519b33c5f15cc59b50819c0e6db5@@"},{"id":"orn-b08","number":"B08","name":"满庭星屑","category":"面","filename":"B08_面_满庭星屑","revision":"28","alt":"B08 满庭星屑，洋洋映日环·面","width":2400,"height":1682,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-cb40db66e3c1c92fa421a58e1b945e9a3caa8fa8a744ea690d93db5a6340231b@@","pngUri":"data:image/png;base64,@@file-7793c57b5e18209f9a862e14344a1d3efb8ae5faac87e50357a3a42f9f2e9fab@@"},{"id":"orn-b09","number":"B09","name":"映日星芒","category":"点","filename":"B09_点_映日星芒","revision":"28","alt":"B09 映日星芒，洋洋映日环·点","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-95f2796ee722b9b15ae5acf9e1268dacaaaf343198fd233e5c14ffb97a17e367@@","pngUri":"data:image/png;base64,@@file-7cd0efab436cc0208d249633e48d3420b25e2b5772485687cdb9357510d988b3@@"},{"id":"orn-b10","number":"B10","name":"花间小月","category":"点","filename":"B10_点_花间小月","revision":"28","alt":"B10 花间小月，洋洋映日环·点","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-1c6fbca46862f855ebcf9fb66742db3ff08f7905d6a5ba5d0188597eff719f05@@","pngUri":"data:image/png;base64,@@file-6be7fdffb38c263ce67463b8cc57aad2a60ab1050b8aa0a0c5f5d5c3447c133f@@"},{"id":"orn-b11","number":"B11","name":"金弦映月","category":"弧框","filename":"B11_弧框_金弦映月","revision":"34","alt":"B11 金弦映月，洋洋映日环·弧框","width":3200,"height":1120,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-fd7dec743c1dfd213678fbfd1c7b6e163fa6ac29f76896f64fecc96daa53fb88@@","pngUri":"data:image/png;base64,@@file-6413f39ae23e12abf93660520b784a86f6cf2a72f2ce8f8f011ebc3318b9b36d@@"},{"id":"orn-b12","number":"B12","name":"如意金匾","category":"横框","filename":"B12_横框_如意金匾","revision":"35","alt":"B12 如意金匾，洋洋映日环·横框","width":2600,"height":650,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-c93eca3cf59615f85d8b42a0b968fe9659680f1bc02193fdcac47bf47ce58e03@@","pngUri":"data:image/png;base64,@@file-6d1450d63153ed743c6feb2ca346d4441efce9309cd71332fc72145fd7eedf43@@"},{"id":"orn-b13","number":"B13","name":"星垂金阙","category":"竖框","filename":"B13_竖框_星垂金阙","revision":"35","alt":"B13 星垂金阙，洋洋映日环·竖框","width":867,"height":2600,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-4fa36c51a10caecebe44aab52e708757e44de0e7ff474463fa557a99e09b179e@@","pngUri":"data:image/png;base64,@@file-e7f59bbdf4be055ac3f35c47e4df60f26a9e4e06e5f0466330cef729b1697c48@@"},{"id":"orn-b14","number":"B14","name":"玲珑日窗","category":"圆框","filename":"B14_圆框_玲珑日窗","revision":"44","alt":"B14 玲珑日窗，洋洋映日环·圆框","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-8b1a22a6da150b585a6faa9cc9ed779e626192af9f6fdd456606183b9c4888e8@@","pngUri":"data:image/png;base64,@@file-3156726bda2f6c4a534be00aa1d29a88b98dfb5b0ab921e6a612128997128dd4@@"},{"id":"orn-b15","number":"B15","name":"映日方窗","category":"方框","filename":"B15_方框_映日方窗","revision":"35","alt":"B15 映日方窗，洋洋映日环·方框","width":2600,"height":2600,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-dd0c112ecb9ac88dcb16f9db4d5703c55b1f1996fe6a554cdd49e18fd1cfc199@@","pngUri":"data:image/png;base64,@@file-6ebcfe5df348644e11b9bf5b495ea24309d9fa94eb6be23b6f9514aa74a715eb@@"},{"id":"orn-b16","number":"B16","name":"月照金屏","category":"扇框","filename":"B16_扇框_月照金屏","revision":"35","alt":"B16 月照金屏，洋洋映日环·扇框","width":2600,"height":1150,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-f64439df556436b9315209e3b4aca17a7b197df1531278e44fd7d2e14ed38cc8@@","pngUri":"data:image/png;base64,@@file-8de762eec1e63884873da40569f69df0500ef01d0df56f087c8f39866f9dc3e2@@"},{"id":"orn-b17","number":"B17","name":"金柳垂辉","category":"烟花","filename":"B17_烟花_金柳垂辉","revision":"45","alt":"B17 金柳垂辉，洋洋映日环·烟花","width":2400,"height":1941,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-5db3ef4ac4e1f6ce45cd058ca61d8cdc6e56703074b095693de64229fdb0870d@@","pngUri":"data:image/png;base64,@@file-913fdbe68769681e37be96d423ef882c8ba6d86ad916b8c81bc9cee50eb0d89b@@"},{"id":"orn-b18","number":"B18","name":"日晕流星","category":"烟花","filename":"B18_烟花_日晕流星","revision":"44","alt":"B18 日晕流星，洋洋映日环·烟花","width":2269,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-649dd6478fca89373c80600da258c6396073e85d7fe3247d11093718d4ed59c9@@","pngUri":"data:image/png;base64,@@file-bcea706ce7169c2479f76962ebd77e1615762a1197fdf84579ab898b8ac7da1f@@"},{"id":"orn-b19","number":"B19","name":"双星照夜","category":"烟花","filename":"B19_烟花_双星照夜","revision":"44","alt":"B19 双星照夜，洋洋映日环·烟花","width":2400,"height":2007,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-617ba0ab199f5ceff77b0460a43a1cc5bba9e1b6cc1ab78edc905c1eaa008fdc@@","pngUri":"data:image/png;base64,@@file-6d3ac05d6b810e03121f64801b65d85231a8725a9ff4ce446ad302eb6a900d8a@@"},{"id":"orn-b20","number":"B20","name":"金雨满庭","category":"烟花","filename":"B20_烟花_金雨满庭","revision":"44","alt":"B20 金雨满庭，洋洋映日环·烟花","width":1922,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-4401df5d7ff818048b4483e7bf289e8ee2083bca34845a2b058457bdcc6e0654@@","pngUri":"data:image/png;base64,@@file-19167fb814e51eb5bda6462a16bf214b5d5ad759e99cae1f15d6d63a4036e310@@"}]},{"code":"C","name":"三羊彩墨","items":[{"id":"orn-c01","number":"C01","name":"朱霞流绢","category":"横边","filename":"C01_横边_朱霞流绢","revision":"28","alt":"C01 朱霞流绢，三羊彩墨·横边","width":2400,"height":477,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-83609b54b68563b86bdbfbbd7111184917c15ebff5b83bc3ade2ffeea841dd53@@","pngUri":"data:image/png;base64,@@file-676579993b2573ec3a8655c0355e04080a41169ff812a7dc4ccfb1833d6f411f@@"},{"id":"orn-c02","number":"C02","name":"春晖垂彩","category":"侧边","filename":"C02_侧边_春晖垂彩","revision":"28","alt":"C02 春晖垂彩，三羊彩墨·侧边","width":576,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-46bfbb193f48a8810f9d8ff6815735e19ee7f7f2fd38de05cd1f1fb0858abe4a@@","pngUri":"data:image/png;base64,@@file-c0e421617462dd1b492cfc0ea294f1615210332e8a2df6fc47a6098616accafd@@"},{"id":"orn-c03","number":"C03","name":"杏云含春","category":"角","filename":"C03_角_杏云含春","revision":"28","alt":"C03 杏云含春，三羊彩墨·角","width":2400,"height":2224,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-d9ec8947f1e44566db57459f0cd4849f274b88b4e66468535fbc1f1eb87a2c34@@","pngUri":"data:image/png;base64,@@file-bddc4263ab39111fcb3bfdd0d492730d63a785353bd1cc58a583cb7b5a1b895a@@"},{"id":"orn-c04","number":"C04","name":"旭日回锋","category":"角","filename":"C04_角_旭日回锋","revision":"28","alt":"C04 旭日回锋，三羊彩墨·角","width":2400,"height":2016,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-f31166b9ba1cb3cc20c4daea3d49e10db2fb5824aa59a04e989f9fd0b71207c2@@","pngUri":"data:image/png;base64,@@file-1482d3fc03c43950839990a377bd90d7d7212c8ad3826a8d789895e09230fc27@@"},{"id":"orn-c05","number":"C05","name":"雪毫牵金","category":"长线","filename":"C05_长线_雪毫牵金","revision":"28","alt":"C05 雪毫牵金，三羊彩墨·长线","width":2400,"height":207,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-2a822bdae1f4278ae3a7252682c3de64dccb2afca6cf228a73291763c17ae81d@@","pngUri":"data:image/png;base64,@@file-e85104b4c9b708abfdd53067915db48f2f0b2dd8df3229531b48127b3f1e9938@@"},{"id":"orn-c06","number":"C06","name":"一抹丹霞","category":"短线","filename":"C06_短线_一抹丹霞","revision":"28","alt":"C06 一抹丹霞，三羊彩墨·短线","width":2400,"height":514,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-fe0a83710c0d395817e47fcfdafa7e22734f07a1d578ed36d0b463ccdcd20db6@@","pngUri":"data:image/png;base64,@@file-c93935c379a5dae7dbf9cbef6db13915860dd1b43cea37bab6b60c0393a5d3f4@@"},{"id":"orn-c07","number":"C07","name":"昊岳舒云","category":"面","filename":"C07_面_昊岳舒云","revision":"28","alt":"C07 昊岳舒云，三羊彩墨·面","width":2400,"height":1338,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-d814eaec0275eab03c272ba6803d1be04cac19bca981c69ae3d86294fc402e12@@","pngUri":"data:image/png;base64,@@file-a59e2680b57fadbfff269b10405e5ad3cc1dbdf715a1a0b7217a3fdcb5405c82@@"},{"id":"orn-c08","number":"C08","name":"旭阳踏风","category":"面","filename":"C08_面_旭阳踏风","revision":"28","alt":"C08 旭阳踏风，三羊彩墨·面","width":2400,"height":1568,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-247a45c2a6df5c1218cee2b18bc47ee69fdb354f136c69ee96948e9940ca7dba@@","pngUri":"data:image/png;base64,@@file-e09e7f0da62ecf390e375db5438e492fe0a4a6ff0f16417d6f78fd4f5488e749@@"},{"id":"orn-c09","number":"C09","name":"三色春英","category":"点","filename":"C09_点_三色春英","revision":"28","alt":"C09 三色春英，三羊彩墨·点","width":2400,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-c5c5d6104bb2d28589551390894420dcf379078e59acf276f839d2ab16197afc@@","pngUri":"data:image/png;base64,@@file-022a5bb6d77a510959e2ab234390a0cd9423c6075ba7a86fe36825868cc06edc@@"},{"id":"orn-c10","number":"C10","name":"杏雨洒金","category":"点","filename":"C10_点_杏雨洒金","revision":"28","alt":"C10 杏雨洒金，三羊彩墨·点","width":2400,"height":1633,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-5cbca98837530b79a98a19920838faf23223bf644cb6162e85244fc04094e229@@","pngUri":"data:image/png;base64,@@file-6e1b3147e3747a2dec866a29dfac740a1fb1fb90b664da426b5319fb1281356d@@"},{"id":"orn-c11","number":"C11","name":"云霞捧春","category":"弧框","filename":"C11_弧框_云霞捧春","revision":"34","alt":"C11 云霞捧春，三羊彩墨·弧框","width":3200,"height":1120,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-f49b2717ea48edd66ea47d31b0db2d4b8dbc13e16e6ca3d8bc21fe76fc53a699@@","pngUri":"data:image/png;base64,@@file-a74fb09a2a997f14252c31aab4e93677c1695bbfbc306d7db6d11c0fd949af8e@@"},{"id":"orn-c12","number":"C12","name":"流霞绫带","category":"横框","filename":"C12_横框_流霞绫带","revision":"35","alt":"C12 流霞绫带，三羊彩墨·横框","width":2600,"height":650,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-a6cb1e76ece107272742de9b59513823507fa2180d1db3aea81395ed237c2803@@","pngUri":"data:image/png;base64,@@file-b26207851c21aa10d821d28c005a3e0a1f4581b16f1b72d5b66f13db387d51fb@@"},{"id":"orn-c13","number":"C13","name":"春晖长卷","category":"竖框","filename":"C13_竖框_春晖长卷","revision":"35","alt":"C13 春晖长卷，三羊彩墨·竖框","width":867,"height":2600,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-2c110da5f8d5e10356616c0a43db60d9e7d9916e7c8b31339378b7c16f6d2ab5@@","pngUri":"data:image/png;base64,@@file-6905e30c18ee63dc74ae604ef7feb4233db7eff4dddc2d7357df60a7e6130580@@"},{"id":"orn-c14","number":"C14","name":"三彩凌云","category":"圆框","filename":"C14_圆框_三彩凌云","revision":"35","alt":"C14 三彩凌云，三羊彩墨·圆框","width":2600,"height":2600,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-7d8c727fe8f1c57ee4df7574dec1041b5ec05ceaf04438fce30c8c00df2a3d07@@","pngUri":"data:image/png;base64,@@file-aa388d80a8f8929d7335c6a7e1ebf3007f2139119386598a65bb626915b9561e@@"},{"id":"orn-c15","number":"C15","name":"锦云四合","category":"方框","filename":"C15_方框_锦云四合","revision":"35","alt":"C15 锦云四合，三羊彩墨·方框","width":2600,"height":2600,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-0357f34078edc4c50cc69a3a25de3cbdb42363b05b583bce42653f3004d518cf@@","pngUri":"data:image/png;base64,@@file-861d3a5081d90f90241513ae0a1bf3d02b4e0cc941434130ac922e33c0c78b83@@"},{"id":"orn-c16","number":"C16","name":"霞开折扇","category":"扇框","filename":"C16_扇框_霞开折扇","revision":"35","alt":"C16 霞开折扇，三羊彩墨·扇框","width":2600,"height":1150,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-d55a055da180a8027cf99cb428fab7ff96751eff1c094c22eca7f2035a8e28b4@@","pngUri":"data:image/png;base64,@@file-57ae8ac3814e873ed6e539fe2afa0d0918424e4cd820d23b1e3cdd7893b8b70b@@"},{"id":"orn-c17","number":"C17","name":"杏雪初绽","category":"烟花","filename":"C17_烟花_杏雪初绽","revision":"44","alt":"C17 杏雪初绽，三羊彩墨·烟花","width":2400,"height":2271,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-6f3ee2d594a3988e69136fd9167429274752d8d277fae9fd93b15c61bd41209d@@","pngUri":"data:image/png;base64,@@file-a8c499cd31f625ff90ad5faa5442ed616541ed8b7945d4e3a05a55ae98c3604f@@"},{"id":"orn-c18","number":"C18","name":"朱霞锦菊","category":"烟花","filename":"C18_烟花_朱霞锦菊","revision":"44","alt":"C18 朱霞锦菊，三羊彩墨·烟花","width":2383,"height":2400,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-27e7f1e517b6ace2548d99424b930234cfe8fbca72dccc0a15927c4899e2bca2@@","pngUri":"data:image/png;base64,@@file-16610f215e7ea2d4662d4cbbae09b45946222f919f9f11f54b523061d3038a98@@"},{"id":"orn-c19","number":"C19","name":"三彩星河","category":"烟花","filename":"C19_烟花_三彩星河","revision":"44","alt":"C19 三彩星河，三羊彩墨·烟花","width":2400,"height":2037,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-6afa6d37c817921bd80e21ff525a6999d8e6f150c89bbb94e71fdea2f9fc2cd3@@","pngUri":"data:image/png;base64,@@file-1c350cfeb6cea86c893d44e56bbb34bf18b144700d5493e3112e973daf08d479@@"},{"id":"orn-c20","number":"C20","name":"春晖飞羽","category":"烟花","filename":"C20_烟花_春晖飞羽","revision":"44","alt":"C20 春晖飞羽，三羊彩墨·烟花","width":2400,"height":2104,"format":"SVG","uri":"data:image/svg+xml;base64,@@file-7440c2f5d62fdfc7bc20a2d1073e68c54b81626c4dff8319f2eeb981a71f7781@@","pngUri":"data:image/png;base64,@@file-e04939f8d7d803886f1524a3d6ac3ab5184bd0903a4fab1c4f156f07fca6f44b@@"}]}],"originalRevision":"28","revisions":{"A11":"34","B11":"34","C11":"34","A12":"35","A13":"35","A14":"35","A15":"35","A16":"35","B12":"35","B13":"35","B14":"44","B15":"35","B16":"35","C12":"35","C13":"35","C14":"35","C15":"35","C16":"35","A17":"44","A18":"44","A19":"44","A20":"44","B17":"45","B18":"44","B19":"44","B20":"44","C17":"44","C18":"44","C19":"44","C20":"44","B07":"44"},"number":"17","width":1830,"height":2804,"format":"PNG","uri":"data:image/png;base64,@@file-4c6f664042462a93dd7b119a3bd7d60e87120bb27f5aae8c8208970abd57eaef@@"}]}]}</script>
+<script>
+'use strict';
+const $=selector=>document.querySelector(selector);
+const data=JSON.parse($('#catalogue').textContent);
+const entries=[data.poster,data.cover,...data.sections.flatMap(s=>s.items)];
+const all=entries.flatMap(a=>[a,...(a.series||[]).flatMap(set=>set.items)]);
+const assets=all.flatMap(a=>[a,...(a.variants||[])]),byId=new Map(assets.map(a=>[a.id,a]));
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icons={edit:'M4 20l4.5-1 11-11a2.5 2.5 0 0 0-3.5-3.5l-11 11L4 20zm10-13 3.5 3.5M13 20h7',down:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',expand:'M14 4h6v6M4 14v6h6M20 4l-7 7M4 20l7-7',list:'M8 5h13M8 12h13M8 19h13M3 5h.4M3 12h.4M3 19h.4',right:'m9 5 7 7-7 7',left:'m15 5-7 7 7 7',close:'m5 5 14 14M19 5 5 19',up:'M12 21V3m-7 7 7-7 7 7'};
+const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[k]+'"/></svg>';
+const img=a=>'<img data-art="'+a.id+'" alt="'+esc(a.alt)+'">';
+const links=a=>'<a class="download" data-save="'+a.id+'">'+icon('down')+'下载 '+a.format+'</a>'+(a.format==='SVG'?(a.pngUri?'<a class="download" data-save="'+a.id+'" data-format="PNG">'+icon('down')+'下载 PNG</a>':'<button class="download" data-png="'+a.id+'">'+icon('down')+'下载 PNG'+(a.pngScale?' · '+a.pngScale+'×':'')+'</button>'):'');
+const dims=a=>a.width+' × '+a.height+' px';
+const tones=[['red','朱红'],['ink','墨黑'],['ivory','纸白'],['grid','透明格']];
+const palette=(p='red',name='')=>'<div class="tones" role="group" aria-label="'+esc(name)+'预览底色"><span>预览底色</span>'+tones.map(([k,t])=>'<button class="swatch" aria-label="'+t+'" title="'+t+'" data-paper="'+k+'" aria-pressed="'+(k===p)+'"></button>').join('')+'</div>';
+const urls=new Map(),details=new Map(),ornamentBytes=new Map();
+function decodeBytes(base64){
+ const raw=atob(base64),bytes=new Uint8Array(raw.length);
+ for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+ return bytes;
+}
+for(const a of assets){
+ if(a.pngUri){
+  const binary=atob(a.pngUri.split(',')[1]);
+  urls.set(a.id+'.png',URL.createObjectURL(new Blob([Uint8Array.from(binary,c=>c.charCodeAt(0))],{type:'image/png'})));
+  a.pngUri=true;
+ }
+ const bytes=decodeBytes(a.uri.split(',')[1]);
+ if(a.id.startsWith("orn-"))ornamentBytes.set(a.id,bytes);
+ const type=a.uri.slice(5,a.uri.indexOf(';'));
+ urls.set(a.id,URL.createObjectURL(new Blob([bytes],{type})));
+ if(a.detailOpacity){
+  const doc=new DOMParser().parseFromString(new TextDecoder().decode(bytes),'image/svg+xml');
+  doc.documentElement.querySelector(':scope > g').setAttribute('opacity',a.detailOpacity);
+  details.set(a.id,URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(doc)],{type})));
+ }
+ delete a.uri;
+}
+const pinMotion=matchMedia('(any-hover:hover) and (prefers-reduced-motion:no-preference)');
+function interactivePin(mount){
+ const face=mount.querySelector('.pin');
+ let x=0,y=0,lift=0,tx=0,ty=0,target=0,frame=0,last=0;
+ function animate(now){
+  frame=0;
+  if(!mount.isConnected)return;
+  if(!pinMotion.matches || mount.closest('.actual,dialog:not([open])')){
+   x=y=lift=tx=ty=target=0;
+   face.removeAttribute('style');
+   return;
+  }
+  const dt=last?Math.min(50,now-last):16;
+  const ease=1-Math.exp(-dt/(target?66:90));
+  x+=(tx-x)*ease;y+=(ty-y)*ease;lift+=(target-lift)*ease;
+  if(Math.max(Math.abs(x-tx),Math.abs(y-ty),Math.abs(lift-target))<.002){
+   x=tx;y=ty;lift=target;last=0;
+  }else{last=now;frame=requestAnimationFrame(animate)}
+  face.style.setProperty('--x',x.toFixed(4));
+  face.style.setProperty('--y',y.toFixed(4));
+  face.style.setProperty('--lift',lift.toFixed(4));
+ }
+ function move(e){
+  if(!pinMotion.matches||e.pointerType==='touch'||mount.closest('.actual'))return;
+  // Measure the stationary mount so that tilting never shifts the hit target.
+  const box=mount.getBoundingClientRect();
+  const u=2*(e.clientX-box.left)/box.width-1,v=2*(e.clientY-box.top)/box.height-1;
+  const length=Math.max(1,Math.hypot(u,v));
+  tx=u/length;ty=v/length;target=1;
+  if(!frame)frame=requestAnimationFrame(animate);
+ }
+ function reset(){
+  tx=ty=target=0;
+  if(!frame)frame=requestAnimationFrame(animate);
+ }
+ mount.onpointerenter=mount.onpointermove=move;
+ mount.onpointerleave=mount.onpointercancel=mount.onpointerdown=reset;
+}
+function wire(el){
+ el.querySelectorAll('.pinMount').forEach(interactivePin);
+ el.querySelectorAll('[data-art]').forEach(im=>{
+  const id=im.dataset.art,detail=details.has(id)&&im.closest('.detail,.entries');
+  im.classList.toggle('texture',details.has(id));
+  const renderPng=['lantern','lights'].includes(byId.get(id)?.kind)&&urls.has(id+'.png');
+  im.src=(detail?details:urls).get(renderPng?id+'.png':id);
+ });
+ el.querySelectorAll('[data-save]').forEach(link=>{
+  const a=byId.get(link.dataset.save),png=link.dataset.format==='PNG';
+  link.href=urls.get(a.id+(png?'.png':''));
+  link.download=(a.filename||[a.name,a.variant||a.slogan].filter(Boolean).join('_'))+'.'+(png?'png':a.format.toLowerCase());
+ });
+}
+async function savePng(btn){
+ const a=byId.get(btn.dataset.png),old=btn.innerHTML;
+ btn.disabled=true;btn.textContent='正在生成…';
+ try{
+  const image=new Image();image.src=urls.get(a.id);await image.decode();
+  const c=document.createElement('canvas');c.width=a.width*(a.pngScale||1);c.height=a.height*(a.pngScale||1);
+  c.getContext('2d').drawImage(image,0,0,c.width,c.height);
+  const blob=await new Promise(resolve=>c.toBlob(resolve,'image/png'));
+  if(!blob)throw Error('PNG');
+  const link=document.createElement('a');link.href=URL.createObjectURL(blob);
+  link.download=(a.filename||[a.name,a.variant].filter(Boolean).join('_'))+'.png';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),10000);
+  btn.innerHTML=old;
+ }catch{btn.textContent='重试下载 PNG'}finally{btn.disabled=false}
+}
+function pattern(a){
+ const pct=Math.round(100*a.opacity)+'%';
+ return '<article class="pattern" id="art-'+a.id+'"><div><button class="art detail" data-paper="red" data-view="'+a.id+'" aria-label="查看'+esc(a.name)+'全图">'+img(a)+'<span class="artLabel">'+icon('expand')+'</span></button>'+
+ '<div class="modes"><button data-mode="detail" aria-pressed="true">纹样特写</button><button data-mode="original" aria-pressed="false">实际暗纹 · '+pct+'</button></div></div>'+
+ '<div><div class="label"><i>'+a.number+'</i>'+esc(a.category)+'</div><h3>'+esc(a.name)+'</h3><p class="story">'+esc(a.description)+'</p>'+
+ '<p class="role">'+esc(a.color)+' · 不透明度 '+pct+'　｜　特写已加深，下载保留原色。</p>'+palette('red',a.name)+
+ '<div class="meta"><span>'+dims(a)+'</span><div class="actions">'+links(a)+'</div></div></div></article>';
+}
+function card(a){
+ return '<article class="card" id="art-'+a.id+'">'+
+ '<button class="art" data-paper="red" data-view="'+a.id+'" aria-label="放大查看'+a.number+' '+esc(a.name)+'">'+img(a)+expansion+'</button>'+
+ '<div class="label"><i>'+a.number+'</i>'+esc(a.category)+'</div>'+
+ '<div class="cardTitle"><h3>'+esc(a.name)+'</h3>'+(a.slogan?'<p class="verse">'+esc(a.slogan)+'</p>':'')+'</div>'+
+ '<p class="story">'+esc(a.description)+'</p><div class="meta"><span>'+dims(a)+'</span>'+links(a)+'</div></article>';
+}
+const chosen=new Map();
+const groupOf=a=>all.find(row=>row.id===a.id||row.variants?.some(x=>x.id===a.id));
+const current=a=>byId.get(chosen.get(a.id))||a;
+const displayed=a=>[a.name,a.variant||a.slogan].filter(Boolean).join(' · ');
+const control=(row,id)=>row.variants?'<div class="modes versionTabs">'+[row,...row.variants].map(v=>'<button data-version="'+v.id+'" aria-pressed="'+(v.id===id)+'">'+esc(v.variant)+'</button>').join('')+'</div>':'';
+const expansion='<span class="artLabel">'+icon('expand')+'</span>';
+function about(row,v){
+ return '<div class="copy"><div><div class="label"><i>'+row.number+'</i>'+esc(row.category)+'</div><h3>'+esc(row.name)+'</h3><p class="story">'+esc(row.description)+'</p></div>'+
+ control(row,v.id)+(['ring','lights','lantern'].includes(row.kind)?palette('red',row.name):'')+
+ '<div class="meta"><span>'+dims(v)+'</span><div class="actions">'+links(v)+'</div></div></div>';
+}
+function feature(row,tone='red'){
+ if(row.detailOpacity)return pattern(row);
+ const v=current(row);
+ if(row.kind==='backdrop')return backdrop(row,'');
+ const content='<button class="art" data-paper="'+tone+'" data-view="'+v.id+'" aria-label="放大查看'+esc(displayed(v))+'">'+img(v)+expansion+'</button>';
+ return '<article class="feature '+row.kind+'" id="art-'+row.id+'">'+content+about(row,v)+'</article>';
+}
+const scenes=[
+ {id:'base',label:'朱红暖阳背景图',ids:['backdrop']},
+ {id:'paper',label:'叠加福羊卷角纹',ids:['backdrop','fuyang']},
+ {id:'lights',label:'叠加暗纹与万家灯火',ids:['backdrop','fuyang','lights']}
+];
+function layers(mode){
+ return scenes.find(s=>s.id===mode).ids.map(id=>img(byId.get(id))).join('');
+}
+function overlayLink(mode){
+ if(mode==='lights')return '<a class="download" data-save="lights" data-format="PNG">'+icon('down')+'下载透明灯景 PNG</a>';
+ if(mode==='paper')return '<button class="download" data-png="fuyang">'+icon('down')+'下载透明暗纹 PNG</button>';
+ return '';
+}
+function backdrop(a,note){
+ document.documentElement.style.setProperty('--sheet-ratio',a.width+'/'+a.height);
+ const figures=scenes.map(({id,label})=>'<figure><button data-view="'+a.id+'" data-scene="'+id+'" class="sheet art" aria-label="放大查看'+label+'">'+layers(id)+expansion+'</button><figcaption>'+label+overlayLink(id)+'</figcaption></figure>');
+ const heading='<div class="sectHead"><div><h2><span class="label"><i>'+a.number+'</i>'+esc(a.category)+'</span>'+esc(a.name)+'</h2><p class="intro">'+esc(a.description)+esc(note)+'</p></div></div>';
+ const footer='<div class="copy"><div class="meta"><span>'+dims(a)+'</span><div class="actions">'+links(a)+'</div></div></div>';
+ return '<article class="feature backdrop" id="art-'+a.id+'">'+heading+'<div class="sheetSet">'+figures.join('')+'</div>'+footer+'</article>';
+}
+function ornament(a){
+ const style=a.category==='横框'?'wide flat':a.category==='扇框'?'wide fan':a.category==='竖框'?'tall solo':a.category==='弧框'?'wide curved':['横边','长线','短线'].includes(a.category)?'wide':a.category==='侧边'?'tall':'';
+ const files=['SVG','PNG'].map(ext=>'<a data-save="'+a.id+'" data-format="'+ext+'" aria-label="下载 '+esc(a.number+' '+a.name)+' '+ext+'" title="下载 '+ext+'">'+ext+'</a>').join('');
+ return '<figure class="orn '+style+'" id="art-'+a.id+'">'+
+   '<button class="art" data-paper="red" data-view="'+a.id+'" aria-label="放大查看'+esc(a.alt)+'">'+img(a)+'</button>'+
+   '<figcaption><i>'+esc(a.number)+'</i>'+esc(a.name)+'<span class="ornLinks">'+files+'</span></figcaption></figure>';
+}
+function ornamentSet(series){
+ const rank={'横边':0,'长线':1,'短线':2,'弧框':2.5,'侧边':3,'角':4,'面':5,'点':6};
+ const frames=series.items.filter(o=>o.category.endsWith('框'));
+ const fireworks=series.items.filter(o=>o.category==='烟花');
+ const parts=series.items.filter(o=>!o.category.endsWith('框')&&o.category!=='烟花').sort((a,b)=>rank[a.category]-rank[b.category]);
+ return '<section class="ornSet" id="series-'+esc(series.code)+'"><header><h3><i>'+esc(series.code)+'</i>'+esc(series.name)+'</h3>'+palette('red',series.name+'小纹饰')+'</header><div class="ornGrid">'+parts.map(ornament).join('')+'</div><div class="ornGrid frameGrid">'+frames.map(ornament).join('')+'</div><div class="ornGrid fireGrid">'+fireworks.map(ornament).join('')+'</div></section>';
+}
+function ornaments(s){
+ const a=s.items[0];
+ return '<section class="collection" id="art-'+a.id+'"><div class="ornHead"><div><div class="label"><i>'+a.number+'</i>'+esc(a.category)+'</div><h2>'+esc(a.name)+'</h2><p class="intro">'+esc(s.note)+'</p></div>'+
+   '<div class="actions"><button class="action" type="button" id="openStudio" aria-haspopup="dialog" aria-controls="studio">'+icon('edit')+'打开编辑器</button><button class="action overview" data-view="'+a.id+'">'+icon('expand')+'查看总览</button><a class="download" data-save="'+a.id+'">'+icon('down')+'下载总览 PNG</a></div></div>'+
+   '<nav class="ornNav" aria-label="跳转至纹饰系列">'+a.series.map(v=>'<a href="#series-'+esc(v.code)+'">'+esc(v.code+' '+v.name)+'</a>').join('')+'</nav>'+
+   '<div class="ornSets">'+a.series.map(ornamentSet).join('')+'</div></section>';
+}
+const badgeSurface=a=>'<span class="pinMount" style="--original:'+a.width+'px"><span class="pin">'+img(a)+'<span class="pinGloss"></span></span></span>';
+function badgeChapter(s){
+ const figures=s.items.map(a=>'<figure id="art-'+a.id+'">'+
+  '<button class="art" data-view="'+a.id+'" data-paper="ivory" aria-label="放大查看'+esc(a.name)+'徽章">'+badgeSurface(a)+expansion+'</button>'+
+  '<figcaption><h3>'+esc(a.name)+'</h3><a class="download" data-save="'+a.id+'" aria-label="下载'+esc(a.name)+'徽章透明圆面 PNG">'+icon('down')+'下载 PNG</a></figcaption></figure>').join('');
+ return '<section class="collection" id="group-'+s.id+'" aria-labelledby="badge-title">'+
+  '<div class="badgeHead"><div><h2 id="badge-title">'+esc(s.title)+'<span lang="en">Badge</span></h2>'+
+  '<p class="intro">'+esc(s.note)+'</p></div>'+
+  '<button type="button" id="badgeZip" class="action">'+icon('down')+'下载印刷包 ZIP</button></div>'+
+  '<div class="badgeGrid">'+figures+'</div></section>';
+}
+function chapter(s){
+ if(s.layout==='badges')return badgeChapter(s);
+ if(s.layout==='ground')return '<section class="collection" id="group-'+s.id+'"><div class="groundList">'+s.items.map(a=>backdrop(a,s.note)).join('')+'</div></section>';
+ if(s.layout==='ornaments')return ornaments(s);
+ const layout=s.layout||'';
+ const grid=layout?layout+'List':'grid';
+ const pick=['ground','pattern'].includes(layout)?'':palette('red',s.title);
+ return '<section class="collection" id="group-'+s.id+'"><div class="sectHead"><div><h2>'+esc(s.title)+'</h2><p class="intro">'+esc(s.note)+'</p></div>'+pick+'</div><div class="'+grid+'">'+s.items.map(a=>layout?feature(a):card(a)).join('')+'</div></section>';
+}
+function selectVersion(id){
+ const v=byId.get(id),row=groupOf(v),old=$('#art-'+row.id);
+ chosen.set(row.id,id);
+ old.outerHTML=feature(row,old.querySelector('.art').dataset.paper);
+ const next=$('#art-'+row.id);wire(next);
+ if(row.kind==='lantern')setTone(next,next.querySelector('.art').dataset.paper);
+ if(viewer.open)show(all.indexOf(row));
+ const tab=(viewer.open?viewer:next).querySelector('[data-version="'+id+'"]');
+ if(tab)tab.focus({preventScroll:true});
+}
+
+const {poster,cover}=data;
+const [rightVerse,leftVerse]=data.theme.split('，');
+function couplet(text){
+ const trim='<img data-art="orn-b02" alt="">';
+ return '<div class="couplet" aria-hidden="true">'+trim+'<b>'+esc(text)+'</b>'+trim+'</div>';
+}
+$('#gallery').innerHTML=`
+<div class="front" id="top"><img class="frontGrain" data-art="fuyang" alt="" aria-hidden="true"><div class="wrap">
+<header class="mast">
+ <div class="brand"><span class="year">${esc(data.year)}</span>${esc(data.title)}</div>
+ <div class="event"><img data-art="event" width="${byId.get('event').width}" height="${byId.get('event').height}" alt="${esc(data.event)} · ${esc(data.english)}" fetchpriority="high"></div>
+ <button class="index" aria-haspopup="dialog">${icon('list')}图集目录</button>
+</header>
+</div>
+<figure class="frontPlate" id="art-${poster.id}">
+ <div class="mounted">
+  <img class="mountRing" data-art="yangyang" alt="" aria-hidden="true">
+  ${couplet(leftVerse)}
+  <button class="posterArt" data-view="${poster.id}" aria-label="查看完整主视觉海报" title="查看完整主视觉海报"><img data-art="${poster.id}" width="${poster.width}" height="${poster.height}" alt="${esc(poster.alt)}" fetchpriority="high"></button>
+  ${couplet(rightVerse)}
+ </div>
+ <figcaption><span>${esc(poster.caption)}</span><a class="download" data-save="${poster.id}" aria-label="下载主视觉海报原图 PNG">${icon('down')}下载原图 PNG</a></figcaption>
+</figure>
+</div>
+<div class="cover"><div class="wrap">
+<section class="hero" id="art-${cover.id}">
+ <div class="lead">
+  <div class="label"><i>${cover.number}</i>${esc(cover.category)}</div>
+  <div class="title"><h1>${esc(cover.name)}</h1><span class="seal">${esc(data.cycle)}</span></div>
+  <div class="theme">${esc(data.theme)}</div><p class="description">${esc(cover.description)}</p>
+  <div class="actions"><button class="action" data-view="${cover.id}">${icon('expand')}查看大图</button>${links(cover)}</div>
+ </div>
+ <div class="coverPreview">
+  <button class="coverArt" data-paper="red" aria-label="放大查看${esc(cover.name)}" data-view="${cover.id}">${img(cover)}</button>
+  ${palette('red',cover.name)}
+ </div>
+</section></div></div>
+<div class="wrap">
+${data.sections.map(chapter).join('')}
+<footer class="foot"><span>${esc(data.year)} · ${esc(data.event)}　${esc(data.title)}　V${esc(data.version)}</span><a class="inline" href="#top">回到卷首 ${icon('up')}</a></footer>
+</div>`;
+const dir=$('#directory'),viewer=$('#viewer');
+const button=(k,text)=>'<button class="icon" data-cmd="'+k+'" title="'+text+'" aria-label="'+text+'">'+icon(k)+'</button>';
+const badges=data.sections.find(s=>s.layout==='badges');
+function directoryItem(a){
+ if(a.kind==='badge'){
+  if(a!==badges.items[0])return '';
+  return '<li><a href="#group-badges"><i>周边</i><span class="badgeThumb" aria-hidden="true">'+badges.items.map(img).join('')+'</span><div><strong>'+esc(badges.title)+' Badge</strong><small>四款圆面 · 印刷包</small></div>'+icon('right')+'</a></li>';
+ }
+ return '<li><a href="#art-'+a.id+'"><i>'+a.number+'</i>'+img(a)+'<div><strong>'+esc(a.name)+'</strong><small>'+esc(a.slogan||a.category)+'</small></div>'+icon('right')+'</a></li>';
+}
+dir.innerHTML='<div class="viewerTop"><h2>图集目录</h2>'+button('close','关闭目录')+'</div><ul class="entries">'+entries.map(directoryItem).join('')+'</ul>';
+wire($('#gallery'));wire(dir);
+// 仅在首次下载时解码原包，不把压缩包加入大图浏览序列。
+$('#badgeZip').onclick=()=>{
+ const pack=badges.printPackage;
+ if(!pack.url){
+  pack.url=URL.createObjectURL(new Blob([decodeBytes(pack.base64)],{type:'application/zip'}));
+  delete pack.base64;
+ }
+ const link=document.createElement('a');
+ link.href=pack.url;link.download=pack.filename;link.click();
+};
+// The iframe is created once, on demand. Closing the dialog keeps its
+// canvas, local reference image and undo stack alive until the tab closes.
+const studio=$('#studio'),frame=studio.querySelector('iframe');
+$('#openStudio').onclick=()=>{
+ if(!frame.hasAttribute('srcdoc')){
+  const decoder=new TextDecoder();
+  const rows=byId.get('ornaments').series.flatMap(series=>series.items.map(a=>{
+   const raw=decoder.decode(ornamentBytes.get(a.id));
+   const box=raw.match(/viewBox="([^"]+)"/)[1].trim().split(/\s+/).map(Number);
+   const body=raw.replace(/^.*?<svg[^>]+>/s,'').replace(/<title>.*?<\/title>/g,'').replace(/<\/svg>\s*$/,'');
+   return {id:a.number,name:a.name,kind:a.category,dir:series.code+'_'+series.name,box,body};
+  }));
+  const template=JSON.parse($('#studioSource').textContent);
+  frame.srcdoc=template.replace('__ORNAMENTS__',()=>JSON.stringify(rows).replace(/<\//g,'<\\/'));
+  ornamentBytes.clear();
+ }
+ studio.showModal();
+ frame.focus();
+};
+window.addEventListener('message',e=>{
+ if(e.source===frame.contentWindow&&e.data==='ornaments:back'&&studio.open)studio.close();
+});
+studio.onclose=()=>$('#openStudio').focus({preventScroll:true});
+const jump=document.createElement('button');
+jump.id='jump';jump.hidden=true;jump.setAttribute('aria-label','图集目录');jump.setAttribute('aria-haspopup','dialog');
+jump.innerHTML=icon('list')+'<span>目录</span>';jump.onclick=()=>dir.showModal();
+document.body.append(jump);
+new IntersectionObserver(([entry])=>{jump.hidden=entry.isIntersecting}).observe($('.mast'));
+$('.index').onclick=()=>dir.showModal();
+dir.querySelectorAll('a').forEach(a=>a.onclick=()=>dir.close());
+function setTone(scope,tone){
+ scope.querySelectorAll('.swatch').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.paper===tone)));
+ scope.querySelectorAll('.art,.coverArt,#stage').forEach(box=>box.dataset.paper=tone)
+}
+// 主页上的预览是底色来源。切换大图时，读取当前作品所在分组的选择。
+function toneScope(el){
+ return el.closest('.hero,.pattern,.ring,.lantern,.lights,.ornSet,.collection');
+}
+let active=0;
+function show(index,mode='base'){
+ active=(index+all.length)%all.length;
+ const row=all[active],a=current(row);
+ const back=row.kind==='poster'?'ink':row.kind==='overview'?'ivory':$('#art-'+row.id).querySelector('.art,.coverArt').dataset.paper||'red';
+ const composite=mode!=='base';
+ const paper=['backdrop','overview','poster'].includes(row.kind);
+ const title=mode==='lights'?a.name+' · 福羊卷角纹 · 万家灯火':mode==='paper'?a.name+'与福羊卷角纹':row.kind==='overview'?'小纹饰集 · 总览':row.variants?row.name:displayed(a);
+ const header='<div class="viewerTop"><div class="inline">'+button('left','上一件')+button('right','下一件')+'</div><h2 id="viewname" aria-live="polite">'+row.number+'　'+esc(title)+'</h2>'+button('close','关闭大图')+'</div>';
+ const controls=control(row,a.id).replace('versionTabs','versionTabs previewTools');
+ const isBadge=row.kind==='badge';
+ const image=composite?'<div class="sheet">'+layers(mode)+'</div>':isBadge?badgeSurface(a):img(a);
+ const stageHtml='<div id="stage" class="'+(composite?'composite':isBadge?'badgeStage':'')+'" data-paper="'+back+'">'+image+'</div>';
+ const tools=composite?'<span class="hint">组合预览 · 可在图集内分别下载原件</span><button class="inline" data-cmd="source">查看'+esc(a.name)+'</button>'+overlayLink(mode):(paper?'':palette(back,row.name))+'<span class="meta">'+dims(a)+'　'+a.format+'　/　'+esc(a.revision)+'</span><button class="inline" id="zoom">'+icon('expand')+'原始大小</button>'+links(a);
+ viewer.innerHTML=header+controls+stageHtml+'<div class="tools">'+tools+'</div>';
+ wire(viewer);
+ const zoom=$('#zoom'),stage=$('#stage');
+ if(zoom){
+  zoom.onclick=()=>{
+   const big=stage.classList.toggle('actual');
+   zoom.innerHTML=icon('expand')+(big?'适应窗口':'原始大小');
+   stage.scrollLeft=(stage.scrollWidth-stage.clientWidth)/2;stage.scrollTop=(stage.scrollHeight-stage.clientHeight)/2;
+  };
+  stage.querySelector(isBadge?'.pinMount':'img').onclick=zoom.onclick;
+ }
+ if(!viewer.open)viewer.showModal();
+ viewer.querySelector('[data-cmd="close"]').focus({preventScroll:true});
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(e.target===viewer||e.target===dir){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}
+ if(!b)return;
+ if(b.dataset.png)savePng(b);
+ if(b.dataset.version){selectVersion(b.dataset.version);return}
+ if(b.dataset.cmd==='source')show(active);
+ if(b.dataset.mode){
+  const scope=b.closest('.pattern'),tile=scope.querySelector('.art'),detail=b.dataset.mode==='detail';
+  tile.classList.toggle('detail',detail);
+  tile.querySelector('img').src=(detail?details:urls).get(tile.dataset.view);
+  scope.querySelectorAll('[data-mode]').forEach(control=>control.setAttribute('aria-pressed',control===b));
+ }
+ if(b.dataset.view){show(all.indexOf(groupOf(byId.get(b.dataset.view))),b.dataset.scene||'base')}
+ if(b.classList.contains('swatch')){
+   const inViewer=viewer.contains(b);
+   const scope=toneScope(inViewer?$('#art-'+all[active].id):b);
+   setTone(scope,b.dataset.paper);
+   if(inViewer)setTone(viewer,b.dataset.paper)
+ }
+ if(b.dataset.cmd==='close')b.closest('dialog').close();
+ if(b.dataset.cmd==='right')show(active+1);
+ if(b.dataset.cmd==='left')show(active-1);
+});
+viewer.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(active+(e.key==='ArrowRight'?1:-1))}};
+</script>
+</body>
+</html>
