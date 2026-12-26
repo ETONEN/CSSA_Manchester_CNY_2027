@@ -5,7 +5,7 @@
   "year": "2027",
   "cycle": "丁未",
   "theme": "吉羊载禧，四海凝春",
-  "version": "1.33.1",
+  "version": "1.33.2",
   "pages": [
     {
       "name": "poster",
@@ -55,18 +55,20 @@
   ],
   "downloads": {
     "offline": {
-      "name": "CSSA-Manchester-2027-Atlas-v1.33.1.zip",
-      "size": 122588382,
-      "sha256": "481daae9ccabc9bb6369e899b948de0ec69c8eb897f79445fb1266fcef46241b",
-      "tag": "atlas-v1.33.1",
-      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.33.1/CSSA-Manchester-2027-Atlas-v1.33.1.zip"
+      "name": "CSSA-Manchester-2027-Atlas-v1.33.2.zip",
+      "size": 122588107,
+      "sha256": "913d70ac6debe9c896f43a1f500a1f389c1623c56e532ae40ac00894e62ac841",
+      "tag": "atlas-v1.33.2",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.33.2/CSSA-Manchester-2027-Atlas-v1.33.2.zip"
     },
     "badgeAssets": {
       "name": "CSSA-Manchester-2027-Badge-Assets.zip",
-      "size": 38710147,
-      "sha256": "512767fc41d6a8be182229f7138ff122ee5dded9db85912769aa2c1444d4df7a",
-      "tag": "atlas-v1.33",
-      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.33/CSSA-Manchester-2027-Badge-Assets.zip"
+      "size": 38709443,
+      "sha256": "fe6960fa1ff659acccac75786c4dd4107549dafc10da749bb57a88112211fc9d",
+      "tag": "atlas-v1.33.2",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.33.2/CSSA-Manchester-2027-Badge-Assets.zip",
+      "filename": "2027曼城春晚Badge_素材包.zip",
+      "local": "downloads/badge-fe6960fa1ff659ac.zip"
     },
     "ornaments": {
       "name": "CSSA-Manchester-2027-Ornaments.zip",
