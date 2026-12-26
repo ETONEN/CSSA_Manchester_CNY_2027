@@ -1,0 +1,21 @@
+{
+  "tag": "atlas-v1.33.2",
+  "sourceHash": "4efa5b79a0af75a9ed505c82a418afaff8afea6e9c16da8a26356c0480c24474",
+  "files": {
+    "offline": {
+      "name": "CSSA-Manchester-2027-Atlas-v1.33.2.zip",
+      "size": 122588107,
+      "sha256": "913d70ac6debe9c896f43a1f500a1f389c1623c56e532ae40ac00894e62ac841"
+    },
+    "badgeAssets": {
+      "name": "CSSA-Manchester-2027-Badge-Assets.zip",
+      "size": 38709443,
+      "sha256": "fe6960fa1ff659acccac75786c4dd4107549dafc10da749bb57a88112211fc9d"
+    },
+    "ornaments": {
+      "name": "CSSA-Manchester-2027-Ornaments.zip",
+      "size": 38712468,
+      "sha256": "b3307523c6593bd73ae8ddaf878c263b2e56bdb4e1f8e34f9693fcfa65edc98b"
+    }
+  }
+}
