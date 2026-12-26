@@ -20,7 +20,7 @@
     {
       "name": "badges",
       "anchor": "group-badges",
-      "src": "pages/badges/chapter.json?v=0afded4ae6d5"
+      "src": "pages/badges/chapter.json?v=9507c88a68bb"
     },
     {
       "name": "patterns",
@@ -82,7 +82,9 @@
       "sha256": "ee251f87d1c383eca53a3562160d35c878c8ce62e2cf442af3b3146bbf5dbfba",
       "size": 7368792,
       "tag": "atlas-v1.32",
-      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.32/CSSA-Manchester-2027-Badge-V4.zip"
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.32/CSSA-Manchester-2027-Badge-V4.zip",
+      "filename": "2027曼城春晚Badge_印刷包.zip",
+      "local": "downloads/badge-ee251f87d1c383ec.zip"
     }
   },
   "editors": {

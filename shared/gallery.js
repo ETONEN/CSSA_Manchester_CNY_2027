@@ -273,11 +273,12 @@ function directoryItem(a){
 }
 dir.innerHTML='<div class="viewerTop"><h2>图集目录</h2>'+button('close','关闭目录')+'</div><ul class="entries">'+entries.map(directoryItem).join('')+'</ul>';
 wire($('#gallery'));wire(dir);
-$('#badgeZip').onclick=()=>location.assign(badges.printPackage.url);
-$('#badgeAssets').onclick=()=>{
- const pack=data.downloads.badgeAssets,link=document.createElement('a');
+function saveBadgePack(pack){
+ const link=document.createElement('a');
  link.href=pack.local;link.download=pack.filename;link.click();
-};
+}
+$('#badgeZip').onclick=()=>saveBadgePack(data.downloads.badges);
+$('#badgeAssets').onclick=()=>saveBadgePack(data.downloads.badgeAssets);
 const studio=$('#studio'),frame=studio.querySelector('iframe');
 $('#openStudio').onclick=()=>{
  if(!frame.hasAttribute('src'))frame.src=data.editors.ornaments;
