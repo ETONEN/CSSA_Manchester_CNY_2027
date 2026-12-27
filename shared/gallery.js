@@ -27,7 +27,7 @@ const patterns=data.sections.find(s=>s.id==='patterns');
 const lightLayer=patterns.items.find(item=>item.id==='lights');
 patterns.items=patterns.items.filter(item=>item!==lightLayer);
 const ground=data.sections.find(s=>s.id==='ground').items.find(a=>a.id==='backdrop');
-ground.sectionTitle='背景图';
+ground.sectionTitle='海报背景';
 const entries=[data.poster,data.cover,...data.sections.flatMap(s=>s.items)];
 const all=entries.flatMap(a=>[a,...(a.series||[]).flatMap(set=>set.items)]);
 const assets=[lightLayer,...all].flatMap(a=>[a,...(a.variants||[])]),byId=new Map(assets.map(a=>[a.id,a]));
@@ -200,7 +200,63 @@ function badgeChapter(s){
   '<button type="button" id="badgeZip" class="action">'+icon('down')+'下载印刷包 ZIP</button></div></div>'+
   '<div class="badgeGrid">'+figures+'</div></section>';
 }
+function passChapter(s){
+ const cards=s.items.map(a=>`<figure id="art-${a.id}">
+  <button class="art" data-paper="ivory" data-view="${a.id}" aria-label="放大查看工作证${a.face}">${img(a)}${expansion}</button>
+  <figcaption><h3>${a.face}</h3><a class="download" data-save="${a.id}" aria-label="下载工作证${a.face}透明 PNG">${icon('down')}下载 PNG</a></figcaption>
+ </figure>`).join('');
+ return `<section class="collection staffPass" id="passes" aria-labelledby="pass-title">
+  <div class="passIntro"><h2 id="pass-title">${esc(s.title)}<span lang="en">Staff Pass</span></h2>
+  <p class="intro">${esc(s.note)}</p></div>
+  <div class="passFaces">${cards}</div>
+  <div class="passInfo"><blockquote>今夜的灯火，也有你的一盏。<span lang="en">Thank you for lighting up the night.</span></blockquote>
+  <div class="badgePacks"><button type="button" id="passAssets" class="action">${icon('down')}下载素材包 ZIP</button>
+  <button type="button" id="passPrint" class="action">${icon('down')}下载印刷包 ZIP</button></div>
+  <div role="status" class="passStatus"></div></div></section>`;
+}
+function passEntry(a){
+ if(a.id!=='pass-front')return '';
+ return '<li><a href="#passes"><i>票证</i><span class="passThumb" aria-hidden="true">'+img(a)+img(byId.get('pass-back'))+'</span><div><strong>工作证 Staff Pass</strong><small>正反面 · 素材包 · 印刷包</small></div>'+icon('right')+'</a></li>';
+}
+function wirePassPacks(){
+ const status=$('.passStatus'),packs=data.sections.find(s=>s.id==='passes').packs;
+ for(const [key,pack] of Object.entries(packs)){
+  const button=$('#'+key);
+  button.onclick=async()=>{
+   const label=button.innerHTML;
+   button.disabled=true;status.textContent='';
+   try{
+    const parts=[];
+    if(pack.parts){
+     for(const [i,url] of pack.parts.entries()){
+      button.textContent='正在下载 '+(i+1)+' / '+pack.parts.length;
+      const response=await fetch(url);
+      if(!response.ok)throw Error(response.status);
+      parts.push(await response.blob());
+     }
+    }else{
+     const chunks=document.querySelectorAll('[data-pass-pack="'+key+'"]');
+     for(const [i,node] of chunks.entries()){
+      if(i%4===0){
+       button.textContent='正在准备 '+Math.round(100*i/chunks.length)+'%';
+       await new Promise(resolve=>setTimeout(resolve,0));
+      }
+      parts.push(decodeBytes(node.textContent));
+     }
+    }
+    const blob=new Blob(parts,{type:'application/zip'});
+    if(blob.size!==pack.size)throw Error('文件不完整');
+    const link=document.createElement('a');
+    link.href=URL.createObjectURL(blob);link.download=pack.filename;link.click();
+    setTimeout(()=>URL.revokeObjectURL(link.href),60000);
+   }catch(error){status.textContent='下载未完成，请重试。';console.error(error)}
+   finally{button.innerHTML=label;button.disabled=false}
+  };
+ }
+}
+
 function chapter(s){
+ if(s.layout==='passes')return passChapter(s);
  if(s.layout==='badges')return badgeChapter(s);
  if(s.layout==='ground')return '<section class="collection" id="group-'+s.id+'"><div class="groundList">'+s.items.map(a=>backdrop(a,s.note)).join('')+'</div></section>';
  if(s.layout==='ornaments')return ornaments(s);
@@ -265,6 +321,7 @@ const dir=$('#directory'),viewer=$('#viewer');
 const button=(k,text)=>'<button class="icon" data-cmd="'+k+'" title="'+text+'" aria-label="'+text+'">'+icon(k)+'</button>';
 const badges=data.sections.find(s=>s.layout==='badges');
 function directoryItem(a){
+ if(a.kind==='pass')return passEntry(a);
  if(a.kind==='badge'){
   if(a!==badges.items[0])return '';
   return '<li><a href="#group-badges"><i>周边</i><span class="badgeThumb" aria-hidden="true">'+badges.items.map(img).join('')+'</span><div><strong>'+esc(badges.title)+' Badge</strong><small>四款圆面 · 素材包 · 印刷包</small></div>'+icon('right')+'</a></li>';
@@ -272,7 +329,7 @@ function directoryItem(a){
  return '<li><a href="#art-'+a.id+'"><i>'+a.number+'</i>'+img(a)+'<div><strong>'+esc(a.sectionTitle||a.name)+'</strong><small>'+esc(a.slogan||a.category)+'</small></div>'+icon('right')+'</a></li>';
 }
 dir.innerHTML='<div class="viewerTop"><h2>图集目录</h2>'+button('close','关闭目录')+'</div><ul class="entries">'+entries.map(directoryItem).join('')+'</ul>';
-wire($('#gallery'));wire(dir);
+wire($('#gallery'));wire(dir);wirePassPacks();
 function saveBadgePack(pack){
  const link=document.createElement('a');
  link.href=pack.local;link.download=pack.filename;link.click();
@@ -344,7 +401,7 @@ document.addEventListener('click',e=>{
    const inViewer=viewer.contains(b);
    if(inViewer){
      setTone(viewer,b.dataset.paper);
-     if(all[active].kind==='badge')return;
+     if(['badge','pass'].includes(all[active].kind))return;
    }
    setTone(toneScope(inViewer?$('#art-'+all[active].id):b),b.dataset.paper);
  }
@@ -362,7 +419,7 @@ const ticketTitle='纪念门票';
 const groups=[
  ['top','海报','Poster',[['art-poster','主视觉海报']]],
  ['volume-sheep','三羊画卷','The Three Rams',[['art-sanyang','三羊开泰图'],['group-family','三羊小像']]],
- ['volume-items','晚会物料','Event Collection',[['group-badges','纪念徽章'],['tickets',ticketTitle],['passes','工作证'],['displays','易拉宝']]],
+ ['volume-items','晚会物料','Event Collection',[['group-badges','纪念徽章'],['passes','工作证'],['tickets',ticketTitle],['displays','易拉宝']]],
  ['volume-design','视觉素材','Visual Identity',[['group-patterns','装饰纹样'],['group-identity','标识与会名'],['group-lettering','主题题字'],['group-years','双弧纪年'],['group-ground',byId.get('backdrop').sectionTitle]]],
  ['volume-work','纹饰工坊','Ornament Studio',[['art-ornaments','小纹饰集'],['series-A','福羊卷角纹'],['series-B','洋洋映日环'],['series-C','三羊彩墨']]]
 ];
@@ -407,13 +464,11 @@ planned.id='inProgress';
 planned.innerHTML='<div class="draftLabel">后续物料　·　布局预演</div>';
 const future=[
  ['tickets',ticketTitle,'票证','一套双面',['正面','背面','双面对照'],['座位号批量编辑器','赞助商 Logo 编辑器']],
- ['passes','工作证','票证','统一版 · 双面',['正面','背面','双面对照'],[]],
  ['displays','易拉宝','现场','两款 · 单面',['签到处','奖品简述'],[]]
 ];
 function diagram(i,j){
  if(j===2)return diagram(i,0)+diagram(i,1);
  if(!i)return '<div class="voucher">'+(j?'赞助区':ticketTitle)+'<small>'+(j?'背面':'A01')+'</small></div>';
- if(i===1)return '<div class="pass">'+(j?'背面':'工作证')+'</div>';
  return '<div class="banner">'+(j?'奖品简述':'签到处')+'</div>';
 }
 future.forEach(([id,title,category,note,tabs,tools],i)=>{
@@ -433,14 +488,14 @@ future.forEach(([id,title,category,note,tabs,tools],i)=>{
  });
  planned.append(article);
 });
-$('#group-badges').after(planned);
+$('#passes').after(planned);
 const menu=$('#directory .entries');
 const existing=Array.from(menu.children);
 const sectionFor=item=>{
  const anchor=item.querySelector('a').hash.slice(1);
  if(anchor==='art-poster')return 0;
  if(anchor==='art-sanyang'||document.getElementById(anchor)?.closest('#group-family'))return 1;
- if(anchor==='group-badges')return 2;
+ if(anchor==='group-badges'||anchor==='passes')return 2;
  return anchor==='art-ornaments'?4:3;
 };
 function addLink(id,title,tag){
@@ -454,7 +509,7 @@ groups.forEach(([id,title,en,subs],i)=>{
  label.innerHTML='<a href="#'+id+'">'+title+'</a>';menu.append(label);
  const groupEls=existing.filter(item=>sectionFor(item)===i);
  menu.append(...groupEls);
- if(i===2||i===4)subs.slice(1).forEach(([dest,text])=>menu.append(addLink(dest,text,i===2?'布局预演':'系列 '+dest.at(-1))));
+ if(i===2||i===4)subs.slice(i===2?2:1).forEach(([dest,text])=>menu.append(addLink(dest,text,i===2?'布局预演':'系列 '+dest.at(-1))));
 });
 const support=document.createElement('section');
 support.id='support';

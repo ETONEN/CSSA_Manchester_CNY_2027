@@ -443,13 +443,12 @@ html{scroll-padding-top:calc(var(--navHeight) + 12px)}
 .onRed{border-top:0;border-color:#f6ce894d;padding-top:36px}.onRed:before,.onRed:after{display:none}.onRed :is(h2,em,a){color:#ffe5ba}
 .hero{padding-block:clamp(35px,3vw,60px)}
 .volume+.collection{padding-top:44px}.collection h2{font-size:clamp(28px,2.55vw,40px)}
-#inProgress{margin:0 0 66px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 3vw}
+#inProgress{margin:0 0 66px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 3vw}
 .draftLabel{grid-column:1/-1;letter-spacing:.12em;font-size:14px;color:#885b40;margin-top:24px}
 .diagram{height:clamp(176px,15vw,258px);display:flex;justify-content:center;align-items:center;gap:12px;background:#efe4cd;border-radius:3px;color:#986338;overflow:hidden}
 .diagram>*{display:grid;place-items:center;position:relative;background:#fffaef;border:1px solid #bd9669;box-shadow:0 4px 12px #69400d12;font:600 16px var(--song);letter-spacing:.1em}
 .diagram:has(.voucher + .voucher){flex-direction:column}.voucher{width:80%;aspect-ratio:2.75;grid-template-columns:3fr 1fr}.voucher:only-child{max-width:385px}.voucher:not(:only-child){height:41%;width:auto}
 .voucher small{border-left:1px dashed;height:100%;display:grid;place-items:center;width:100%;font:14px var(--roman)}
-.pass{height:76%;aspect-ratio:.7}.pass:before{content:'';position:absolute;top:9%;width:25%;border:1px solid #bd9669;border-radius:3px;height:4px}
 .banner{height:78%;aspect-ratio:.4;writing-mode:vertical-rl;letter-spacing:.24em}.banner:after{content:'';position:absolute;width:120%;bottom:-4px;height:4px;background:#bd9669}
 .draftMeta{font-size:13px;color:#946240;margin:14px 0 4px}#inProgress h3{font-size:26px}
 .faces,.draftTools{gap:12px;flex-wrap:wrap;margin-top:10px;color:#815641;font-size:14px}
@@ -650,6 +649,50 @@ html{scroll-padding-top:calc(var(--navHeight) + 12px)}
 @media(min-width:901px) and (max-width:1150px){
  .support.volume,.support+.foot{padding-right:calc(82px - var(--gutter))}
 }
+
+/* 双面工作证 */
+.staffPass{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr);column-gap:clamp(36px,6vw,100px);grid-template-rows:1fr 1fr;align-items:center}
+.passIntro{grid-column:2;grid-row:1;align-self:end}
+.passIntro h2 span{font:italic .76em var(--roman);letter-spacing:.035em;color:#9e502b;margin-left:.6em}
+.passIntro .intro{line-height:1.95;text-wrap:pretty;max-width:28em}
+.passFaces,.passThumb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,40px)}
+.passFaces{grid-column:1;grid-row:1/3}
+.passFaces .art{aspect-ratio:946/1418;background:transparent;overflow:visible}
+.passFaces .art img{inset:0;width:100%;height:100%;filter:drop-shadow(0 5px 6px #58251918)}
+.passFaces .art:hover img{transform:none;filter:drop-shadow(0 6px 8px #58251933)}
+.passFaces .artLabel{left:auto;top:4%;right:6%;color:#fff0cc}
+.passFaces figcaption{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:14px}
+.passFaces h3{font-size:19px;letter-spacing:.12em}
+.passInfo{grid-column:2;align-self:start}
+.passInfo blockquote{border-left:2px solid #cf9351;color:var(--red);font:600 clamp(17px,1.45vw,22px)/1.5 var(--song);padding-left:16px;margin:24px 0;letter-spacing:.06em}
+.passInfo blockquote span{display:block;font:italic .88em/1.5 var(--roman);letter-spacing:.02em;color:#996238}
+.passStatus:not(:empty){margin-top:10px;color:var(--red);font-size:14px}
+.passInfo .action{justify-content:center;white-space:nowrap;background:var(--red);color:#fff5dd}
+.passInfo #passAssets{color:var(--red);background:transparent}
+.passInfo .action:hover{background:#821f13}
+.passInfo #passAssets:hover{background:#a22c1810}
+.passInfo .action:disabled{opacity:.7;cursor:progress}
+.entries .passThumb{gap:4px}
+.entries .passThumb img{width:100%;height:auto;align-self:center;padding:0;background:none}
+@media(max-width:900px){
+ .staffPass{grid-template-columns:1fr;grid-template-rows:auto auto auto;gap:24px}
+ .passIntro,.passFaces,.passInfo{grid-area:auto}
+ .passIntro .intro{max-width:none}
+ .passFaces{width:min(100%,525px);justify-self:center}
+ .passInfo{text-align:center}
+ .passInfo blockquote{border:0;padding:0;margin:0 0 14px}
+ .passInfo .badgePacks{justify-content:center}
+}
+@media(max-width:560px){
+ .passFaces figcaption{margin-top:10px}.passFaces h3{font-size:16px}
+ .passFaces .download{font-size:13px;gap:4px}
+ .passFaces .artLabel svg{width:15px;height:15px}
+ .passInfo .badgePacks{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .passInfo .action{padding:9px 1px;font-size:clamp(12px,3.5vw,14px);gap:4px}
+ .passInfo .action svg{width:15px}
+}
+@media(max-width:355px){.passFaces figcaption{flex-direction:column}}
+@media print{.staffPass{break-inside:avoid}.passInfo .badgePacks,.passFaces .download{display:none}}
 
 #loading{min-height:100vh;min-height:100svh;display:grid;place-content:center;text-align:center;background:#920e13;color:#ffe5bb;font:20px var(--song);letter-spacing:.12em}
 .loading-brand{width:min(84vw,520px,125svh)}

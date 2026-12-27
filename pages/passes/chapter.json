@@ -1,0 +1,58 @@
+{
+  "section": {
+    "id": "passes",
+    "layout": "passes",
+    "title": "工作证",
+    "items": [
+      {
+        "id": "pass-front",
+        "name": "工作证 · 正面",
+        "face": "正面",
+        "kind": "pass",
+        "number": "",
+        "revision": "V1",
+        "format": "PNG",
+        "filename": "工作牌正面",
+        "width": 946,
+        "height": 1418,
+        "alt": "工作牌正面，三羊迎着孔明灯跃起，右侧竖排工作证与 STAFF。",
+        "uri": "assets/passes/pass-front-7a1b1c6a13008c17.png"
+      },
+      {
+        "id": "pass-back",
+        "name": "工作证 · 背面",
+        "face": "背面",
+        "kind": "pass",
+        "number": "",
+        "revision": "V1",
+        "format": "PNG",
+        "filename": "工作牌背面",
+        "width": 946,
+        "height": 1418,
+        "alt": "工作牌背面，金环中升起一盏学联同心灯，上方是「吉羊载禧，四海凝春」题字。",
+        "uri": "assets/passes/pass-back-e3be91c483f886c9.png"
+      }
+    ],
+    "packs": {
+      "passAssets": {
+        "filename": "2027曼城春晚工作牌_素材包.zip",
+        "size": 121279632,
+        "sha256": "4a9e8457ba69feeec428b05d245043fa5282dd8203390508561484fa9f7db27d",
+        "parts": [
+          "downloads/passassets-4a9e8457ba69feee-0.part",
+          "downloads/passassets-4a9e8457ba69feee-1.part",
+          "downloads/passassets-4a9e8457ba69feee-2.part"
+        ]
+      },
+      "passPrint": {
+        "filename": "2027曼城春晚工作牌_印刷包.zip",
+        "size": 12246589,
+        "sha256": "c758276fe5a1c79d06fde6fe33f9f88c7c0d1a29db1927cd82ab4861a533248a",
+        "parts": [
+          "downloads/passprint-c758276fe5a1c79d-0.zip"
+        ]
+      }
+    },
+    "note": "正面，「工作证」三字纵笔而下，孔明灯循着白羊的目光冉冉而上。一落一升之间，三羊踏云迎春，万家灯火共映今宵。背面，那盏同心灯静悬于金环之中。灯下的两行字，写给那些比观众更早到场、比掌声更晚离去的人。"
+  }
+}
