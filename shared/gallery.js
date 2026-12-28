@@ -88,7 +88,7 @@ function wire(el){
  el.querySelectorAll('[data-art]').forEach(im=>{
   const id=im.dataset.art,detail=details.has(id)&&im.closest('.detail,.entries');
   im.classList.toggle('texture',details.has(id));
-  const renderPng=['lantern','lights'].includes(byId.get(id)?.kind)&&urls.has(id+'.png');
+  const renderPng=(id==='wechat-footer'||['lantern','lights'].includes(byId.get(id)?.kind))&&urls.has(id+'.png');
   const full=im.closest('#viewer');
   if(!full&&!im.closest('.front'))im.loading='lazy';
   im.decoding='async';
@@ -135,7 +135,17 @@ const current=a=>byId.get(chosen.get(a.id))||a;
 const displayed=a=>[a.name,a.variant||a.slogan].filter(Boolean).join(' · ');
 const control=(row,id)=>row.variants?'<div class="modes versionTabs">'+[row,...row.variants].map(v=>'<button data-version="'+v.id+'" aria-pressed="'+(v.id===id)+'">'+esc(v.variant)+'</button>').join('')+'</div>':'';
 const expansion='<span class="artLabel">'+icon('expand')+'</span>';
+function digitalCopy(row,v){
+ return '<div class="copy"><div><h3>'+esc(row.name)+'<span lang="en">'+esc(row.english)+'</span></h3>'+
+  '<p class="story">'+esc(row.description)+'</p></div>'+control(row,v.id)+
+  '<div class="meta"><span>'+dims(v)+'</span><div class="actions">'+links(v)+'</div></div></div>';
+}
+function digitalChapter(s){
+ return '<section class="collection" id="group-digital">'+s.items.map(a=>feature(a)).join('')+'</section>';
+}
+
 function about(row,v){
+ if(row.kind==='digital')return digitalCopy(row,v);
  return '<div class="copy"><div><div class="label"><i>'+row.number+'</i>'+esc(row.category)+'</div><h3>'+esc(row.name)+'</h3><p class="story">'+esc(row.description)+'</p>'+(row.typesetting?'<details class="typeNote"><summary>字体与排版</summary><p>'+esc(row.typesetting)+'</p></details>':'')+'</div>'+
  control(row,v.id)+(['ring','lights','lantern'].includes(row.kind)?palette('red',row.name):'')+
  '<div class="meta"><span>'+dims(v)+'</span><div class="actions">'+links(v)+'</div></div></div>';
@@ -257,6 +267,7 @@ function wirePassPacks(){
 
 function chapter(s){
  if(s.layout==='passes')return passChapter(s);
+ if(s.layout==='digital')return digitalChapter(s);
  if(s.layout==='badges')return badgeChapter(s);
  if(s.layout==='ground')return '<section class="collection" id="group-'+s.id+'"><div class="groundList">'+s.items.map(a=>backdrop(a,s.note)).join('')+'</div></section>';
  if(s.layout==='ornaments')return ornaments(s);
@@ -362,7 +373,7 @@ function show(index,mode='base'){
  const back=isBadge ? (viewer.open && viewer.querySelector('.badgeStage')?.dataset.paper)||'ivory'
    : row.kind==='poster'?'ink':row.kind==='overview'?'ivory':$('#art-'+row.id).querySelector('.art,.coverArt').dataset.paper||'red';
  const composite=mode!=='base';
- const paper=['backdrop','overview','poster'].includes(row.kind);
+ const paper=['backdrop','overview','poster'].includes(row.kind)||['wechat-header','wechat-footer'].includes(a.id);
  const title=mode==='lights'?a.name+' · 福羊卷角纹 · 万家灯火':mode==='paper'?a.name+'与福羊卷角纹':row.kind==='overview'?'小纹饰集 · 总览':row.variants?row.name:displayed(a);
  const header='<div class="viewerTop"><div class="inline">'+button('left','上一件')+button('right','下一件')+'</div><h2 id="viewname" aria-live="polite">'+(row.number?row.number+'　':'')+esc(title)+'</h2>'+button('close','关闭大图')+'</div>';
  const controls=control(row,a.id).replace('versionTabs','versionTabs previewTools');
@@ -420,6 +431,7 @@ const groups=[
  ['top','海报','Poster',[['art-poster','主视觉海报']]],
  ['volume-sheep','三羊画卷','The Three Rams',[['art-sanyang','三羊开泰图'],['group-family','三羊小像']]],
  ['volume-items','晚会物料','Event Collection',[['group-badges','纪念徽章'],['passes','工作证'],['tickets',ticketTitle],['displays','易拉宝']]],
+ ['volume-digital','数字宣传','Digital Media',[['art-wechat-header','公众号头图'],['art-wechat-footer','公众号尾图']]],
  ['volume-design','视觉素材','Visual Identity',[['group-patterns','装饰纹样'],['group-identity','标识与会名'],['group-lettering','主题题字'],['group-years','双弧纪年'],['group-ground',byId.get('backdrop').sectionTitle]]],
  ['volume-work','纹饰工坊','Ornament Studio',[['art-ornaments','小纹饰集'],['series-A','福羊卷角纹'],['series-B','洋洋映日环'],['series-C','三羊彩墨']]]
 ];
@@ -455,7 +467,7 @@ const anchors=groups.map(([id,name,en,subs],idx)=>{
  if(idx===1){
    node.classList.add('onRed');
    $('.cover>.wrap').prepend(node);
- }else $('#'+subs[0][0]).before(node);
+ }else $(id==='volume-digital'?'#group-digital':'#'+subs[0][0]).before(node);
  return node;
 });
 $('.frontPlate figcaption span').textContent='主视觉海报';
@@ -493,10 +505,11 @@ const menu=$('#directory .entries');
 const existing=Array.from(menu.children);
 const sectionFor=item=>{
  const anchor=item.querySelector('a').hash.slice(1);
- if(anchor==='art-poster')return 0;
- if(anchor==='art-sanyang'||document.getElementById(anchor)?.closest('#group-family'))return 1;
- if(anchor==='group-badges'||anchor==='passes')return 2;
- return anchor==='art-ornaments'?4:3;
+ if(anchor==='art-poster')return 'top';
+ if(anchor==='art-sanyang'||document.getElementById(anchor)?.closest('#group-family'))return 'volume-sheep';
+ if(anchor==='group-badges'||anchor==='passes')return 'volume-items';
+ if(document.getElementById(anchor)?.closest('#group-digital'))return 'volume-digital';
+ return anchor==='art-ornaments'?'volume-work':'volume-design';
 };
 function addLink(id,title,tag){
  const li=document.createElement('li');
@@ -504,12 +517,13 @@ function addLink(id,title,tag){
  return li;
 }
 menu.replaceChildren();
-groups.forEach(([id,title,en,subs],i)=>{
+groups.forEach(([id,title,en,subs])=>{
  const label=document.createElement('li');label.className='menuHeading';
  label.innerHTML='<a href="#'+id+'">'+title+'</a>';menu.append(label);
- const groupEls=existing.filter(item=>sectionFor(item)===i);
+ const groupEls=existing.filter(item=>sectionFor(item)===id);
  menu.append(...groupEls);
- if(i===2||i===4)subs.slice(i===2?2:1).forEach(([dest,text])=>menu.append(addLink(dest,text,i===2?'布局预演':'系列 '+dest.at(-1))));
+ if(id==='volume-items')subs.slice(2).forEach(([dest,text])=>menu.append(addLink(dest,text,'布局预演')));
+ if(id==='volume-work')subs.slice(1).forEach(([dest,text])=>menu.append(addLink(dest,text,'系列 '+dest.at(-1))));
 });
 const support=document.createElement('section');
 support.id='support';

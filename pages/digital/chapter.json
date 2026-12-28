@@ -1,0 +1,64 @@
+{
+  "section": {
+    "id": "digital",
+    "layout": "digital",
+    "title": "数字宣传",
+    "items": [
+      {
+        "id": "wechat-header",
+        "kind": "digital",
+        "number": "",
+        "name": "公众号头图",
+        "category": "学联带字标识 · 羊年限定",
+        "revision": "羊年限定",
+        "filename": "带字logo_羊年限定_朱红暖阳",
+        "format": "SVG",
+        "width": 4800,
+        "height": 1120,
+        "alt": "曼彻斯特中国学生学者联谊会 45 周年横标，1982 至 2027，朱红暖阳",
+        "uri": "assets/digital/wechat-header-84a40af00c1c577e.svg",
+        "pngUri": "assets/digital/wechat-header-af9fa9eb8b08f960.png",
+        "variant": "朱红暖阳",
+        "english": "Article Header",
+        "variants": [
+          {
+            "id": "wechat-header-clear",
+            "kind": "digital",
+            "number": "",
+            "name": "公众号头图",
+            "category": "学联带字标识 · 羊年限定",
+            "revision": "羊年限定",
+            "filename": "带字logo_羊年限定_透明背景",
+            "format": "SVG",
+            "width": 4480,
+            "height": 832,
+            "alt": "曼彻斯特中国学生学者联谊会 45 周年横标，1982 至 2027，透明背景",
+            "uri": "assets/digital/wechat-header-clear-e982e3b08adc2df6.svg",
+            "pngUri": "assets/digital/wechat-header-clear-9dc6f47c9991c805.png",
+            "variant": "透明背景",
+            "description": "金色的「45」旁，「1982」与「2027」上下相邻。短短两行，便是四十五年。又逢羊年，学联的朱印里添了两枚卷角纹，印旁仍是那句「因为热爱，所以付出」。"
+          }
+        ],
+        "description": "金色的「45」旁，「1982」与「2027」上下相邻。短短两行，便是四十五年。又逢羊年，学联的朱印里添了两枚卷角纹，印旁仍是那句「因为热爱，所以付出」。"
+      },
+      {
+        "id": "wechat-footer",
+        "kind": "digital",
+        "number": "",
+        "name": "公众号尾图",
+        "category": "一盏灯 · 羊年限定",
+        "revision": "羊年限定",
+        "filename": "公众号尾图_羊年限定",
+        "format": "SVG",
+        "width": 5120,
+        "height": 2880,
+        "alt": "曼城学联公众号尾图，右侧金框上悬着学联同心灯，列有联系邮箱和微信、小红书、抖音三个账号的二维码。",
+        "uri": "assets/digital/wechat-footer-8051d6e1b67e14a0.svg",
+        "pngUri": "assets/digital/wechat-footer-1de1586acdbe4e5b.png",
+        "english": "Article Footer",
+        "description": "读到篇末，开头那句「因为热爱，所以付出」又出现了。这回，八个字写在学联朱印下。右边的金框让出一小段，托起一盏同心灯，灯上也有那方印记。",
+        "preview": "assets/previews/wechat-footer-6902e53e7d81c259.webp"
+      }
+    ]
+  }
+}

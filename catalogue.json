@@ -5,7 +5,7 @@
   "year": "2027",
   "cycle": "丁未",
   "theme": "吉羊载禧，四海凝春",
-  "version": "1.34.2",
+  "version": "1.35.0",
   "pages": [
     {
       "name": "poster",
@@ -26,6 +26,11 @@
       "name": "passes",
       "anchor": "passes",
       "src": "pages/passes/chapter.json?v=6b242e2668e4"
+    },
+    {
+      "name": "digital",
+      "anchor": "group-digital",
+      "src": "pages/digital/chapter.json?v=3f559c2b4c83"
     },
     {
       "name": "patterns",
@@ -60,11 +65,11 @@
   ],
   "downloads": {
     "offline": {
-      "name": "CSSA-Manchester-2027-Atlas-v1.34.2.zip",
-      "size": 258253813,
-      "sha256": "c7222986ec220864dbc355c830dbcf977b8d37f6ec65b0473ee34ebf4ad7be39",
-      "tag": "atlas-v1.34.2",
-      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.34.2/CSSA-Manchester-2027-Atlas-v1.34.2.zip"
+      "name": "CSSA-Manchester-2027-Atlas-v1.35.0.zip",
+      "size": 284764116,
+      "sha256": "b40653a141ad8399f302bbd0d45ed203be090c7c8662ce7f42be78499ac1fc43",
+      "tag": "atlas-v1.35.0",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.35.0/CSSA-Manchester-2027-Atlas-v1.35.0.zip"
     },
     "badgeAssets": {
       "name": "CSSA-Manchester-2027-Badge-Assets.zip",
@@ -78,16 +83,16 @@
     "ornaments": {
       "name": "CSSA-Manchester-2027-Ornaments.zip",
       "size": 38712468,
-      "sha256": "1ab2600503eacf0883c4de3c7f8734d55f62ca7c228787d820388da416b303b0",
-      "tag": "atlas-v1.34.2",
-      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.34.2/CSSA-Manchester-2027-Ornaments.zip"
+      "sha256": "10eb1d6241b382f24dfe91daffe035a3fc1eee33acca11647f53c23c17597f4b",
+      "tag": "atlas-v1.35.0",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.35.0/CSSA-Manchester-2027-Ornaments.zip"
     },
     "passAssets": {
       "name": "CSSA-Manchester-2027-Staff-Pass-Assets.zip",
       "size": 121279632,
       "sha256": "4a9e8457ba69feeec428b05d245043fa5282dd8203390508561484fa9f7db27d",
-      "tag": "atlas-v1.34.2",
-      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.34.2/CSSA-Manchester-2027-Staff-Pass-Assets.zip",
+      "tag": "atlas-v1.35.0",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.35.0/CSSA-Manchester-2027-Staff-Pass-Assets.zip",
       "filename": "2027曼城春晚工作牌_素材包.zip",
       "parts": [
         "downloads/passassets-4a9e8457ba69feee-0.part",
@@ -99,8 +104,8 @@
       "name": "CSSA-Manchester-2027-Staff-Pass-Print.zip",
       "size": 12246589,
       "sha256": "c758276fe5a1c79d06fde6fe33f9f88c7c0d1a29db1927cd82ab4861a533248a",
-      "tag": "atlas-v1.34.2",
-      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.34.2/CSSA-Manchester-2027-Staff-Pass-Print.zip",
+      "tag": "atlas-v1.35.0",
+      "url": "https://github.com/ETONEN/CSSA_Manchester_CNY_2027/releases/download/atlas-v1.35.0/CSSA-Manchester-2027-Staff-Pass-Print.zip",
       "filename": "2027曼城春晚工作牌_印刷包.zip",
       "parts": [
         "downloads/passprint-c758276fe5a1c79d-0.zip"

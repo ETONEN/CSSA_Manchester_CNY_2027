@@ -694,6 +694,24 @@ html{scroll-padding-top:calc(var(--navHeight) + 12px)}
 @media(max-width:355px){.passFaces figcaption{flex-direction:column}}
 @media print{.staffPass{break-inside:avoid}.passInfo .badgePacks,.passFaces .download{display:none}}
 
+/* 数字宣传 */
+#group-digital .digital{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr);align-items:center;gap:clamp(36px,6vw,100px)}
+.digital h3 span{font:italic .76em var(--roman);letter-spacing:.035em;color:#9e502b;margin-left:.6em}
+#art-wechat-header .art{aspect-ratio:30/7}
+#art-wechat-footer .art{aspect-ratio:16/9}
+#group-digital .digital+.digital{margin-top:clamp(34px,4vw,66px)}
+.feature.digital .art img{inset:0;width:100%;height:100%}
+.feature.digital .art img[data-art="wechat-header-clear"]{inset:0 3%;width:94%}
+.digital .artLabel{opacity:0}
+.digital .art:is(:hover,:focus-visible) .artLabel{opacity:1}
+.entries img[data-art="wechat-header"],.entries img[data-art="wechat-footer"]{padding:0;background:transparent}
+@media(max-width:900px){
+ #group-digital .digital{grid-template-columns:1fr;gap:20px}
+ .digital h3 span{font-size:.68em}
+ #group-digital .digital .meta{row-gap:5px}
+ #volume-digital .volHeading em{display:inline}
+}
+
 #loading{min-height:100vh;min-height:100svh;display:grid;place-content:center;text-align:center;background:#920e13;color:#ffe5bb;font:20px var(--song);letter-spacing:.12em}
 .loading-brand{width:min(84vw,520px,125svh)}
 .loading-brand img{display:block;height:auto;margin-inline:auto}
