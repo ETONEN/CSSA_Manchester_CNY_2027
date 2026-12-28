@@ -1,0 +1,31 @@
+{
+  "tag": "atlas-v1.35.0",
+  "sourceHash": "3209dc94246b165ef3618fbfb5b88d98b04a43776afbc1a522de9e187454abbb",
+  "files": {
+    "offline": {
+      "name": "CSSA-Manchester-2027-Atlas-v1.35.0.zip",
+      "size": 284764116,
+      "sha256": "b40653a141ad8399f302bbd0d45ed203be090c7c8662ce7f42be78499ac1fc43"
+    },
+    "badgeAssets": {
+      "name": "CSSA-Manchester-2027-Badge-Assets.zip",
+      "size": 38709443,
+      "sha256": "fe6960fa1ff659acccac75786c4dd4107549dafc10da749bb57a88112211fc9d"
+    },
+    "passAssets": {
+      "name": "CSSA-Manchester-2027-Staff-Pass-Assets.zip",
+      "size": 121279632,
+      "sha256": "4a9e8457ba69feeec428b05d245043fa5282dd8203390508561484fa9f7db27d"
+    },
+    "passPrint": {
+      "name": "CSSA-Manchester-2027-Staff-Pass-Print.zip",
+      "size": 12246589,
+      "sha256": "c758276fe5a1c79d06fde6fe33f9f88c7c0d1a29db1927cd82ab4861a533248a"
+    },
+    "ornaments": {
+      "name": "CSSA-Manchester-2027-Ornaments.zip",
+      "size": 38712468,
+      "sha256": "10eb1d6241b382f24dfe91daffe035a3fc1eee33acca11647f53c23c17597f4b"
+    }
+  }
+}

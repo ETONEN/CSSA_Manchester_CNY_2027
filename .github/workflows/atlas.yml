@@ -1,0 +1,24 @@
+name: Prepare atlas v1.35.0 downloads
+on:
+  push:
+    branches: [package/atlas-v1.35.0]
+permissions:
+  contents: write
+jobs:
+  package:
+    if: github.repository == 'ETONEN/CSSA_Manchester_CNY_2027' && github.actor == 'ETONEN'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Rebuild and verify downloads
+        run: python3 build.py
+      - name: Publish verified downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create atlas-v1.35.0 CSSA-Manchester-2027-*.zip \
+            --verify-tag --title '2027 曼彻斯特春节元宵晚会 · 视觉设计图集 v1.35.0' \
+            --notes '新增[数字宣传 · Digital Media](https://etonen.github.io/CSSA_Manchester_CNY_2027/#volume-digital)，收录曼城学联 45 周年公众号头图与「一盏灯」尾图。头图可切换朱红暖阳和透明背景，两款头图与尾图均提供 SVG、PNG 原件。离线图集同步更新。'
