@@ -8,15 +8,20 @@ jobs:
   package:
     if: github.repository == 'ETONEN/CSSA_Manchester_CNY_2027' && github.actor == 'ETONEN'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
+      - name: Fetch the verified package source by commit
+        run: |
+          set -euo pipefail
+          curl -fLsS --retry 3 --connect-timeout 20 --max-time 300 \
+            "https://codeload.github.com/ETONEN/CSSA_Manchester_CNY_2027/tar.gz/3d6b92596d8c6af177e598c579e63a62b5d38637" \
+            -o "$RUNNER_TEMP/atlas-source.tar.gz"
+          tar -xzf "$RUNNER_TEMP/atlas-source.tar.gz" --strip-components=1
       - name: Rebuild and verify downloads
         run: python3 build.py
       - name: Publish verified downloads
         env:
+          GH_REPO: ETONEN/CSSA_Manchester_CNY_2027
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create atlas-v1.35.0 CSSA-Manchester-2027-*.zip \
